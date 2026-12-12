@@ -17,6 +17,31 @@ kodlaciz designed and built the drawing kit, the scene grammar, the example film
 
 If you want the original engine without the production packaging, start at the upstream repository.
 
+## Examples
+
+These contact sheets come from a **126-second explainer about the exoplanet HD 189733 b**, produced end to end with this engine: Canvas 2D scenes, deterministic frame capture, narration placed one sentence at a time, and a sound mix built from the bundled effect library. Each sheet holds six frames from consecutive beats. Descriptions of every sheet are in [`Examples/`](Examples/README.md).
+
+![Contact sheet: habitable-zone worlds, the solar system, and 6,400+ confirmed planets](Examples/skill-1-t2.jpg)
+*Breathable sky, twin suns, warm oceans; the solar system; 6,400+ confirmed planets.*
+
+![Contact sheet: the planet line-up, measured and unknown orbits, 64 light-years](Examples/skill-1-t3.jpg)
+*The planet line-up, measured versus unknown orbits, and 64 light-years to HD 189733 b.*
+
+![Contact sheet: warm oceans, the star, and the cobalt-blue planet](Examples/skill-1-t4.jpg)
+*The star at 64 light-years, and the cobalt-blue planet beside it.*
+
+![Contact sheet: Hubble transit measurement, water, no solid ground](Examples/skill-1-t5.jpg)
+*Hubble measuring an atmosphere during transit; liquid water; "no solid ground".*
+
+![Contact sheet: silicate haze, glass, a 2.2-day orbit, 1,800 °F](Examples/skill-1-t6.jpg)
+*Silicate haze, the raw material of glass; a 2.2-day orbit; 1,800+ °F; one side always facing the glare.*
+
+![Contact sheet: James Webb spectrum, quartz, 5,000 mph winds](Examples/skill-1-t7.jpg)
+*James Webb's measured spectrum; quartz is silica; 5,000 mph winds.*
+
+![Contact sheet: the expected storm, no drop seen, hydrogen sulfide](Examples/skill-1-t8.jpg)
+*The expected storm, "no drop seen", hydrogen sulfide, toxic air.*
+
 ## Which guidance is authoritative?
 
 - **[Universal video production defaults](UNIVERSAL-VIDEO-DEFAULTS.md)** defines the default workflow and final delivery profile. Follow it unless the user supplies a different standard.
@@ -115,6 +140,7 @@ The toolkit was developed and tested on Windows.
 | `engine/fonts/` | Poppins font files and their license |
 | `stories/never-still/` | Example story: `story.js` (the edit), one file per scene, `SCRIPT.md`, and `voice/` |
 | `stories/playground/` | A small workbench for trying the kit: figures, labels, and a halo |
+| `Examples/` | Contact sheets from a 126-second test film: repository documentation, not part of the downloadable package |
 | `STYLE-GUIDE.md` | The style rules, each with its measured value |
 | `SKILL.md` | Usage guide for the agent: work order, kit functions, and lessons learned |
 | `AGENTS.md` | First steps for an AI opening the repository |
