@@ -1,0 +1,3378 @@
+{
+  "name": "k04",
+  "duration": 1050.4,
+  "sample_rate_hz": 48000,
+  "windows": {
+    "hook": [
+      0.0,
+      80.0
+    ],
+    "video": [
+      80.0,
+      941.0
+    ]
+  },
+  "definitions": {
+    "speech": "Narrator speech: in the 300–4000 Hz band, the mid channel is at least 10 dB above the side channel, the level is high, and a subtitle word is nearby (10 ms step)",
+    "gap": "A point where audio is cut off for longer than 0.6 seconds; when measuring level, the first 0.10 and last 0.05 seconds are trimmed.",
+    "short_pause": "A point where audio is cut off for 0.25–0.6 seconds (a breath within a sentence); directly reveals the background beneath the audio.",
+    "lufs": "ITU-R BS.1770 K-weighted level; integrated / LRA / true peak measured with ffmpeg ebur128, speech / gap levels with the same weighting and no gating",
+    "event": "A local peak in the spectral flux curve (log magnitude, 10 ms step); at least 4 robust sigma and 1 flux unit above the local median, counted as one event within 50 ms. Searched separately in three bands (40–200, 200–2000, 2000–16000 Hz); one event can appear in multiple bands, and all is the union. Thresholds 3 and 6 are provided for sensitivity.",
+    "pulse": "Autocorrelation of flow curves unaffected by speech (22–64 Hz mid channel, three side-channel bands); average comb of 1-, 2-, 3-, and 4-beat intervals over a range of 80–160 beats/min. Threshold: the 99th percentile of values obtained by shuffling 0.25-second blocks from the same windows.",
+    "tone": "Pitch-class histogram from spectral peaks (amplitude-weighted), correlated with Krumhansl–Kessler profiles.",
+    "balance": "sub 20–60, bass 60–250, mid 250–4000, high 4000–10000, air 10000–20000 Hz; percentages are power shares"
+  },
+  "hook": {
+    "start": 0.0,
+    "end": 80.0,
+    "duration": 80.0,
+    "level": {
+      "integrated_lufs": -15.0,
+      "loudness_range_lu": 2.4,
+      "lra_lower_lufs": -16.3,
+      "lra_upper_lufs": -13.8,
+      "true_peak_dbtp": -2.3,
+      "short_term_lufs": {
+        "min": -18.0,
+        "p10": -16.2,
+        "median": -15.3,
+        "p90": -14.1,
+        "max": -13.1
+      },
+      "momentary_lufs": {
+        "min": -43.3,
+        "p10": -21.7,
+        "median": -15.3,
+        "p90": -12.9,
+        "max": -11.0
+      }
+    },
+    "audio_and_background": {
+      "speech_lufs": -14.2,
+      "gap_lufs": -25.2,
+      "short_pause_lufs": -25.6,
+      "speech_minus_gap_db": 11.0,
+      "speech_minus_pause_db": 11.4,
+      "gap_minus_pause_db": 0.4,
+      "flat_dbfs": {
+        "speech": -17.2,
+        "gap": -26.1,
+        "short_pause": -26.9
+      },
+      "audio_band_300_4000_hz_dbfs": {
+        "speech": -21.2,
+        "gap": -33.5,
+        "short_pause": -33.3,
+        "speech_minus_gap_db": 12.3
+      },
+      "ducking_estimate": {
+        "sub_22_64_hz_during_speech_dbfs": -32.7,
+        "sub_22_64_hz_in_gap_dbfs": -31.7,
+        "sub_difference_db": 1.0,
+        "side_channel_during_speech_dbfs": -31.9,
+        "side_channel_in_gap_dbfs": -31.4,
+        "side_difference_db": 0.5
+      },
+      "gap": {
+        "count": 13,
+        "share_percent": 12.1,
+        "total_seconds": 9.7,
+        "longest_seconds": 1.18,
+        "median_seconds": 0.67,
+        "per_minute": 9.8
+      },
+      "short_pause": {
+        "count": 24,
+        "share_percent": 10.6
+      },
+      "speech_share_percent": 77.3,
+      "gap_profile": [
+        {
+          "after_audio_ends_seconds": 0.2,
+          "lufs": -25.1,
+          "gap_count": 13
+        },
+        {
+          "after_audio_ends_seconds": 0.4,
+          "lufs": -26.3,
+          "gap_count": 8
+        }
+      ]
+    },
+    "spectrum": {
+      "gap": {
+        "octave_db": {
+          "31.5": -7.8,
+          "63": -5.7,
+          "125": -6.0,
+          "250": -8.3,
+          "500": -9.4,
+          "1000": -17.0,
+          "2000": -14.8,
+          "4000": -25.9,
+          "8000": -28.5,
+          "16000": -36.5
+        },
+        "total_dbfs": -26.2,
+        "balance_percent": {
+          "sub": 35.52,
+          "bass": 43.54,
+          "mid": 20.62,
+          "high": 0.29,
+          "air": 0.04
+        },
+        "balance_db": {
+          "sub": -4.5,
+          "bass": -3.6,
+          "mid": -6.9,
+          "high": -25.4,
+          "air": -34.2
+        },
+        "center_hz": 246.0,
+        "center_median_hz": 233.0,
+        "measured_seconds": 6.7
+      },
+      "speech": {
+        "octave_db": {
+          "31.5": -17.6,
+          "63": -12.4,
+          "125": -7.1,
+          "250": -5.1,
+          "500": -7.0,
+          "1000": -11.8,
+          "2000": -13.2,
+          "4000": -13.2,
+          "8000": -12.9,
+          "16000": -21.3
+        },
+        "total_dbfs": -17.3,
+        "balance_percent": {
+          "sub": 3.59,
+          "bass": 41.77,
+          "mid": 45.92,
+          "high": 7.53,
+          "air": 1.2
+        },
+        "balance_db": {
+          "sub": -14.4,
+          "bass": -3.8,
+          "mid": -3.4,
+          "high": -11.2,
+          "air": -19.2
+        },
+        "center_hz": 1048.0,
+        "center_median_hz": 608.0,
+        "measured_seconds": 59.0
+      },
+      "all": {
+        "octave_db": {
+          "31.5": -16.9,
+          "63": -12.2,
+          "125": -7.2,
+          "250": -5.1,
+          "500": -6.9,
+          "1000": -11.9,
+          "2000": -13.4,
+          "4000": -13.1,
+          "8000": -12.8,
+          "16000": -21.3
+        },
+        "total_dbfs": -18.1,
+        "balance_percent": {
+          "sub": 4.36,
+          "bass": 42.04,
+          "mid": 45.19,
+          "high": 7.27,
+          "air": 1.14
+        },
+        "balance_db": {
+          "sub": -13.6,
+          "bass": -3.8,
+          "mid": -3.4,
+          "high": -11.4,
+          "air": -19.4
+        },
+        "center_hz": 1052.0,
+        "center_median_hz": 528.0,
+        "measured_seconds": 80.0
+      }
+    },
+    "music": {
+      "pulse_full_section": {
+        "bpm": 92.8,
+        "comb": 0.13,
+        "shuffled_median": 0.024,
+        "shuffled_p99": 0.035,
+        "p": 0.005
+      },
+      "pulse": {
+        "window_seconds": 12.0,
+        "step_seconds": 6.0,
+        "window": 12,
+        "threshold_p99": 0.104,
+        "shuffled_median": 0.066,
+        "comb_median": 0.077,
+        "comb_maximum": 0.473,
+        "pulsed_window_percent": 33.3,
+        "strong_pulse_percent": 25.0,
+        "tempo_clusters": [
+          {
+            "bpm": 92.7,
+            "window": 3,
+            "share_percent": 25.0
+          },
+          {
+            "bpm": 99.6,
+            "window": 1,
+            "share_percent": 8.3
+          }
+        ],
+        "sections": [
+          {
+            "start": 54.0,
+            "end": 78.0,
+            "bpm": 92.7,
+            "comb": 0.35
+          }
+        ],
+        "windows": [
+          [
+            0.0,
+            105.7,
+            0.059
+          ],
+          [
+            6.0,
+            125.0,
+            0.079
+          ],
+          [
+            12.0,
+            99.2,
+            0.074
+          ],
+          [
+            18.0,
+            141.2,
+            0.077
+          ],
+          [
+            24.0,
+            101.7,
+            0.068
+          ],
+          [
+            30.0,
+            119.2,
+            0.071
+          ],
+          [
+            36.0,
+            118.8,
+            0.077
+          ],
+          [
+            42.0,
+            99.6,
+            0.114
+          ],
+          [
+            48.0,
+            99.6,
+            0.077
+          ],
+          [
+            54.0,
+            92.8,
+            0.302
+          ],
+          [
+            60.0,
+            92.7,
+            0.473
+          ],
+          [
+            66.0,
+            92.7,
+            0.281
+          ]
+        ]
+      },
+      "tone": {
+        "in_gaps_60_2000_hz": {
+          "pitch_class_percent": {
+            "C": 12.1,
+            "C#": 2.5,
+            "D": 6.3,
+            "D#": 1.8,
+            "E": 17.1,
+            "F": 2.1,
+            "F#": 3.5,
+            "G": 14.7,
+            "G#": 6.0,
+            "A": 10.1,
+            "A#": 8.6,
+            "B": 15.1
+          },
+          "key": {
+            "best": "E min",
+            "r": 0.84,
+            "second": "G maj",
+            "r2": 0.64,
+            "third": "C maj",
+            "r3": 0.55
+          },
+          "tuning_deviation_cents": 12.4,
+          "peak_count": 1081
+        },
+        "side_channel_full_duration_60_2000_hz": {
+          "pitch_class_percent": {
+            "C": 12.4,
+            "C#": 3.0,
+            "D": 8.0,
+            "D#": 2.3,
+            "E": 13.7,
+            "F": 2.5,
+            "F#": 3.3,
+            "G": 19.1,
+            "G#": 5.2,
+            "A": 5.8,
+            "A#": 8.8,
+            "B": 16.0
+          },
+          "key": {
+            "best": "E min",
+            "r": 0.79,
+            "second": "G maj",
+            "r2": 0.79,
+            "third": "C maj",
+            "r3": 0.57
+          },
+          "tuning_deviation_cents": 13.0,
+          "peak_count": 16924
+        },
+        "note": "Random pitches have a tuning deviation of 25 cents; a value near 25 means there is little pitched music or the measurement is unreliable"
+      },
+      "audio_region": {
+        "in_gaps_strongest_peak_over_150_hz": {
+          "p10_hz": 164.0,
+          "median_hz": 236.0,
+          "p90_hz": 661.0,
+          "p10_note": "E3",
+          "median_note": "A#3",
+          "p90_note": "E5",
+          "n": 126
+        },
+        "in_gaps_start_peak_30_130_hz": {
+          "p10_hz": 37.0,
+          "median_hz": 54.0,
+          "p90_hz": 123.0,
+          "p10_note": "D1",
+          "median_note": "A1",
+          "p90_note": "B2",
+          "n": 126
+        },
+        "new_audio_strongest_frequency": {
+          "p10_hz": 50.0,
+          "median_hz": 131.0,
+          "p90_hz": 423.0,
+          "p10_note": "G1",
+          "median_note": "C3",
+          "p90_note": "G#4",
+          "n": 15
+        },
+        "new_audio_strongest_frequency_over_150_hz": {
+          "p10_hz": 171.0,
+          "median_hz": 661.0,
+          "p90_hz": 1733.0,
+          "p10_note": "F3",
+          "median_note": "E5",
+          "p90_note": "A6",
+          "n": 15
+        }
+      },
+      "note_density": {
+        "gap_event_seconds": 2.34,
+        "sensitive_threshold_3": 2.64,
+        "strict_threshold_6": 1.32,
+        "measured_gap_seconds": 6.8
+      },
+      "attack": {
+        "event_rise": {
+          "measured_event": 14,
+          "rise_ms": {
+            "p25": 13.0,
+            "median": 23.5,
+            "p75": 52.2
+          },
+          "hard_under_15ms_percent": 28.6,
+          "medium_15_60ms_percent": 50.0,
+          "soft_over_60ms_percent": 21.4,
+          "definition": "Time for the envelope to rise from 10% to 90% at the frequencies added by each event; measurement floor ~10 ms (~17 ms for events below 500 Hz)."
+        },
+        "rise_events": {
+          "count": 7,
+          "in_gap_10_seconds": 10.2,
+          "rise_ms": {
+            "p25": 73.5,
+            "median": 103.0,
+            "p75": 185.5
+          },
+          "slow_over_100ms_percent": 57.1,
+          "step_db_median": 7.6,
+          "definition": "Each moment within a gap when the full mix’s 50 ms RMS level rises by at least 6 dB; measurement floor ~40 ms."
+        }
+      }
+    },
+    "effects": {
+      "in_gap_10_seconds": {
+        "threshold_4": {
+          "all": 23.4,
+          "low_40_200": 1.5,
+          "mid_200_2000": 11.7,
+          "high_over_2000": 14.6
+        },
+        "threshold_3": {
+          "all": 26.4,
+          "low_40_200": 5.9,
+          "mid_200_2000": 13.2,
+          "high_over_2000": 16.1
+        },
+        "threshold_6": {
+          "all": 13.2,
+          "low_40_200": 1.5,
+          "mid_200_2000": 7.3,
+          "high_over_2000": 7.3
+        }
+      },
+      "band_share_percent": {
+        "low": 5.4,
+        "mid": 42.1,
+        "high": 52.5
+      },
+      "added_energy_average_share_percent": {
+        "low": 54.9,
+        "mid": 43.4,
+        "high": 1.8
+      },
+      "event_count": 16,
+      "sub_22_64_hz_per_10_seconds": {
+        "under_speech": 7.4,
+        "in_gap": 4.4,
+        "note": "Band least affected by speech (p and b plosives still bleed through slightly)"
+      }
+    },
+    "stereo": {
+      "mid_side_db": {
+        "all": 13.7,
+        "gap": 3.8,
+        "speech": 14.6
+      },
+      "gap_band_mid_side_db": {
+        "sub": 5.4,
+        "bass": 2.9,
+        "mid": 3.5,
+        "high": 4.2,
+        "air": 6.7
+      },
+      "gap_side_share_percent": 29.3,
+      "gap_left_right_correlation": 0.41
+    },
+    "narrator": {
+      "median_hz": 108.0,
+      "p10_hz": 78.7,
+      "p90_hz": 158.3,
+      "note": "A2",
+      "measured_frame": 703,
+      "voiced_share_percent": 79.6
+    },
+    "timeline": [
+      {
+        "time": 0,
+        "lufs": -17.5,
+        "speech": 0.39,
+        "sub": -42.7,
+        "start": -25.4,
+        "mid": -22.2,
+        "high": -41.0,
+        "air": -44.8,
+        "side": -63.5
+      },
+      {
+        "time": 1,
+        "lufs": -14.0,
+        "speech": 1.0,
+        "sub": -30.1,
+        "start": -20.0,
+        "mid": -19.4,
+        "high": -35.2,
+        "air": -36.4,
+        "side": -31.7
+      },
+      {
+        "time": 2,
+        "lufs": -13.4,
+        "speech": 1.0,
+        "sub": -28.0,
+        "start": -19.7,
+        "mid": -19.9,
+        "high": -29.8,
+        "air": -37.3,
+        "side": -27.8
+      },
+      {
+        "time": 3,
+        "lufs": -16.1,
+        "speech": 1.0,
+        "sub": -29.1,
+        "start": -23.4,
+        "mid": -22.6,
+        "high": -31.0,
+        "air": -39.9,
+        "side": -29.6
+      },
+      {
+        "time": 4,
+        "lufs": -17.2,
+        "speech": 0.4,
+        "sub": -37.9,
+        "start": -22.5,
+        "mid": -23.9,
+        "high": -34.9,
+        "air": -42.7,
+        "side": -29.5
+      },
+      {
+        "time": 5,
+        "lufs": -12.4,
+        "speech": 0.98,
+        "sub": -40.3,
+        "start": -19.1,
+        "mid": -17.2,
+        "high": -30.6,
+        "air": -40.6,
+        "side": -32.8
+      },
+      {
+        "time": 6,
+        "lufs": -14.0,
+        "speech": 1.0,
+        "sub": -41.7,
+        "start": -20.9,
+        "mid": -20.0,
+        "high": -29.9,
+        "air": -36.6,
+        "side": -31.2
+      },
+      {
+        "time": 7,
+        "lufs": -17.9,
+        "speech": 0.37,
+        "sub": -42.4,
+        "start": -25.4,
+        "mid": -23.8,
+        "high": -32.9,
+        "air": -38.2,
+        "side": -30.6
+      },
+      {
+        "time": 8,
+        "lufs": -14.5,
+        "speech": 0.92,
+        "sub": -40.8,
+        "start": -22.3,
+        "mid": -20.2,
+        "high": -29.5,
+        "air": -37.1,
+        "side": -33.3
+      },
+      {
+        "time": 9,
+        "lufs": -14.2,
+        "speech": 1.0,
+        "sub": -39.6,
+        "start": -21.0,
+        "mid": -19.9,
+        "high": -28.6,
+        "air": -36.6,
+        "side": -30.4
+      },
+      {
+        "time": 10,
+        "lufs": -15.4,
+        "speech": 0.66,
+        "sub": -34.6,
+        "start": -23.9,
+        "mid": -22.4,
+        "high": -26.7,
+        "air": -35.9,
+        "side": -31.4
+      },
+      {
+        "time": 11,
+        "lufs": -16.8,
+        "speech": 0.54,
+        "sub": -27.4,
+        "start": -24.6,
+        "mid": -23.1,
+        "high": -30.8,
+        "air": -37.4,
+        "side": -31.6
+      },
+      {
+        "time": 12,
+        "lufs": -13.8,
+        "speech": 0.79,
+        "sub": -25.3,
+        "start": -21.2,
+        "mid": -21.4,
+        "high": -25.9,
+        "air": -35.5,
+        "side": -28.4
+      },
+      {
+        "time": 13,
+        "lufs": -17.2,
+        "speech": 0.64,
+        "sub": -28.9,
+        "start": -21.9,
+        "mid": -25.2,
+        "high": -34.7,
+        "air": -36.4,
+        "side": -29.6
+      },
+      {
+        "time": 14,
+        "lufs": -15.4,
+        "speech": 1.0,
+        "sub": -29.5,
+        "start": -22.8,
+        "mid": -23.0,
+        "high": -26.7,
+        "air": -37.0,
+        "side": -30.9
+      },
+      {
+        "time": 15,
+        "lufs": -16.0,
+        "speech": 0.32,
+        "sub": -30.0,
+        "start": -20.7,
+        "mid": -25.9,
+        "high": -29.2,
+        "air": -38.3,
+        "side": -30.5
+      },
+      {
+        "time": 16,
+        "lufs": -14.5,
+        "speech": 1.0,
+        "sub": -29.1,
+        "start": -20.9,
+        "mid": -19.5,
+        "high": -32.6,
+        "air": -39.9,
+        "side": -30.5
+      },
+      {
+        "time": 17,
+        "lufs": -16.1,
+        "speech": 0.66,
+        "sub": -31.5,
+        "start": -24.2,
+        "mid": -24.7,
+        "high": -27.1,
+        "air": -32.0,
+        "side": -32.8
+      },
+      {
+        "time": 18,
+        "lufs": -14.3,
+        "speech": 1.0,
+        "sub": -31.9,
+        "start": -22.1,
+        "mid": -21.9,
+        "high": -26.7,
+        "air": -36.5,
+        "side": -31.9
+      },
+      {
+        "time": 19,
+        "lufs": -14.8,
+        "speech": 0.91,
+        "sub": -31.7,
+        "start": -21.5,
+        "mid": -23.5,
+        "high": -26.3,
+        "air": -33.6,
+        "side": -32.5
+      },
+      {
+        "time": 20,
+        "lufs": -25.3,
+        "speech": 0.0,
+        "sub": -30.0,
+        "start": -31.3,
+        "mid": -32.6,
+        "high": -47.8,
+        "air": -56.1,
+        "side": -30.2
+      },
+      {
+        "time": 21,
+        "lufs": -13.4,
+        "speech": 0.91,
+        "sub": -30.7,
+        "start": -19.7,
+        "mid": -18.6,
+        "high": -32.1,
+        "air": -37.5,
+        "side": -28.9
+      },
+      {
+        "time": 22,
+        "lufs": -16.4,
+        "speech": 1.0,
+        "sub": -28.7,
+        "start": -22.1,
+        "mid": -23.0,
+        "high": -31.0,
+        "air": -39.8,
+        "side": -28.0
+      },
+      {
+        "time": 23,
+        "lufs": -14.0,
+        "speech": 1.0,
+        "sub": -30.8,
+        "start": -20.3,
+        "mid": -21.4,
+        "high": -27.4,
+        "air": -36.0,
+        "side": -31.1
+      },
+      {
+        "time": 24,
+        "lufs": -13.9,
+        "speech": 0.86,
+        "sub": -30.3,
+        "start": -19.2,
+        "mid": -20.9,
+        "high": -30.0,
+        "air": -37.1,
+        "side": -30.5
+      },
+      {
+        "time": 25,
+        "lufs": -13.5,
+        "speech": 0.87,
+        "sub": -26.6,
+        "start": -19.2,
+        "mid": -19.8,
+        "high": -30.3,
+        "air": -35.0,
+        "side": -28.1
+      },
+      {
+        "time": 26,
+        "lufs": -15.7,
+        "speech": 0.64,
+        "sub": -28.0,
+        "start": -20.9,
+        "mid": -21.5,
+        "high": -38.1,
+        "air": -47.0,
+        "side": -30.3
+      },
+      {
+        "time": 27,
+        "lufs": -13.8,
+        "speech": 1.0,
+        "sub": -25.2,
+        "start": -19.2,
+        "mid": -20.4,
+        "high": -29.2,
+        "air": -37.3,
+        "side": -28.4
+      },
+      {
+        "time": 28,
+        "lufs": -14.6,
+        "speech": 0.84,
+        "sub": -23.3,
+        "start": -19.6,
+        "mid": -22.7,
+        "high": -30.9,
+        "air": -39.1,
+        "side": -25.8
+      },
+      {
+        "time": 29,
+        "lufs": -28.3,
+        "speech": 0.0,
+        "sub": -28.6,
+        "start": -35.1,
+        "mid": -37.9,
+        "high": -53.8,
+        "air": -60.2,
+        "side": -32.2
+      },
+      {
+        "time": 30,
+        "lufs": -15.6,
+        "speech": 1.0,
+        "sub": -32.0,
+        "start": -21.6,
+        "mid": -21.3,
+        "high": -33.1,
+        "air": -42.8,
+        "side": -39.0
+      },
+      {
+        "time": 31,
+        "lufs": -14.7,
+        "speech": 1.0,
+        "sub": -32.6,
+        "start": -20.3,
+        "mid": -22.7,
+        "high": -27.4,
+        "air": -36.2,
+        "side": -37.2
+      },
+      {
+        "time": 32,
+        "lufs": -14.8,
+        "speech": 1.0,
+        "sub": -34.3,
+        "start": -20.4,
+        "mid": -21.5,
+        "high": -29.6,
+        "air": -37.5,
+        "side": -47.8
+      },
+      {
+        "time": 33,
+        "lufs": -13.9,
+        "speech": 0.59,
+        "sub": -30.2,
+        "start": -20.6,
+        "mid": -21.1,
+        "high": -27.6,
+        "air": -37.9,
+        "side": -36.0
+      },
+      {
+        "time": 34,
+        "lufs": -13.4,
+        "speech": 1.0,
+        "sub": -35.1,
+        "start": -18.7,
+        "mid": -19.9,
+        "high": -30.1,
+        "air": -38.6,
+        "side": -34.4
+      },
+      {
+        "time": 35,
+        "lufs": -12.8,
+        "speech": 0.75,
+        "sub": -34.2,
+        "start": -21.6,
+        "mid": -17.5,
+        "high": -28.0,
+        "air": -34.0,
+        "side": -34.2
+      },
+      {
+        "time": 36,
+        "lufs": -14.1,
+        "speech": 0.65,
+        "sub": -32.6,
+        "start": -19.4,
+        "mid": -21.8,
+        "high": -27.9,
+        "air": -38.6,
+        "side": -32.7
+      },
+      {
+        "time": 37,
+        "lufs": -13.4,
+        "speech": 1.0,
+        "sub": -29.1,
+        "start": -20.4,
+        "mid": -20.0,
+        "high": -26.2,
+        "air": -34.6,
+        "side": -32.4
+      },
+      {
+        "time": 38,
+        "lufs": -15.9,
+        "speech": 0.29,
+        "sub": -34.3,
+        "start": -24.1,
+        "mid": -22.2,
+        "high": -29.8,
+        "air": -39.1,
+        "side": -36.0
+      },
+      {
+        "time": 39,
+        "lufs": -14.3,
+        "speech": 1.0,
+        "sub": -34.1,
+        "start": -20.5,
+        "mid": -19.8,
+        "high": -30.7,
+        "air": -39.8,
+        "side": -36.1
+      },
+      {
+        "time": 40,
+        "lufs": -18.3,
+        "speech": 0.65,
+        "sub": -34.5,
+        "start": -25.5,
+        "mid": -24.2,
+        "high": -32.5,
+        "air": -42.5,
+        "side": -36.3
+      },
+      {
+        "time": 41,
+        "lufs": -14.4,
+        "speech": 0.73,
+        "sub": -37.1,
+        "start": -23.8,
+        "mid": -19.0,
+        "high": -29.0,
+        "air": -37.4,
+        "side": -38.9
+      },
+      {
+        "time": 42,
+        "lufs": -13.7,
+        "speech": 1.0,
+        "sub": -35.6,
+        "start": -21.1,
+        "mid": -19.7,
+        "high": -27.2,
+        "air": -35.0,
+        "side": -44.9
+      },
+      {
+        "time": 43,
+        "lufs": -18.5,
+        "speech": 0.22,
+        "sub": -32.4,
+        "start": -31.6,
+        "mid": -31.2,
+        "high": -26.5,
+        "air": -36.9,
+        "side": -39.9
+      },
+      {
+        "time": 44,
+        "lufs": -14.1,
+        "speech": 0.99,
+        "sub": -25.8,
+        "start": -19.1,
+        "mid": -20.4,
+        "high": -38.0,
+        "air": -45.4,
+        "side": -28.3
+      },
+      {
+        "time": 45,
+        "lufs": -16.2,
+        "speech": 0.71,
+        "sub": -34.8,
+        "start": -24.3,
+        "mid": -22.1,
+        "high": -29.4,
+        "air": -38.4,
+        "side": -33.9
+      },
+      {
+        "time": 46,
+        "lufs": -15.2,
+        "speech": 0.71,
+        "sub": -35.1,
+        "start": -24.1,
+        "mid": -20.0,
+        "high": -31.4,
+        "air": -32.3,
+        "side": -34.4
+      },
+      {
+        "time": 47,
+        "lufs": -14.8,
+        "speech": 0.63,
+        "sub": -34.5,
+        "start": -22.8,
+        "mid": -23.1,
+        "high": -25.7,
+        "air": -32.1,
+        "side": -41.1
+      },
+      {
+        "time": 48,
+        "lufs": -15.7,
+        "speech": 0.78,
+        "sub": -34.4,
+        "start": -24.5,
+        "mid": -22.3,
+        "high": -26.9,
+        "air": -37.7,
+        "side": -34.0
+      },
+      {
+        "time": 49,
+        "lufs": -14.7,
+        "speech": 0.52,
+        "sub": -32.7,
+        "start": -22.2,
+        "mid": -20.1,
+        "high": -29.9,
+        "air": -38.8,
+        "side": -33.1
+      },
+      {
+        "time": 50,
+        "lufs": -13.7,
+        "speech": 1.0,
+        "sub": -32.7,
+        "start": -22.7,
+        "mid": -22.4,
+        "high": -23.9,
+        "air": -31.8,
+        "side": -34.6
+      },
+      {
+        "time": 51,
+        "lufs": -14.5,
+        "speech": 0.7,
+        "sub": -34.3,
+        "start": -18.8,
+        "mid": -21.2,
+        "high": -40.7,
+        "air": -49.4,
+        "side": -39.7
+      },
+      {
+        "time": 52,
+        "lufs": -17.5,
+        "speech": 1.0,
+        "sub": -35.4,
+        "start": -24.7,
+        "mid": -23.4,
+        "high": -35.5,
+        "air": -44.0,
+        "side": -43.7
+      },
+      {
+        "time": 53,
+        "lufs": -20.3,
+        "speech": 0.38,
+        "sub": -35.4,
+        "start": -24.7,
+        "mid": -27.1,
+        "high": -44.3,
+        "air": -49.3,
+        "side": -34.8
+      },
+      {
+        "time": 54,
+        "lufs": -16.1,
+        "speech": 0.55,
+        "sub": -37.8,
+        "start": -24.7,
+        "mid": -20.8,
+        "high": -31.8,
+        "air": -41.7,
+        "side": -35.5
+      },
+      {
+        "time": 55,
+        "lufs": -15.5,
+        "speech": 0.6,
+        "sub": -37.9,
+        "start": -20.1,
+        "mid": -23.1,
+        "high": -32.2,
+        "air": -41.4,
+        "side": -33.6
+      },
+      {
+        "time": 56,
+        "lufs": -15.4,
+        "speech": 1.0,
+        "sub": -38.2,
+        "start": -22.4,
+        "mid": -21.7,
+        "high": -28.7,
+        "air": -36.0,
+        "side": -42.5
+      },
+      {
+        "time": 57,
+        "lufs": -19.7,
+        "speech": 0.65,
+        "sub": -36.0,
+        "start": -26.5,
+        "mid": -26.8,
+        "high": -32.0,
+        "air": -42.4,
+        "side": -41.0
+      },
+      {
+        "time": 58,
+        "lufs": -15.8,
+        "speech": 1.0,
+        "sub": -35.8,
+        "start": -21.4,
+        "mid": -23.2,
+        "high": -31.5,
+        "air": -40.8,
+        "side": -34.1
+      },
+      {
+        "time": 59,
+        "lufs": -14.7,
+        "speech": 0.54,
+        "sub": -35.8,
+        "start": -22.0,
+        "mid": -21.8,
+        "high": -26.7,
+        "air": -36.1,
+        "side": -34.5
+      },
+      {
+        "time": 60,
+        "lufs": -16.5,
+        "speech": 0.93,
+        "sub": -34.3,
+        "start": -23.4,
+        "mid": -23.3,
+        "high": -29.5,
+        "air": -38.9,
+        "side": -32.5
+      },
+      {
+        "time": 61,
+        "lufs": -15.6,
+        "speech": 0.81,
+        "sub": -34.9,
+        "start": -23.1,
+        "mid": -20.3,
+        "high": -38.6,
+        "air": -48.4,
+        "side": -32.8
+      },
+      {
+        "time": 62,
+        "lufs": -15.2,
+        "speech": 0.89,
+        "sub": -34.6,
+        "start": -22.4,
+        "mid": -20.7,
+        "high": -31.0,
+        "air": -41.9,
+        "side": -34.1
+      },
+      {
+        "time": 63,
+        "lufs": -17.2,
+        "speech": 0.66,
+        "sub": -33.7,
+        "start": -24.3,
+        "mid": -22.7,
+        "high": -32.9,
+        "air": -37.3,
+        "side": -30.4
+      },
+      {
+        "time": 64,
+        "lufs": -16.6,
+        "speech": 0.71,
+        "sub": -35.1,
+        "start": -23.6,
+        "mid": -21.6,
+        "high": -34.9,
+        "air": -39.7,
+        "side": -32.0
+      },
+      {
+        "time": 65,
+        "lufs": -14.8,
+        "speech": 1.0,
+        "sub": -36.3,
+        "start": -22.2,
+        "mid": -19.6,
+        "high": -30.7,
+        "air": -41.6,
+        "side": -30.8
+      },
+      {
+        "time": 66,
+        "lufs": -15.5,
+        "speech": 1.0,
+        "sub": -37.3,
+        "start": -21.6,
+        "mid": -21.8,
+        "high": -29.7,
+        "air": -41.9,
+        "side": -31.3
+      },
+      {
+        "time": 67,
+        "lufs": -16.6,
+        "speech": 0.96,
+        "sub": -36.3,
+        "start": -23.8,
+        "mid": -21.9,
+        "high": -34.1,
+        "air": -35.6,
+        "side": -31.8
+      },
+      {
+        "time": 68,
+        "lufs": -15.4,
+        "speech": 0.38,
+        "sub": -36.6,
+        "start": -24.0,
+        "mid": -21.8,
+        "high": -27.8,
+        "air": -38.7,
+        "side": -30.8
+      },
+      {
+        "time": 69,
+        "lufs": -16.1,
+        "speech": 1.0,
+        "sub": -34.4,
+        "start": -22.2,
+        "mid": -23.4,
+        "high": -28.7,
+        "air": -39.2,
+        "side": -33.3
+      },
+      {
+        "time": 70,
+        "lufs": -15.0,
+        "speech": 1.0,
+        "sub": -37.1,
+        "start": -22.7,
+        "mid": -23.2,
+        "high": -26.3,
+        "air": -35.4,
+        "side": -33.4
+      },
+      {
+        "time": 71,
+        "lufs": -15.8,
+        "speech": 0.72,
+        "sub": -36.5,
+        "start": -22.7,
+        "mid": -24.1,
+        "high": -27.8,
+        "air": -37.9,
+        "side": -30.4
+      },
+      {
+        "time": 72,
+        "lufs": -15.1,
+        "speech": 0.92,
+        "sub": -36.7,
+        "start": -21.0,
+        "mid": -21.0,
+        "high": -35.5,
+        "air": -45.2,
+        "side": -31.0
+      },
+      {
+        "time": 73,
+        "lufs": -13.2,
+        "speech": 0.66,
+        "sub": -35.9,
+        "start": -21.0,
+        "mid": -19.9,
+        "high": -26.2,
+        "air": -36.0,
+        "side": -32.5
+      },
+      {
+        "time": 74,
+        "lufs": -15.1,
+        "speech": 1.0,
+        "sub": -33.3,
+        "start": -21.0,
+        "mid": -21.6,
+        "high": -30.2,
+        "air": -39.1,
+        "side": -30.9
+      },
+      {
+        "time": 75,
+        "lufs": -15.8,
+        "speech": 1.0,
+        "sub": -35.3,
+        "start": -23.7,
+        "mid": -23.0,
+        "high": -28.3,
+        "air": -35.6,
+        "side": -33.2
+      },
+      {
+        "time": 76,
+        "lufs": -16.5,
+        "speech": 0.54,
+        "sub": -35.6,
+        "start": -22.5,
+        "mid": -23.0,
+        "high": -31.5,
+        "air": -43.2,
+        "side": -34.3
+      },
+      {
+        "time": 77,
+        "lufs": -14.5,
+        "speech": 1.0,
+        "sub": -35.3,
+        "start": -22.5,
+        "mid": -20.4,
+        "high": -26.9,
+        "air": -34.8,
+        "side": -35.6
+      },
+      {
+        "time": 78,
+        "lufs": -14.8,
+        "speech": 1.0,
+        "sub": -33.9,
+        "start": -22.7,
+        "mid": -20.4,
+        "high": -28.6,
+        "air": -38.5,
+        "side": -33.3
+      },
+      {
+        "time": 79,
+        "lufs": -17.2,
+        "speech": 0.33,
+        "sub": -36.4,
+        "start": -22.0,
+        "mid": -23.8,
+        "high": -37.2,
+        "air": -45.2,
+        "side": -31.0
+      }
+    ],
+    "events": [
+      {
+        "time": 12.04,
+        "band": "high",
+        "power": 6.4,
+        "peak_hz": 82.0,
+        "peak_150_hz": 1638.0,
+        "rise_ms": 6.0
+      },
+      {
+        "time": 15.63,
+        "band": "mid",
+        "power": 8.9,
+        "peak_hz": 196.0,
+        "peak_150_hz": 196.0,
+        "rise_ms": 23.0
+      },
+      {
+        "time": 15.7,
+        "band": "high",
+        "power": 10.1,
+        "peak_hz": 77.0,
+        "peak_150_hz": 181.0,
+        "rise_ms": 12.0
+      },
+      {
+        "time": 29.02,
+        "band": "high",
+        "power": 6.4,
+        "peak_hz": 47.0,
+        "peak_150_hz": 1823.0,
+        "rise_ms": 28.0
+      },
+      {
+        "time": 29.09,
+        "band": "mid",
+        "power": 4.6,
+        "peak_hz": 47.0,
+        "peak_150_hz": 1797.0,
+        "rise_ms": 24.0
+      },
+      {
+        "time": 29.56,
+        "band": "high",
+        "power": 5.5,
+        "peak_hz": 54.0,
+        "peak_150_hz": 1275.0,
+        "rise_ms": 41.0
+      },
+      {
+        "time": 29.63,
+        "band": "high",
+        "power": 4.9,
+        "peak_hz": 70.0,
+        "peak_150_hz": 1290.0,
+        "rise_ms": 177.0
+      },
+      {
+        "time": 29.81,
+        "band": "high",
+        "power": 4.3,
+        "peak_hz": 59.0,
+        "peak_150_hz": 1425.0,
+        "rise_ms": 56.0
+      },
+      {
+        "time": 38.3,
+        "band": "mid",
+        "power": 4.9,
+        "peak_hz": 398.0,
+        "peak_150_hz": 398.0,
+        "rise_ms": null
+      },
+      {
+        "time": 38.53,
+        "band": "mid",
+        "power": 15.3,
+        "peak_hz": 661.0,
+        "peak_150_hz": 661.0,
+        "rise_ms": 5.0
+      },
+      {
+        "time": 49.17,
+        "band": "high",
+        "power": 7.3,
+        "peak_hz": 223.0,
+        "peak_150_hz": 223.0,
+        "rise_ms": 17.0
+      },
+      {
+        "time": 53.46,
+        "band": "mid",
+        "power": 4.8,
+        "peak_hz": 146.0,
+        "peak_150_hz": 146.0,
+        "rise_ms": 117.0
+      },
+      {
+        "time": 53.62,
+        "band": "mid",
+        "power": 7.0,
+        "peak_hz": 439.0,
+        "peak_150_hz": 439.0,
+        "rise_ms": 11.0
+      },
+      {
+        "time": 68.28,
+        "band": "low",
+        "power": 6.9,
+        "peak_hz": 131.0,
+        "peak_150_hz": 784.0,
+        "rise_ms": 16.0
+      },
+      {
+        "time": 79.71,
+        "band": "high",
+        "power": 6.0,
+        "peak_hz": 165.0,
+        "peak_150_hz": 165.0,
+        "rise_ms": 112.0
+      }
+    ],
+    "sub_events": [
+      1.59,
+      1.81,
+      3.51,
+      8.21,
+      12.55,
+      12.66,
+      13.87,
+      14.73,
+      16.88,
+      18.34,
+      18.43,
+      18.62,
+      18.8,
+      20.78,
+      24.16,
+      24.42,
+      24.49,
+      24.75,
+      26.17,
+      26.78,
+      27.25,
+      30.16,
+      32.2,
+      32.95,
+      34.42,
+      36.08,
+      37.0,
+      37.3,
+      38.47,
+      39.27,
+      39.59,
+      41.37,
+      42.31,
+      42.87,
+      44.56,
+      46.94,
+      48.35,
+      53.78,
+      54.22,
+      54.9,
+      56.71,
+      57.35,
+      60.04,
+      62.93,
+      65.16,
+      65.53,
+      65.99,
+      67.28,
+      67.84,
+      69.14,
+      71.1,
+      74.33,
+      78.35
+    ],
+    "rise_events": [
+      {
+        "time": 0.17,
+        "ms": 233.0,
+        "step_db": 31.9,
+        "peak_dbfs": -39.3
+      },
+      {
+        "time": 11.96,
+        "ms": 41.0,
+        "step_db": 6.2,
+        "peak_dbfs": -19.1
+      },
+      {
+        "time": 20.27,
+        "ms": 410.0,
+        "step_db": 6.5,
+        "peak_dbfs": -24.3
+      },
+      {
+        "time": 38.43,
+        "ms": 103.0,
+        "step_db": 6.4,
+        "peak_dbfs": -27.0
+      },
+      {
+        "time": 43.6,
+        "ms": 68.0,
+        "step_db": 10.8,
+        "peak_dbfs": -27.5
+      },
+      {
+        "time": 43.75,
+        "ms": 79.0,
+        "step_db": 8.2,
+        "peak_dbfs": -25.2
+      },
+      {
+        "time": 53.43,
+        "ms": 138.0,
+        "step_db": 7.6,
+        "peak_dbfs": -24.2
+      }
+    ],
+    "gaps": [
+      [
+        0.0,
+        0.61
+      ],
+      [
+        4.4,
+        5.02
+      ],
+      [
+        7.37,
+        8.08
+      ],
+      [
+        11.54,
+        12.17
+      ],
+      [
+        15.15,
+        15.83
+      ],
+      [
+        19.91,
+        21.09
+      ],
+      [
+        28.84,
+        30.0
+      ],
+      [
+        38.2,
+        38.91
+      ],
+      [
+        43.22,
+        44.01
+      ],
+      [
+        48.83,
+        49.48
+      ],
+      [
+        53.32,
+        53.94
+      ],
+      [
+        67.96,
+        68.62
+      ],
+      [
+        79.33,
+        80.0
+      ]
+    ]
+  },
+  "video": {
+    "start": 80.0,
+    "end": 941.0,
+    "duration": 861.0,
+    "level": {
+      "integrated_lufs": -14.9,
+      "loudness_range_lu": 2.5,
+      "lra_lower_lufs": -16.2,
+      "lra_upper_lufs": -13.7,
+      "true_peak_dbtp": -2.3,
+      "short_term_lufs": {
+        "min": -32.9,
+        "p10": -16.2,
+        "median": -15.1,
+        "p90": -14.0,
+        "max": -12.4
+      },
+      "momentary_lufs": {
+        "min": -36.4,
+        "p10": -20.6,
+        "median": -15.0,
+        "p90": -12.8,
+        "max": -9.8
+      }
+    },
+    "audio_and_background": {
+      "speech_lufs": -14.2,
+      "gap_lufs": -23.9,
+      "short_pause_lufs": -23.9,
+      "speech_minus_gap_db": 9.7,
+      "speech_minus_pause_db": 9.7,
+      "gap_minus_pause_db": 0.0,
+      "flat_dbfs": {
+        "speech": -17.1,
+        "gap": -24.9,
+        "short_pause": -24.4
+      },
+      "audio_band_300_4000_hz_dbfs": {
+        "speech": -20.7,
+        "gap": -31.9,
+        "short_pause": -32.1,
+        "speech_minus_gap_db": 11.1
+      },
+      "ducking_estimate": {
+        "sub_22_64_hz_during_speech_dbfs": -30.5,
+        "sub_22_64_hz_in_gap_dbfs": -31.0,
+        "sub_difference_db": -0.5,
+        "side_channel_during_speech_dbfs": -32.5,
+        "side_channel_in_gap_dbfs": -31.4,
+        "side_difference_db": 1.1
+      },
+      "gap": {
+        "count": 101,
+        "share_percent": 10.3,
+        "total_seconds": 88.4,
+        "longest_seconds": 3.41,
+        "median_seconds": 0.82,
+        "per_minute": 7.0
+      },
+      "short_pause": {
+        "count": 232,
+        "share_percent": 9.6
+      },
+      "speech_share_percent": 80.1,
+      "gap_profile": [
+        {
+          "after_audio_ends_seconds": 0.2,
+          "lufs": -23.9,
+          "gap_count": 101
+        },
+        {
+          "after_audio_ends_seconds": 0.4,
+          "lufs": -24.2,
+          "gap_count": 95
+        },
+        {
+          "after_audio_ends_seconds": 0.6,
+          "lufs": -23.7,
+          "gap_count": 43
+        },
+        {
+          "after_audio_ends_seconds": 0.8,
+          "lufs": -23.2,
+          "gap_count": 12
+        },
+        {
+          "after_audio_ends_seconds": 1.0,
+          "lufs": -23.7,
+          "gap_count": 6
+        }
+      ]
+    },
+    "spectrum": {
+      "gap": {
+        "octave_db": {
+          "31.5": -8.8,
+          "63": -4.9,
+          "125": -6.3,
+          "250": -8.9,
+          "500": -9.8,
+          "1000": -13.5,
+          "2000": -17.3,
+          "4000": -20.7,
+          "8000": -25.6,
+          "16000": -31.2
+        },
+        "total_dbfs": -25.0,
+        "balance_percent": {
+          "sub": 29.31,
+          "bass": 46.85,
+          "mid": 23.21,
+          "high": 0.52,
+          "air": 0.11
+        },
+        "balance_db": {
+          "sub": -5.3,
+          "bass": -3.3,
+          "mid": -6.3,
+          "high": -22.9,
+          "air": -29.4
+        },
+        "center_hz": 282.0,
+        "center_median_hz": 331.0,
+        "measured_seconds": 65.2
+      },
+      "speech": {
+        "octave_db": {
+          "31.5": -15.3,
+          "63": -12.2,
+          "125": -7.9,
+          "250": -5.5,
+          "500": -6.5,
+          "1000": -10.4,
+          "2000": -13.0,
+          "4000": -13.7,
+          "8000": -12.4,
+          "16000": -22.5
+        },
+        "total_dbfs": -17.2,
+        "balance_percent": {
+          "sub": 5.13,
+          "bass": 36.62,
+          "mid": 49.8,
+          "high": 7.5,
+          "air": 0.95
+        },
+        "balance_db": {
+          "sub": -12.9,
+          "bass": -4.4,
+          "mid": -3.0,
+          "high": -11.2,
+          "air": -20.2
+        },
+        "center_hz": 1075.0,
+        "center_median_hz": 627.0,
+        "measured_seconds": 663.5
+      },
+      "all": {
+        "octave_db": {
+          "31.5": -14.4,
+          "63": -11.6,
+          "125": -7.9,
+          "250": -5.6,
+          "500": -6.6,
+          "1000": -10.6,
+          "2000": -13.1,
+          "4000": -13.8,
+          "8000": -12.4,
+          "16000": -22.6
+        },
+        "total_dbfs": -17.9,
+        "balance_percent": {
+          "sub": 6.32,
+          "bass": 37.01,
+          "mid": 48.53,
+          "high": 7.22,
+          "air": 0.92
+        },
+        "balance_db": {
+          "sub": -12.0,
+          "bass": -4.3,
+          "mid": -3.1,
+          "high": -11.4,
+          "air": -20.4
+        },
+        "center_hz": 1058.0,
+        "center_median_hz": 574.0,
+        "measured_seconds": 861.0
+      }
+    },
+    "music": {
+      "pulse_full_section": null,
+      "pulse": {
+        "window_seconds": 12.0,
+        "step_seconds": 6.0,
+        "window": 142,
+        "threshold_p99": 0.114,
+        "shuffled_median": 0.068,
+        "comb_median": 0.176,
+        "comb_maximum": 0.578,
+        "pulsed_window_percent": 66.9,
+        "strong_pulse_percent": 45.1,
+        "tempo_clusters": [
+          {
+            "bpm": 104.5,
+            "window": 60,
+            "share_percent": 42.3
+          },
+          {
+            "bpm": 97.6,
+            "window": 20,
+            "share_percent": 14.1
+          },
+          {
+            "bpm": 106.2,
+            "window": 6,
+            "share_percent": 4.2
+          },
+          {
+            "bpm": 101.2,
+            "window": 4,
+            "share_percent": 2.8
+          },
+          {
+            "bpm": 138.7,
+            "window": 4,
+            "share_percent": 2.8
+          },
+          {
+            "bpm": 93.0,
+            "window": 1,
+            "share_percent": 0.7
+          }
+        ],
+        "sections": [
+          {
+            "start": 80.0,
+            "end": 116.0,
+            "bpm": 97.6,
+            "comb": 0.37
+          },
+          {
+            "start": 110.0,
+            "end": 146.0,
+            "bpm": 101.2,
+            "comb": 0.19
+          },
+          {
+            "start": 170.0,
+            "end": 260.0,
+            "bpm": 104.8,
+            "comb": 0.3
+          },
+          {
+            "start": 266.0,
+            "end": 362.0,
+            "bpm": 105.3,
+            "comb": 0.36
+          },
+          {
+            "start": 374.0,
+            "end": 404.0,
+            "bpm": 97.9,
+            "comb": 0.14
+          },
+          {
+            "start": 422.0,
+            "end": 458.0,
+            "bpm": 103.0,
+            "comb": 0.29
+          },
+          {
+            "start": 482.0,
+            "end": 530.0,
+            "bpm": 104.0,
+            "comb": 0.37
+          },
+          {
+            "start": 524.0,
+            "end": 542.0,
+            "bpm": 139.5,
+            "comb": 0.27
+          },
+          {
+            "start": 536.0,
+            "end": 566.0,
+            "bpm": 104.0,
+            "comb": 0.45
+          },
+          {
+            "start": 584.0,
+            "end": 602.0,
+            "bpm": 103.4,
+            "comb": 0.35
+          },
+          {
+            "start": 602.0,
+            "end": 650.0,
+            "bpm": 104.0,
+            "comb": 0.28
+          },
+          {
+            "start": 656.0,
+            "end": 728.0,
+            "bpm": 97.0,
+            "comb": 0.2
+          },
+          {
+            "start": 752.0,
+            "end": 794.0,
+            "bpm": 104.1,
+            "comb": 0.16
+          },
+          {
+            "start": 788.0,
+            "end": 812.0,
+            "bpm": 104.0,
+            "comb": 0.21
+          },
+          {
+            "start": 830.0,
+            "end": 860.0,
+            "bpm": 106.2,
+            "comb": 0.13
+          }
+        ],
+        "windows": [
+          [
+            80.0,
+            96.8,
+            0.482
+          ],
+          [
+            86.0,
+            97.6,
+            0.518
+          ],
+          [
+            92.0,
+            97.6,
+            0.349
+          ],
+          [
+            98.0,
+            98.4,
+            0.301
+          ],
+          [
+            104.0,
+            98.4,
+            0.196
+          ],
+          [
+            110.0,
+            101.3,
+            0.127
+          ],
+          [
+            116.0,
+            101.3,
+            0.125
+          ],
+          [
+            122.0,
+            92.3,
+            0.09
+          ],
+          [
+            128.0,
+            101.1,
+            0.262
+          ],
+          [
+            134.0,
+            101.1,
+            0.241
+          ],
+          [
+            140.0,
+            117.6,
+            0.079
+          ],
+          [
+            146.0,
+            132.6,
+            0.074
+          ],
+          [
+            152.0,
+            120.0,
+            0.097
+          ],
+          [
+            158.0,
+            122.4,
+            0.094
+          ],
+          [
+            164.0,
+            142.9,
+            0.093
+          ],
+          [
+            170.0,
+            104.7,
+            0.27
+          ],
+          [
+            176.0,
+            104.8,
+            0.45
+          ],
+          [
+            182.0,
+            104.8,
+            0.382
+          ],
+          [
+            188.0,
+            104.8,
+            0.451
+          ],
+          [
+            194.0,
+            104.8,
+            0.421
+          ],
+          [
+            200.0,
+            104.8,
+            0.37
+          ],
+          [
+            206.0,
+            104.8,
+            0.374
+          ],
+          [
+            212.0,
+            105.3,
+            0.245
+          ],
+          [
+            218.0,
+            105.7,
+            0.144
+          ],
+          [
+            224.0,
+            98.0,
+            0.1
+          ],
+          [
+            230.0,
+            104.8,
+            0.14
+          ],
+          [
+            236.0,
+            105.3,
+            0.209
+          ],
+          [
+            242.0,
+            105.3,
+            0.246
+          ],
+          [
+            248.0,
+            105.3,
+            0.249
+          ],
+          [
+            254.0,
+            107.1,
+            0.158
+          ],
+          [
+            260.0,
+            107.1,
+            0.11
+          ],
+          [
+            266.0,
+            104.8,
+            0.488
+          ],
+          [
+            272.0,
+            105.3,
+            0.548
+          ],
+          [
+            278.0,
+            105.3,
+            0.516
+          ],
+          [
+            284.0,
+            105.3,
+            0.443
+          ],
+          [
+            290.0,
+            104.8,
+            0.497
+          ],
+          [
+            296.0,
+            105.3,
+            0.493
+          ],
+          [
+            302.0,
+            104.8,
+            0.358
+          ],
+          [
+            308.0,
+            105.3,
+            0.284
+          ],
+          [
+            314.0,
+            104.8,
+            0.275
+          ],
+          [
+            320.0,
+            104.8,
+            0.151
+          ],
+          [
+            326.0,
+            104.8,
+            0.202
+          ],
+          [
+            332.0,
+            105.3,
+            0.289
+          ],
+          [
+            338.0,
+            105.3,
+            0.239
+          ],
+          [
+            344.0,
+            105.3,
+            0.278
+          ],
+          [
+            350.0,
+            105.3,
+            0.327
+          ],
+          [
+            356.0,
+            105.3,
+            0.111
+          ],
+          [
+            362.0,
+            92.8,
+            0.106
+          ],
+          [
+            368.0,
+            98.4,
+            0.109
+          ],
+          [
+            374.0,
+            97.6,
+            0.13
+          ],
+          [
+            380.0,
+            97.8,
+            0.129
+          ],
+          [
+            386.0,
+            98.0,
+            0.173
+          ],
+          [
+            392.0,
+            98.4,
+            0.114
+          ],
+          [
+            398.0,
+            97.6,
+            0.112
+          ],
+          [
+            404.0,
+            95.8,
+            0.091
+          ],
+          [
+            410.0,
+            140.4,
+            0.05
+          ],
+          [
+            416.0,
+            96.8,
+            0.083
+          ],
+          [
+            422.0,
+            102.6,
+            0.123
+          ],
+          [
+            428.0,
+            103.0,
+            0.367
+          ],
+          [
+            434.0,
+            103.0,
+            0.354
+          ],
+          [
+            440.0,
+            103.0,
+            0.333
+          ],
+          [
+            446.0,
+            102.9,
+            0.249
+          ],
+          [
+            452.0,
+            102.9,
+            0.094
+          ],
+          [
+            458.0,
+            103.9,
+            0.089
+          ],
+          [
+            464.0,
+            103.0,
+            0.071
+          ],
+          [
+            470.0,
+            103.0,
+            0.091
+          ],
+          [
+            476.0,
+            87.6,
+            0.071
+          ],
+          [
+            482.0,
+            103.0,
+            0.2
+          ],
+          [
+            488.0,
+            103.0,
+            0.29
+          ],
+          [
+            494.0,
+            103.9,
+            0.245
+          ],
+          [
+            500.0,
+            104.0,
+            0.316
+          ],
+          [
+            506.0,
+            104.1,
+            0.549
+          ],
+          [
+            512.0,
+            104.3,
+            0.566
+          ],
+          [
+            518.0,
+            104.3,
+            0.402
+          ],
+          [
+            524.0,
+            139.5,
+            0.198
+          ],
+          [
+            530.0,
+            139.5,
+            0.35
+          ],
+          [
+            536.0,
+            104.0,
+            0.258
+          ],
+          [
+            542.0,
+            103.9,
+            0.5
+          ],
+          [
+            548.0,
+            103.9,
+            0.578
+          ],
+          [
+            554.0,
+            104.0,
+            0.47
+          ],
+          [
+            560.0,
+            103.4,
+            0.076
+          ],
+          [
+            566.0,
+            132.6,
+            0.061
+          ],
+          [
+            572.0,
+            93.4,
+            0.078
+          ],
+          [
+            578.0,
+            137.9,
+            0.24
+          ],
+          [
+            584.0,
+            103.4,
+            0.321
+          ],
+          [
+            590.0,
+            103.4,
+            0.388
+          ],
+          [
+            596.0,
+            137.9,
+            0.297
+          ],
+          [
+            602.0,
+            103.4,
+            0.369
+          ],
+          [
+            608.0,
+            103.9,
+            0.347
+          ],
+          [
+            614.0,
+            104.1,
+            0.334
+          ],
+          [
+            620.0,
+            104.0,
+            0.336
+          ],
+          [
+            626.0,
+            104.7,
+            0.09
+          ],
+          [
+            632.0,
+            104.3,
+            0.124
+          ],
+          [
+            638.0,
+            104.8,
+            0.143
+          ],
+          [
+            644.0,
+            105.7,
+            0.083
+          ],
+          [
+            650.0,
+            96.3,
+            0.116
+          ],
+          [
+            656.0,
+            98.4,
+            0.186
+          ],
+          [
+            662.0,
+            98.0,
+            0.188
+          ],
+          [
+            668.0,
+            96.8,
+            0.237
+          ],
+          [
+            674.0,
+            97.2,
+            0.227
+          ],
+          [
+            680.0,
+            96.8,
+            0.23
+          ],
+          [
+            686.0,
+            96.8,
+            0.216
+          ],
+          [
+            692.0,
+            114.8,
+            0.101
+          ],
+          [
+            698.0,
+            98.0,
+            0.117
+          ],
+          [
+            704.0,
+            97.6,
+            0.238
+          ],
+          [
+            710.0,
+            96.8,
+            0.219
+          ],
+          [
+            716.0,
+            96.4,
+            0.186
+          ],
+          [
+            722.0,
+            93.0,
+            0.179
+          ],
+          [
+            728.0,
+            93.8,
+            0.069
+          ],
+          [
+            734.0,
+            104.8,
+            0.126
+          ],
+          [
+            740.0,
+            104.8,
+            0.095
+          ],
+          [
+            746.0,
+            134.1,
+            0.093
+          ],
+          [
+            752.0,
+            103.9,
+            0.134
+          ],
+          [
+            758.0,
+            104.1,
+            0.213
+          ],
+          [
+            764.0,
+            104.3,
+            0.151
+          ],
+          [
+            770.0,
+            104.7,
+            0.111
+          ],
+          [
+            776.0,
+            104.0,
+            0.122
+          ],
+          [
+            782.0,
+            104.6,
+            0.195
+          ],
+          [
+            788.0,
+            102.6,
+            0.128
+          ],
+          [
+            794.0,
+            104.0,
+            0.241
+          ],
+          [
+            800.0,
+            104.0,
+            0.271
+          ],
+          [
+            806.0,
+            103.9,
+            0.107
+          ],
+          [
+            812.0,
+            105.9,
+            0.08
+          ],
+          [
+            818.0,
+            79.7,
+            0.094
+          ],
+          [
+            824.0,
+            80.3,
+            0.082
+          ],
+          [
+            830.0,
+            106.2,
+            0.126
+          ],
+          [
+            836.0,
+            105.9,
+            0.142
+          ],
+          [
+            842.0,
+            106.2,
+            0.153
+          ],
+          [
+            848.0,
+            106.2,
+            0.116
+          ],
+          [
+            854.0,
+            102.6,
+            0.053
+          ],
+          [
+            860.0,
+            107.1,
+            0.07
+          ],
+          [
+            866.0,
+            104.3,
+            0.076
+          ],
+          [
+            872.0,
+            104.0,
+            0.071
+          ],
+          [
+            878.0,
+            111.6,
+            0.075
+          ],
+          [
+            884.0,
+            88.9,
+            0.067
+          ],
+          [
+            890.0,
+            87.0,
+            0.064
+          ],
+          [
+            896.0,
+            111.1,
+            0.083
+          ],
+          [
+            902.0,
+            115.4,
+            0.073
+          ],
+          [
+            908.0,
+            97.6,
+            0.093
+          ],
+          [
+            914.0,
+            104.3,
+            0.069
+          ],
+          [
+            920.0,
+            104.8,
+            0.07
+          ],
+          [
+            926.0,
+            105.3,
+            0.096
+          ]
+        ]
+      },
+      "tone": {
+        "in_gaps_60_2000_hz": {
+          "pitch_class_percent": {
+            "C": 10.6,
+            "C#": 6.3,
+            "D": 9.5,
+            "D#": 3.8,
+            "E": 12.1,
+            "F": 5.3,
+            "F#": 7.6,
+            "G": 12.9,
+            "G#": 2.8,
+            "A": 7.2,
+            "A#": 3.6,
+            "B": 18.2
+          },
+          "key": {
+            "best": "E min",
+            "r": 0.79,
+            "second": "G maj",
+            "r2": 0.74,
+            "third": "B min",
+            "r3": 0.71
+          },
+          "tuning_deviation_cents": 15.2,
+          "peak_count": 11546
+        },
+        "side_channel_full_duration_60_2000_hz": {
+          "pitch_class_percent": {
+            "C": 8.9,
+            "C#": 4.7,
+            "D": 9.9,
+            "D#": 4.3,
+            "E": 13.2,
+            "F": 5.0,
+            "F#": 8.7,
+            "G": 15.8,
+            "G#": 2.4,
+            "A": 6.9,
+            "A#": 3.9,
+            "B": 16.3
+          },
+          "key": {
+            "best": "E min",
+            "r": 0.87,
+            "second": "G maj",
+            "r2": 0.83,
+            "third": "B min",
+            "r3": 0.68
+          },
+          "tuning_deviation_cents": 14.8,
+          "peak_count": 187011
+        },
+        "note": "Random pitches have a tuning deviation of 25 cents; a value near 25 means there is little pitched music or the measurement is unreliable"
+      },
+      "audio_region": {
+        "in_gaps_strongest_peak_over_150_hz": {
+          "p10_hz": 170.0,
+          "median_hz": 294.0,
+          "p90_hz": 649.0,
+          "p10_note": "E3",
+          "median_note": "D4",
+          "p90_note": "E5",
+          "n": 1282
+        },
+        "in_gaps_start_peak_30_130_hz": {
+          "p10_hz": 41.0,
+          "median_hz": 65.0,
+          "p90_hz": 116.0,
+          "p10_note": "E1",
+          "median_note": "C2",
+          "p90_note": "A#2",
+          "n": 1268
+        },
+        "new_audio_strongest_frequency": {
+          "p10_hz": 47.0,
+          "median_hz": 117.0,
+          "p90_hz": 480.0,
+          "p10_note": "F#1",
+          "median_note": "A#2",
+          "p90_note": "A#4",
+          "n": 220
+        },
+        "new_audio_strongest_frequency_over_150_hz": {
+          "p10_hz": 176.0,
+          "median_hz": 331.0,
+          "p90_hz": 706.0,
+          "p10_note": "F3",
+          "median_note": "E4",
+          "p90_note": "F5",
+          "n": 220
+        }
+      },
+      "note_density": {
+        "gap_event_seconds": 3.44,
+        "sensitive_threshold_3": 4.65,
+        "strict_threshold_6": 2.42,
+        "measured_gap_seconds": 66.2
+      },
+      "attack": {
+        "event_rise": {
+          "measured_event": 218,
+          "rise_ms": {
+            "p25": 9.0,
+            "median": 21.0,
+            "p75": 38.0
+          },
+          "hard_under_15ms_percent": 40.8,
+          "medium_15_60ms_percent": 42.7,
+          "soft_over_60ms_percent": 16.5,
+          "definition": "Time for the envelope to rise from 10% to 90% at the frequencies added by each event; measurement floor ~10 ms (~17 ms for events below 500 Hz)."
+        },
+        "rise_events": {
+          "count": 57,
+          "in_gap_10_seconds": 8.6,
+          "rise_ms": {
+            "p25": 43.0,
+            "median": 81.0,
+            "p75": 210.0
+          },
+          "slow_over_100ms_percent": 43.9,
+          "step_db_median": 7.9,
+          "definition": "Each moment within a gap when the full mix’s 50 ms RMS level rises by at least 6 dB; measurement floor ~40 ms."
+        }
+      }
+    },
+    "effects": {
+      "in_gap_10_seconds": {
+        "threshold_4": {
+          "all": 34.4,
+          "low_40_200": 8.2,
+          "mid_200_2000": 20.2,
+          "high_over_2000": 25.1
+        },
+        "threshold_3": {
+          "all": 46.5,
+          "low_40_200": 11.8,
+          "mid_200_2000": 28.4,
+          "high_over_2000": 31.3
+        },
+        "threshold_6": {
+          "all": 24.2,
+          "low_40_200": 4.8,
+          "mid_200_2000": 13.7,
+          "high_over_2000": 18.4
+        }
+      },
+      "band_share_percent": {
+        "low": 15.3,
+        "mid": 37.8,
+        "high": 46.9
+      },
+      "added_energy_average_share_percent": {
+        "low": 46.2,
+        "mid": 47.6,
+        "high": 6.2
+      },
+      "event_count": 228,
+      "sub_22_64_hz_per_10_seconds": {
+        "under_speech": 7.0,
+        "in_gap": 4.7,
+        "note": "Band least affected by speech (p and b plosives still bleed through slightly)"
+      }
+    },
+    "stereo": {
+      "mid_side_db": {
+        "all": 14.3,
+        "gap": 5.3,
+        "speech": 15.3
+      },
+      "gap_band_mid_side_db": {
+        "sub": 7.4,
+        "bass": 5.4,
+        "mid": 3.2,
+        "high": 4.5,
+        "air": 6.5
+      },
+      "gap_side_share_percent": 22.7,
+      "gap_left_right_correlation": 0.55
+    },
+    "narrator": {
+      "median_hz": 107.8,
+      "p10_hz": 80.7,
+      "p90_hz": 159.3,
+      "note": "A2",
+      "measured_frame": 8069,
+      "voiced_share_percent": 78.0
+    }
+  },
+  "hook_end": {
+    "moment": 80.0,
+    "previous_5_seconds_lufs": -15.6,
+    "next_5_seconds_lufs": -15.6,
+    "step_db": 0.1,
+    "background_previous_10_seconds_lufs": -25.5,
+    "background_next_10_seconds_lufs": -25.7,
+    "background_step_db": -0.2,
+    "sub_22_64_step_db": 0.2,
+    "side_channel_step_db": 0.5,
+    "quietest_moment": {
+      "time": 80.0,
+      "momentary_lufs": -25.7
+    },
+    "loudest_moment": {
+      "time": 79.3,
+      "momentary_lufs": -12.6
+    },
+    "gaps": [
+      [
+        79.33,
+        80.51
+      ]
+    ],
+    "strongest_events": [
+      {
+        "time": 80.07,
+        "power": 7.4,
+        "band": "mid",
+        "peak_hz": 392.0
+      },
+      {
+        "time": 79.71,
+        "power": 6.0,
+        "band": "high",
+        "peak_hz": 165.0
+      },
+      {
+        "time": 80.36,
+        "power": 5.5,
+        "band": "low",
+        "peak_hz": 82.0
+      }
+    ],
+    "low_peak": {
+      "time": 79.01,
+      "multiple": 14.8,
+      "note": "The highest instant of power below 250 Hz (T−2..T+2), as a multiple of the previous 60-second median"
+    },
+    "momentary_lufs_curve": [
+      [
+        70.1,
+        -14.5
+      ],
+      [
+        70.3,
+        -15.1
+      ],
+      [
+        70.5,
+        -15.9
+      ],
+      [
+        70.7,
+        -15.5
+      ],
+      [
+        70.9,
+        -14.6
+      ],
+      [
+        71.1,
+        -15.3
+      ],
+      [
+        71.3,
+        -17.1
+      ],
+      [
+        71.5,
+        -18.3
+      ],
+      [
+        71.7,
+        -13.3
+      ],
+      [
+        71.9,
+        -13.5
+      ],
+      [
+        72.1,
+        -21.4
+      ],
+      [
+        72.3,
+        -14.5
+      ],
+      [
+        72.5,
+        -13.9
+      ],
+      [
+        72.7,
+        -15.8
+      ],
+      [
+        72.9,
+        -15.5
+      ],
+      [
+        73.1,
+        -16.8
+      ],
+      [
+        73.3,
+        -11.8
+      ],
+      [
+        73.5,
+        -11.2
+      ],
+      [
+        73.7,
+        -16.8
+      ],
+      [
+        73.9,
+        -17.5
+      ],
+      [
+        74.1,
+        -13.6
+      ],
+      [
+        74.3,
+        -14.8
+      ],
+      [
+        74.5,
+        -15.7
+      ],
+      [
+        74.7,
+        -14.7
+      ],
+      [
+        74.9,
+        -14.8
+      ],
+      [
+        75.1,
+        -13.9
+      ],
+      [
+        75.3,
+        -16.3
+      ],
+      [
+        75.5,
+        -18.9
+      ],
+      [
+        75.7,
+        -17.3
+      ],
+      [
+        75.9,
+        -14.2
+      ],
+      [
+        76.1,
+        -14.6
+      ],
+      [
+        76.3,
+        -21.6
+      ],
+      [
+        76.5,
+        -23.6
+      ],
+      [
+        76.7,
+        -16.1
+      ],
+      [
+        76.9,
+        -13.3
+      ],
+      [
+        77.1,
+        -14.8
+      ],
+      [
+        77.3,
+        -16.1
+      ],
+      [
+        77.5,
+        -15.2
+      ],
+      [
+        77.7,
+        -13.4
+      ],
+      [
+        77.9,
+        -13.7
+      ],
+      [
+        78.1,
+        -13.7
+      ],
+      [
+        78.3,
+        -13.5
+      ],
+      [
+        78.5,
+        -17.8
+      ],
+      [
+        78.7,
+        -15.2
+      ],
+      [
+        78.9,
+        -14.7
+      ],
+      [
+        79.1,
+        -14.5
+      ],
+      [
+        79.3,
+        -12.6
+      ],
+      [
+        79.5,
+        -15.5
+      ],
+      [
+        79.7,
+        -24.5
+      ],
+      [
+        79.9,
+        -25.4
+      ],
+      [
+        80.1,
+        -25.6
+      ],
+      [
+        80.3,
+        -25.1
+      ],
+      [
+        80.5,
+        -24.2
+      ],
+      [
+        80.7,
+        -15.4
+      ],
+      [
+        80.9,
+        -13.2
+      ],
+      [
+        81.1,
+        -14.9
+      ],
+      [
+        81.3,
+        -15.6
+      ],
+      [
+        81.5,
+        -16.0
+      ],
+      [
+        81.7,
+        -15.3
+      ],
+      [
+        81.9,
+        -12.6
+      ],
+      [
+        82.1,
+        -13.6
+      ],
+      [
+        82.3,
+        -15.5
+      ],
+      [
+        82.5,
+        -16.6
+      ],
+      [
+        82.7,
+        -16.9
+      ],
+      [
+        82.9,
+        -16.1
+      ],
+      [
+        83.1,
+        -17.9
+      ],
+      [
+        83.3,
+        -18.5
+      ],
+      [
+        83.5,
+        -17.8
+      ],
+      [
+        83.7,
+        -16.1
+      ],
+      [
+        83.9,
+        -18.4
+      ],
+      [
+        84.1,
+        -27.5
+      ],
+      [
+        84.3,
+        -17.5
+      ],
+      [
+        84.5,
+        -12.1
+      ],
+      [
+        84.7,
+        -12.5
+      ],
+      [
+        84.9,
+        -13.8
+      ],
+      [
+        85.1,
+        -13.2
+      ],
+      [
+        85.3,
+        -14.2
+      ],
+      [
+        85.5,
+        -14.9
+      ],
+      [
+        85.7,
+        -15.4
+      ],
+      [
+        85.9,
+        -15.3
+      ],
+      [
+        86.1,
+        -15.0
+      ],
+      [
+        86.3,
+        -14.9
+      ],
+      [
+        86.5,
+        -15.3
+      ],
+      [
+        86.7,
+        -14.3
+      ],
+      [
+        86.9,
+        -15.8
+      ],
+      [
+        87.1,
+        -18.7
+      ],
+      [
+        87.3,
+        -18.4
+      ],
+      [
+        87.5,
+        -17.9
+      ],
+      [
+        87.7,
+        -18.8
+      ],
+      [
+        87.9,
+        -15.1
+      ],
+      [
+        88.1,
+        -13.9
+      ],
+      [
+        88.3,
+        -15.4
+      ],
+      [
+        88.5,
+        -18.3
+      ],
+      [
+        88.7,
+        -27.7
+      ],
+      [
+        88.9,
+        -29.0
+      ],
+      [
+        89.1,
+        -18.2
+      ],
+      [
+        89.3,
+        -14.1
+      ],
+      [
+        89.5,
+        -14.4
+      ],
+      [
+        89.7,
+        -14.2
+      ],
+      [
+        89.9,
+        -13.6
+      ]
+    ]
+  },
+  "plosive_check": {
+    "words_starting_with_p_or_b": 169,
+    "nearby_sub_event_percent": 25.4,
+    "other_word": 2191,
+    "other_nearby_sub_event_percent": 13.8,
+    "note": "Share of words with a 22–64 Hz event from 0.10 s before to 0.15 s after the word begins; the difference reflects narrator bleed into this band"
+  },
+  "band_width": {
+    "one_third_octave_db": {
+      "25": -13.2,
+      "31": -12.2,
+      "39": -7.0,
+      "50": -8.9,
+      "62": -8.3,
+      "79": -4.8,
+      "99": -2.7,
+      "125": -4.3,
+      "157": -2.7,
+      "198": 0.0,
+      "250": -0.9,
+      "315": -2.0,
+      "397": -0.8,
+      "500": -2.1,
+      "630": -3.1,
+      "794": -5.5,
+      "1000": -5.5,
+      "1260": -7.2,
+      "1587": -7.7,
+      "2000": -10.0,
+      "2520": -7.9,
+      "3175": -8.6,
+      "4000": -8.9,
+      "5040": -9.7,
+      "6350": -6.7,
+      "8000": -6.7,
+      "10079": -11.3,
+      "12699": -13.5,
+      "16000": -22.8,
+      "20159": -92.2
+    },
+    "note": "Average spectrum over the full duration, relative to the strongest band"
+  },
+  "unmeasured": [
+    "Mid- and high-frequency effects beneath speech could not be separated from the narrator’s syllables; only events in the 22–64 Hz band were counted under speech.",
+    "Music and effects are not on separate channels: event counts combine both, and musical notes could not be distinguished from effects.",
+    "Source audio is AAC at 128 kb/s: frequencies above 16 kHz were cut by the codec, so the air band may actually be higher.",
+    "The codec suppresses the side channel while the narrator speaks; therefore, the estimate of ducking inferred from the side channel is an upper bound.",
+    "A beat rate of 80–160 beats/min was assumed; half-time, double-time, and related 3:2 tempos cannot be distinguished.",
+    "The gaps are too short to determine key and mode reliably; relative major and minor (the same notes) could not be distinguished.",
+    "Instrument type, timbre, reverberation time, and speaking rate were not measured."
+  ]
+}

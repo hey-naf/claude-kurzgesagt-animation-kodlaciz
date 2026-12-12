@@ -1,0 +1,14 @@
+# Generated files stay out of the repository; rendering commands recreate them.
+engine/node_modules/
+# Render outputs: videos, inspection frames, and contact sheets
+stories/*/out/
+# Audio cues (written by render.mjs) and mixes (written by mix.py)
+stories/*/audio/
+# Raw AI Studio downloads; the mix uses the trimmed line files in voice/lines/ instead
+stories/*/voice/aistudio/
+# Rendered video samples are not committed
+*.mp4
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,78 @@
+{
+  "name": "sample_v4",
+  "fps": 60.0,
+  "start": 0.0,
+  "end": 40.0,
+  "hook": {
+    "duration": 40.0,
+    "hard_cut": 1,
+    "flow_transition": 3,
+    "short_jump": 2,
+    "hard_cuts_per_10_seconds": 0.25,
+    "flow_transitions_per_10_seconds": 0.75,
+    "hard_cut_share_percent": 25.0,
+    "transition_duration_median_seconds": 0.33,
+    "transition_duration_p10_seconds": 0.15,
+    "transition_duration_p90_seconds": 0.51,
+    "between_changes_median_seconds": 5.37,
+    "between_changes_p10_seconds": 1.75,
+    "between_changes_p90_seconds": 17.05,
+    "large_motion_time_percent": 2.7,
+    "medium_motion_time_percent": 9.2,
+    "static_time_percent": 46.2,
+    "changed_pixel_average_percent": 3.56,
+    "hard_cut_seconds": [
+      36.7
+    ],
+    "transition_seconds": [
+      [
+        5.37,
+        0.33
+      ],
+      [
+        6.08,
+        0.1
+      ],
+      [
+        30.08,
+        0.55
+      ]
+    ]
+  },
+  "body": {
+    "duration": 40.0,
+    "hard_cut": 1,
+    "flow_transition": 3,
+    "short_jump": 2,
+    "hard_cuts_per_10_seconds": 0.25,
+    "flow_transitions_per_10_seconds": 0.75,
+    "hard_cut_share_percent": 25.0,
+    "transition_duration_median_seconds": 0.33,
+    "transition_duration_p10_seconds": 0.15,
+    "transition_duration_p90_seconds": 0.51,
+    "between_changes_median_seconds": 5.37,
+    "between_changes_p10_seconds": 1.75,
+    "between_changes_p90_seconds": 17.05,
+    "large_motion_time_percent": 2.7,
+    "medium_motion_time_percent": 9.2,
+    "static_time_percent": 46.2,
+    "changed_pixel_average_percent": 3.56,
+    "hard_cut_seconds": [
+      36.7
+    ],
+    "transition_seconds": [
+      [
+        5.37,
+        0.33
+      ],
+      [
+        6.08,
+        0.1
+      ],
+      [
+        30.08,
+        0.55
+      ]
+    ]
+  }
+}

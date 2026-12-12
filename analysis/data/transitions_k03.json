@@ -1,0 +1,85 @@
+{
+  "name": "k03",
+  "fps": 60.0,
+  "start": 0.0,
+  "end": 73.0,
+  "hook": {
+    "duration": 60.0,
+    "hard_cut": 8,
+    "flow_transition": 1,
+    "short_jump": 1,
+    "hard_cuts_per_10_seconds": 1.33,
+    "flow_transitions_per_10_seconds": 0.17,
+    "hard_cut_share_percent": 88.9,
+    "transition_duration_median_seconds": 0.3,
+    "transition_duration_p10_seconds": 0.3,
+    "transition_duration_p90_seconds": 0.3,
+    "between_changes_median_seconds": 5.88,
+    "between_changes_p10_seconds": 2.26,
+    "between_changes_p90_seconds": 9.04,
+    "large_motion_time_percent": 0.8,
+    "medium_motion_time_percent": 3.2,
+    "static_time_percent": 40.4,
+    "changed_pixel_average_percent": 1.97,
+    "hard_cut_seconds": [
+      6.52,
+      15.32,
+      17.55,
+      21.67,
+      29.23,
+      36.98,
+      52.5,
+      54.77
+    ],
+    "transition_seconds": [
+      [
+        48.18,
+        0.3
+      ]
+    ]
+  },
+  "body": {
+    "duration": 73.0,
+    "hard_cut": 9,
+    "flow_transition": 3,
+    "short_jump": 1,
+    "hard_cuts_per_10_seconds": 1.23,
+    "flow_transitions_per_10_seconds": 0.41,
+    "hard_cut_share_percent": 75.0,
+    "transition_duration_median_seconds": 0.3,
+    "transition_duration_p10_seconds": 0.18,
+    "transition_duration_p90_seconds": 0.67,
+    "between_changes_median_seconds": 5.2,
+    "between_changes_p10_seconds": 2.27,
+    "between_changes_p90_seconds": 8.59,
+    "large_motion_time_percent": 1.9,
+    "medium_motion_time_percent": 5.4,
+    "static_time_percent": 37.8,
+    "changed_pixel_average_percent": 2.72,
+    "hard_cut_seconds": [
+      6.52,
+      15.32,
+      17.55,
+      21.67,
+      29.23,
+      36.98,
+      52.5,
+      54.77,
+      61.22
+    ],
+    "transition_seconds": [
+      [
+        48.18,
+        0.3
+      ],
+      [
+        66.42,
+        0.77
+      ],
+      [
+        70.7,
+        0.15
+      ]
+    ]
+  }
+}

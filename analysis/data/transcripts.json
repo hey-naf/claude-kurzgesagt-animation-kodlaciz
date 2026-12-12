@@ -1,0 +1,2065 @@
+{
+  "_description": {
+    "source": "The channel’s own subtitles (text and punctuation) plus word start times from the auto-generated subtitles; the two lists were aligned.",
+    "silence": "When the time between the starts of two words exceeds 0.6 seconds, the excess is counted as silence (music and effects continue).",
+    "count": "Every numeral, plus number words from two through twelve, half, tens/dozens, and hundred through quadrillion. Adjacent numbers count as one expression. “One” and ordinal numbers are excluded.",
+    "sentence": "Based on periods, question marks, and exclamation marks in the channel’s subtitles. Section headings read aloud were counted as separate sentences.",
+    "time": "Seconds are measured from the beginning of the video. Before k01 there is a 12-second live-action store announcement."
+  },
+  "k01": {
+    "video_id": "fEjvSbI_PT4",
+    "title": "Dying Is Complicated",
+    "video_duration_seconds": 840,
+    "alignment_percent": 97.5,
+    "sections": {
+      "pre_roll_ad": {
+        "start_seconds": 0,
+        "end_seconds": 12.05,
+        "duration_seconds": 12.1,
+        "word": 29,
+        "word_seconds_overall": 2.41,
+        "word_seconds_while_speaking": 2.87,
+        "sentence": 3,
+        "sentence_average_words": 9.7,
+        "sentence_median_words": 8,
+        "sentence_most_long": 15,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 0.0,
+        "long_then_short": 0,
+        "you_percent": 3.4,
+        "i_percent": 0.0,
+        "we_percent": 3.4,
+        "negative_percent": 0.0,
+        "count": 0,
+        "count_per_minute": 0.0,
+        "first_number_seconds": null,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 2.0,
+        "silence_percent": 16.2,
+        "silence_count": 5,
+        "longest_gap_seconds": 1.65,
+        "longest_internal_gap_seconds": 1.2,
+        "sentences_starting_with_conjunction_percent": 33.3,
+        "but_sentence": 0,
+        "first_words": {
+          "our": 1,
+          "head": 1,
+          "and": 1
+        }
+      },
+      "hook": {
+        "start_seconds": 12.05,
+        "end_seconds": 70.25,
+        "duration_seconds": 58.2,
+        "word": 126,
+        "word_seconds_overall": 2.16,
+        "word_seconds_while_speaking": 2.83,
+        "sentence": 10,
+        "sentence_average_words": 12.6,
+        "sentence_median_words": 12.0,
+        "sentence_most_long": 18,
+        "short_sentence_percent": 10.0,
+        "long_sentence_percent": 0.0,
+        "long_then_short": 0,
+        "you_percent": 7.9,
+        "i_percent": 0.0,
+        "we_percent": 0.8,
+        "negative_percent": 4.0,
+        "count": 2,
+        "count_per_minute": 2.1,
+        "first_number_seconds": 22.2,
+        "question": 1,
+        "first_question_seconds": 42.3,
+        "silence_seconds": 13.8,
+        "silence_percent": 23.6,
+        "silence_count": 34,
+        "longest_gap_seconds": 1.7,
+        "longest_internal_gap_seconds": 1.7,
+        "sentences_starting_with_conjunction_percent": 10.0,
+        "but_sentence": 1,
+        "first_words": {
+          "your": 3,
+          "death": 2,
+          "for": 1,
+          "but": 1,
+          "what": 1,
+          "you": 1,
+          "let": 1
+        }
+      },
+      "title_question": {
+        "start_seconds": 70.25,
+        "end_seconds": 73.55,
+        "duration_seconds": 3.3,
+        "word": 7,
+        "word_seconds_overall": 2.12,
+        "word_seconds_while_speaking": 2.86,
+        "sentence": 1,
+        "sentence_average_words": 7.0,
+        "sentence_median_words": 7,
+        "sentence_most_long": 7,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 0.0,
+        "long_then_short": 0,
+        "you_percent": 0.0,
+        "i_percent": 0.0,
+        "we_percent": 0.0,
+        "negative_percent": 0.0,
+        "count": 0,
+        "count_per_minute": 0.0,
+        "first_number_seconds": null,
+        "question": 1,
+        "first_question_seconds": 70.4,
+        "silence_seconds": 0.9,
+        "silence_percent": 25.8,
+        "silence_count": 1,
+        "longest_gap_seconds": 1.45,
+        "longest_internal_gap_seconds": 0.5,
+        "sentences_starting_with_conjunction_percent": 0.0,
+        "but_sentence": 0,
+        "first_words": {
+          "what": 1
+        }
+      },
+      "body_1": {
+        "start_seconds": 73.55,
+        "end_seconds": 149.54,
+        "duration_seconds": 76.0,
+        "word": 195,
+        "word_seconds_overall": 2.57,
+        "word_seconds_while_speaking": 2.89,
+        "sentence": 11,
+        "sentence_average_words": 17.7,
+        "sentence_median_words": 15,
+        "sentence_most_long": 38,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 27.3,
+        "long_then_short": 0,
+        "you_percent": 8.7,
+        "i_percent": 0.0,
+        "we_percent": 0.0,
+        "negative_percent": 1.5,
+        "count": 4,
+        "count_per_minute": 3.2,
+        "first_number_seconds": 87.4,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 8.5,
+        "silence_percent": 11.1,
+        "silence_count": 31,
+        "longest_gap_seconds": 1.5,
+        "longest_internal_gap_seconds": 1.5,
+        "sentences_starting_with_conjunction_percent": 18.2,
+        "but_sentence": 0,
+        "first_words": {
+          "and": 2,
+          "if": 2,
+          "in": 1,
+          "your": 1,
+          "this": 1,
+          "wherever": 1,
+          "it": 1,
+          "less": 1
+        }
+      },
+      "sponsor_break": {
+        "start_seconds": 149.54,
+        "end_seconds": 229.24,
+        "duration_seconds": 79.7,
+        "word": 222,
+        "word_seconds_overall": 2.79,
+        "word_seconds_while_speaking": 3.27,
+        "sentence": 18,
+        "sentence_average_words": 12.3,
+        "sentence_median_words": 8.5,
+        "sentence_most_long": 34,
+        "short_sentence_percent": 33.3,
+        "long_sentence_percent": 11.1,
+        "long_then_short": 0,
+        "you_percent": 5.0,
+        "i_percent": 1.4,
+        "we_percent": 1.4,
+        "negative_percent": 0.5,
+        "count": 3,
+        "count_per_minute": 2.3,
+        "first_number_seconds": 164.6,
+        "question": 2,
+        "first_question_seconds": 154.6,
+        "silence_seconds": 11.7,
+        "silence_percent": 14.7,
+        "silence_count": 32,
+        "longest_gap_seconds": 3.7,
+        "longest_internal_gap_seconds": 3.7,
+        "sentences_starting_with_conjunction_percent": 16.7,
+        "but_sentence": 0,
+        "first_words": {
+          "and": 3,
+          "did": 2,
+          "your": 2,
+          "that's": 1,
+          "silence": 1,
+          "just": 1,
+          "in": 1,
+          "you": 1
+        }
+      },
+      "body_2": {
+        "start_seconds": 229.24,
+        "end_seconds": 732.85,
+        "duration_seconds": 503.6,
+        "word": 1309,
+        "word_seconds_overall": 2.6,
+        "word_seconds_while_speaking": 3.0,
+        "sentence": 89,
+        "sentence_average_words": 14.7,
+        "sentence_median_words": 14,
+        "sentence_most_long": 47,
+        "short_sentence_percent": 10.1,
+        "long_sentence_percent": 10.1,
+        "long_then_short": 3,
+        "you_percent": 4.7,
+        "i_percent": 0.0,
+        "we_percent": 0.1,
+        "negative_percent": 1.2,
+        "count": 8,
+        "count_per_minute": 1.0,
+        "first_number_seconds": 249.5,
+        "question": 2,
+        "first_question_seconds": 353.0,
+        "silence_seconds": 66.6,
+        "silence_percent": 13.2,
+        "silence_count": 245,
+        "longest_gap_seconds": 2.35,
+        "longest_internal_gap_seconds": 1.7,
+        "sentences_starting_with_conjunction_percent": 14.6,
+        "but_sentence": 7,
+        "first_words": {
+          "the": 10,
+          "but": 7,
+          "your": 7,
+          "as": 4,
+          "they": 4,
+          "and": 4,
+          "a": 3,
+          "this": 2
+        }
+      },
+      "closing": {
+        "start_seconds": 732.85,
+        "end_seconds": 762.15,
+        "duration_seconds": 29.3,
+        "word": 63,
+        "word_seconds_overall": 2.15,
+        "word_seconds_while_speaking": 2.87,
+        "sentence": 7,
+        "sentence_average_words": 9.0,
+        "sentence_median_words": 5,
+        "sentence_most_long": 24,
+        "short_sentence_percent": 57.1,
+        "long_sentence_percent": 0.0,
+        "long_then_short": 0,
+        "you_percent": 11.1,
+        "i_percent": 0.0,
+        "we_percent": 1.6,
+        "negative_percent": 0.0,
+        "count": 0,
+        "count_per_minute": 0.0,
+        "first_number_seconds": null,
+        "question": 4,
+        "first_question_seconds": 736.5,
+        "silence_seconds": 7.4,
+        "silence_percent": 25.1,
+        "silence_count": 14,
+        "longest_gap_seconds": 3.45,
+        "longest_internal_gap_seconds": 1.9,
+        "sentences_starting_with_conjunction_percent": 28.6,
+        "but_sentence": 2,
+        "first_words": {
+          "but": 2,
+          "your": 2,
+          "at": 1,
+          "when": 1,
+          "we": 1
+        }
+      },
+      "store": {
+        "start_seconds": 762.15,
+        "end_seconds": 823.0,
+        "duration_seconds": 60.9,
+        "word": 164,
+        "word_seconds_overall": 2.7,
+        "word_seconds_while_speaking": 3.22,
+        "sentence": 11,
+        "sentence_average_words": 14.9,
+        "sentence_median_words": 14,
+        "sentence_most_long": 20,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 0.0,
+        "long_then_short": 0,
+        "you_percent": 6.7,
+        "i_percent": 0.0,
+        "we_percent": 4.3,
+        "negative_percent": 0.6,
+        "count": 0,
+        "count_per_minute": 0.0,
+        "first_number_seconds": null,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 9.9,
+        "silence_percent": 16.3,
+        "silence_count": 28,
+        "longest_gap_seconds": 2.9,
+        "longest_internal_gap_seconds": 1.5,
+        "sentences_starting_with_conjunction_percent": 9.1,
+        "but_sentence": 1,
+        "first_words": {
+          "it's": 2,
+          "we": 1,
+          "but": 1,
+          "get": 1,
+          "the": 1,
+          "taking": 1,
+          "to": 1,
+          "complete": 1
+        }
+      },
+      "end_card": {
+        "start_seconds": 823.0,
+        "end_seconds": 840,
+        "duration_seconds": 17.0,
+        "word": 0
+      }
+    },
+    "hook_sentences": [
+      {
+        "seconds": 12.2,
+        "word": 12,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 20.6,
+        "word": 10,
+        "question": false,
+        "count": 1
+      },
+      {
+        "seconds": 25.6,
+        "word": 18,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 33.6,
+        "word": 11,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 37.2,
+        "word": 13,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 42.3,
+        "word": 5,
+        "question": true,
+        "count": 0
+      },
+      {
+        "seconds": 44.5,
+        "word": 12,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 49.8,
+        "word": 11,
+        "question": false,
+        "count": 2
+      },
+      {
+        "seconds": 55.7,
+        "word": 18,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 63.7,
+        "word": 16,
+        "question": false,
+        "count": 0
+      }
+    ],
+    "beats": [
+      {
+        "name": "Pre-roll announcement (live-action, store)",
+        "start_seconds": 0,
+        "duration_seconds": 12.1,
+        "word": 29,
+        "sentence": 3,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.41,
+        "silence_seconds": 2.0
+      },
+      {
+        "name": "Hook: the final heartbeat",
+        "start_seconds": 12.05,
+        "duration_seconds": 58.2,
+        "word": 126,
+        "sentence": 10,
+        "count": 2,
+        "question": 1,
+        "word_seconds": 2.16,
+        "silence_seconds": 13.8
+      },
+      {
+        "name": "Title question",
+        "start_seconds": 70.25,
+        "duration_seconds": 3.3,
+        "word": 7,
+        "sentence": 1,
+        "count": 0,
+        "question": 1,
+        "word_seconds": 2.12,
+        "silence_seconds": 0.9
+      },
+      {
+        "name": "Principle: death is oxygen deprivation",
+        "start_seconds": 73.55,
+        "duration_seconds": 53.1,
+        "word": 136,
+        "sentence": 7,
+        "count": 2,
+        "question": 0,
+        "word_seconds": 2.56,
+        "silence_seconds": 6.1
+      },
+      {
+        "name": "The first brain to die",
+        "start_seconds": 126.64,
+        "duration_seconds": 22.9,
+        "word": 59,
+        "sentence": 4,
+        "count": 2,
+        "question": 0,
+        "word_seconds": 2.58,
+        "silence_seconds": 2.3
+      },
+      {
+        "name": "Sponsor break (within the story)",
+        "start_seconds": 149.54,
+        "duration_seconds": 79.7,
+        "word": 222,
+        "sentence": 18,
+        "count": 3,
+        "question": 2,
+        "word_seconds": 2.79,
+        "silence_seconds": 11.7
+      },
+      {
+        "name": "How a neuron dies: membrane, ions, calcium",
+        "start_seconds": 229.24,
+        "duration_seconds": 108.5,
+        "word": 275,
+        "sentence": 18,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.53,
+        "silence_seconds": 14.2
+      },
+      {
+        "name": "Chain collapse",
+        "start_seconds": 337.74,
+        "duration_seconds": 15.1,
+        "word": 35,
+        "sentence": 2,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.32,
+        "silence_seconds": 2.1
+      },
+      {
+        "name": "Can you feel anything? Brain loss, legal death",
+        "start_seconds": 352.84,
+        "duration_seconds": 62.5,
+        "word": 163,
+        "sentence": 13,
+        "count": 1,
+        "question": 2,
+        "word_seconds": 2.61,
+        "silence_seconds": 8.9
+      },
+      {
+        "name": "Act 2: heavy industry (organs)",
+        "start_seconds": 415.35,
+        "duration_seconds": 51.3,
+        "word": 137,
+        "sentence": 7,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.67,
+        "silence_seconds": 5.9
+      },
+      {
+        "name": "Cells digest themselves",
+        "start_seconds": 466.65,
+        "duration_seconds": 39.9,
+        "word": 105,
+        "sentence": 6,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.63,
+        "silence_seconds": 5.0
+      },
+      {
+        "name": "Rigor mortis and the final heart contraction",
+        "start_seconds": 506.55,
+        "duration_seconds": 35.2,
+        "word": 96,
+        "sentence": 7,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.73,
+        "silence_seconds": 2.9
+      },
+      {
+        "name": "Act 3: necrobiome",
+        "start_seconds": 541.75,
+        "duration_seconds": 48.4,
+        "word": 112,
+        "sentence": 11,
+        "count": 3,
+        "question": 0,
+        "word_seconds": 2.31,
+        "silence_seconds": 8.0
+      },
+      {
+        "name": "The immune system’s last stand",
+        "start_seconds": 590.15,
+        "duration_seconds": 52.4,
+        "word": 136,
+        "sentence": 11,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.6,
+        "silence_seconds": 6.4
+      },
+      {
+        "name": "Bacteria are losing too",
+        "start_seconds": 642.55,
+        "duration_seconds": 13.4,
+        "word": 36,
+        "sentence": 3,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.69,
+        "silence_seconds": 2.2
+      },
+      {
+        "name": "The paradox of death: cells still alive",
+        "start_seconds": 655.95,
+        "duration_seconds": 76.9,
+        "word": 214,
+        "sentence": 11,
+        "count": 2,
+        "question": 0,
+        "word_seconds": 2.78,
+        "silence_seconds": 9.7
+      },
+      {
+        "name": "Closing: when did you die?",
+        "start_seconds": 732.85,
+        "duration_seconds": 29.3,
+        "word": 63,
+        "sentence": 7,
+        "count": 0,
+        "question": 4,
+        "word_seconds": 2.15,
+        "silence_seconds": 7.4
+      },
+      {
+        "name": "Store segment",
+        "start_seconds": 762.15,
+        "duration_seconds": 60.9,
+        "word": 164,
+        "sentence": 11,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.7,
+        "silence_seconds": 9.9
+      },
+      {
+        "name": "End card",
+        "start_seconds": 823.0,
+        "duration_seconds": 17.0,
+        "word": 0,
+        "sentence": 0,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 0,
+        "silence_seconds": 0
+      }
+    ],
+    "video": {
+      "intervals": [
+        [
+          12.05,
+          149.54
+        ],
+        [
+          229.24,
+          762.15
+        ]
+      ],
+      "duration_seconds": 670.4,
+      "word": 1700,
+      "word_seconds_overall": 2.54,
+      "word_seconds_while_speaking": 2.97,
+      "sentence": 118,
+      "sentence_average_words": 14.4,
+      "sentence_median_words": 13.5,
+      "sentence_most_long": 47,
+      "short_sentence_percent": 11.9,
+      "long_sentence_percent": 10.2,
+      "long_then_short": 3,
+      "you_percent": 5.6,
+      "i_percent": 0.0,
+      "we_percent": 0.2,
+      "negative_percent": 1.4,
+      "count": 14,
+      "count_per_minute": 1.3,
+      "question": 8,
+      "silence_seconds": 97.5,
+      "silence_percent": 14.5,
+      "but_sentence": 10,
+      "silence_count": 325,
+      "longest_gap_seconds": 3.45,
+      "sentences_starting_with_conjunction_percent": 15.2
+    },
+    "section_titles_seconds": [
+      {
+        "seconds": 70.4,
+        "word": 7
+      },
+      {
+        "seconds": 415.5,
+        "word": 6
+      },
+      {
+        "seconds": 546.5,
+        "word": 3
+      },
+      {
+        "seconds": 656.1,
+        "word": 3
+      }
+    ],
+    "end_card_word_automatic": 35
+  },
+  "k02": {
+    "video_id": "5_Fayfx2NUM",
+    "title": "How I Survived Late-Stage Cancer (A Fun Story)",
+    "video_duration_seconds": 894,
+    "alignment_percent": 97.2,
+    "sections": {
+      "hook": {
+        "start_seconds": 0,
+        "end_seconds": 117.81,
+        "duration_seconds": 117.8,
+        "word": 291,
+        "word_seconds_overall": 2.47,
+        "word_seconds_while_speaking": 2.92,
+        "sentence": 25,
+        "sentence_average_words": 11.6,
+        "sentence_median_words": 8,
+        "sentence_most_long": 27,
+        "short_sentence_percent": 28.0,
+        "long_sentence_percent": 8.0,
+        "long_then_short": 5,
+        "you_percent": 0.7,
+        "i_percent": 6.5,
+        "we_percent": 0.3,
+        "negative_percent": 0.3,
+        "count": 4,
+        "count_per_minute": 2.0,
+        "first_number_seconds": 10.5,
+        "question": 1,
+        "first_question_seconds": 93.3,
+        "silence_seconds": 18.1,
+        "silence_percent": 15.4,
+        "silence_count": 66,
+        "longest_gap_seconds": 1.44,
+        "longest_internal_gap_seconds": 1.44,
+        "sentences_starting_with_conjunction_percent": 28.0,
+        "but_sentence": 3,
+        "first_words": {
+          "a": 3,
+          "but": 3,
+          "and": 3,
+          "one": 2,
+          "the": 2,
+          "my": 2,
+          "this": 1,
+          "going": 1
+        }
+      },
+      "body": {
+        "start_seconds": 117.81,
+        "end_seconds": 631.87,
+        "duration_seconds": 514.1,
+        "word": 1301,
+        "word_seconds_overall": 2.53,
+        "word_seconds_while_speaking": 2.97,
+        "sentence": 86,
+        "sentence_average_words": 15.1,
+        "sentence_median_words": 14.0,
+        "sentence_most_long": 35,
+        "short_sentence_percent": 7.0,
+        "long_sentence_percent": 11.6,
+        "long_then_short": 4,
+        "you_percent": 2.2,
+        "i_percent": 0.5,
+        "we_percent": 0.1,
+        "negative_percent": 1.8,
+        "count": 15,
+        "count_per_minute": 1.8,
+        "first_number_seconds": 135.1,
+        "question": 1,
+        "first_question_seconds": 309.4,
+        "silence_seconds": 76.1,
+        "silence_percent": 14.8,
+        "silence_count": 258,
+        "longest_gap_seconds": 1.69,
+        "longest_internal_gap_seconds": 1.6,
+        "sentences_starting_with_conjunction_percent": 17.4,
+        "but_sentence": 4,
+        "first_words": {
+          "the": 9,
+          "cisplatin": 6,
+          "and": 6,
+          "in": 5,
+          "but": 4,
+          "it": 3,
+          "if": 3,
+          "your": 3
+        }
+      },
+      "closing": {
+        "start_seconds": 631.87,
+        "end_seconds": 732.83,
+        "duration_seconds": 101.0,
+        "word": 263,
+        "word_seconds_overall": 2.6,
+        "word_seconds_while_speaking": 3.21,
+        "sentence": 25,
+        "sentence_average_words": 10.5,
+        "sentence_median_words": 9,
+        "sentence_most_long": 22,
+        "short_sentence_percent": 28.0,
+        "long_sentence_percent": 0.0,
+        "long_then_short": 1,
+        "you_percent": 2.3,
+        "i_percent": 7.6,
+        "we_percent": 1.1,
+        "negative_percent": 4.2,
+        "count": 1,
+        "count_per_minute": 0.6,
+        "first_number_seconds": 649.9,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 18.9,
+        "silence_percent": 18.8,
+        "silence_count": 47,
+        "longest_gap_seconds": 3.69,
+        "longest_internal_gap_seconds": 1.56,
+        "sentences_starting_with_conjunction_percent": 12.0,
+        "but_sentence": 3,
+        "first_words": {
+          "but": 3,
+          "it": 2,
+          "i": 2,
+          "this": 2,
+          "to": 2,
+          "final": 1,
+          "at": 1,
+          "cancer": 1
+        }
+      },
+      "sponsor": {
+        "start_seconds": 732.83,
+        "end_seconds": 828.35,
+        "duration_seconds": 95.5,
+        "word": 232,
+        "word_seconds_overall": 2.43,
+        "word_seconds_while_speaking": 2.91,
+        "sentence": 17,
+        "sentence_average_words": 13.6,
+        "sentence_median_words": 14,
+        "sentence_most_long": 26,
+        "short_sentence_percent": 11.8,
+        "long_sentence_percent": 17.6,
+        "long_then_short": 1,
+        "you_percent": 7.3,
+        "i_percent": 0.0,
+        "we_percent": 1.3,
+        "negative_percent": 0.4,
+        "count": 3,
+        "count_per_minute": 1.9,
+        "first_number_seconds": 741.1,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 15.7,
+        "silence_percent": 16.4,
+        "silence_count": 47,
+        "longest_gap_seconds": 4.05,
+        "longest_internal_gap_seconds": 1.36,
+        "sentences_starting_with_conjunction_percent": 17.6,
+        "but_sentence": 0,
+        "first_words": {
+          "and": 3,
+          "kurzgesagt": 1,
+          "it's": 1,
+          "even": 1,
+          "that's": 1,
+          "odoo": 1,
+          "we": 1,
+          "for": 1
+        }
+      },
+      "store": {
+        "start_seconds": 828.35,
+        "end_seconds": 878.0,
+        "duration_seconds": 49.6,
+        "word": 123,
+        "word_seconds_overall": 2.48,
+        "word_seconds_while_speaking": 2.89,
+        "sentence": 8,
+        "sentence_average_words": 15.4,
+        "sentence_median_words": 16.0,
+        "sentence_most_long": 26,
+        "short_sentence_percent": 12.5,
+        "long_sentence_percent": 12.5,
+        "long_then_short": 1,
+        "you_percent": 4.1,
+        "i_percent": 0.0,
+        "we_percent": 6.5,
+        "negative_percent": 0.0,
+        "count": 1,
+        "count_per_minute": 1.2,
+        "first_number_seconds": 842.3,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 7.1,
+        "silence_percent": 14.3,
+        "silence_count": 27,
+        "longest_gap_seconds": 2.22,
+        "longest_internal_gap_seconds": 1.24,
+        "sentences_starting_with_conjunction_percent": 0.0,
+        "but_sentence": 0,
+        "first_words": {
+          "every": 1,
+          "this": 1,
+          "12": 1,
+          "it's": 1,
+          "the": 1,
+          "by": 1,
+          "thank": 1,
+          "get": 1
+        }
+      },
+      "end_card": {
+        "start_seconds": 878.0,
+        "end_seconds": 894,
+        "duration_seconds": 16.0,
+        "word": 0
+      }
+    },
+    "hook_sentences": [
+      {
+        "seconds": 0.0,
+        "word": 6,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 2.52,
+        "word": 21,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 10.32,
+        "word": 23,
+        "question": false,
+        "count": 2
+      },
+      {
+        "seconds": 17.68,
+        "word": 4,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 20.44,
+        "word": 7,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 23.92,
+        "word": 16,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 28.8,
+        "word": 5,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 31.92,
+        "word": 6,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 34.44,
+        "word": 3,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 36.68,
+        "word": 7,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 40.4,
+        "word": 15,
+        "question": false,
+        "count": 1
+      },
+      {
+        "seconds": 46.32,
+        "word": 21,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 53.52,
+        "word": 2,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 55.12,
+        "word": 16,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 62.84,
+        "word": 20,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 69.92,
+        "word": 5,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 72.68,
+        "word": 7,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 74.72,
+        "word": 14,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 80.32,
+        "word": 27,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 88.32,
+        "word": 4,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 90.44,
+        "word": 4,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 93.28,
+        "word": 11,
+        "question": true,
+        "count": 0
+      },
+      {
+        "seconds": 98.48,
+        "word": 27,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 109.32,
+        "word": 12,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 113.52,
+        "word": 8,
+        "question": false,
+        "count": 1
+      }
+    ],
+    "beats": [
+      {
+        "name": "Hook: subverting expectations + diagnosis",
+        "start_seconds": 0,
+        "duration_seconds": 23.8,
+        "word": 61,
+        "sentence": 5,
+        "count": 2,
+        "question": 0,
+        "word_seconds": 2.57,
+        "silence_seconds": 3.3
+      },
+      {
+        "name": "Hook: memory (a single drop)",
+        "start_seconds": 23.77,
+        "duration_seconds": 69.4,
+        "word": 172,
+        "sentence": 16,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.48,
+        "silence_seconds": 10.5
+      },
+      {
+        "name": "Hook: question + promise",
+        "start_seconds": 93.13,
+        "duration_seconds": 24.7,
+        "word": 58,
+        "sentence": 4,
+        "count": 1,
+        "question": 1,
+        "word_seconds": 2.35,
+        "silence_seconds": 4.0
+      },
+      {
+        "name": "Chapter 1: accidental discovery (1960s)",
+        "start_seconds": 117.81,
+        "duration_seconds": 44.6,
+        "word": 96,
+        "sentence": 6,
+        "count": 2,
+        "question": 0,
+        "word_seconds": 2.15,
+        "silence_seconds": 8.9
+      },
+      {
+        "name": "Mice, then human trials: disaster",
+        "start_seconds": 162.42,
+        "duration_seconds": 78.1,
+        "word": 202,
+        "sentence": 14,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.59,
+        "silence_seconds": 11.3
+      },
+      {
+        "name": "Turning point: 11 patients, 3 full recoveries",
+        "start_seconds": 240.54,
+        "duration_seconds": 53.2,
+        "word": 123,
+        "sentence": 8,
+        "count": 6,
+        "question": 0,
+        "word_seconds": 2.31,
+        "silence_seconds": 9.1
+      },
+      {
+        "name": "Today: 95% survival + the bridge question",
+        "start_seconds": 293.78,
+        "duration_seconds": 22.8,
+        "word": 56,
+        "sentence": 4,
+        "count": 1,
+        "question": 1,
+        "word_seconds": 2.46,
+        "silence_seconds": 3.4
+      },
+      {
+        "name": "Chapter 2: the drug enters the body",
+        "start_seconds": 316.54,
+        "duration_seconds": 57.0,
+        "word": 157,
+        "sentence": 10,
+        "count": 2,
+        "question": 0,
+        "word_seconds": 2.75,
+        "silence_seconds": 6.5
+      },
+      {
+        "name": "Inside the cell: DNA zipper, chewing gum",
+        "start_seconds": 373.59,
+        "duration_seconds": 87.5,
+        "word": 212,
+        "sentence": 14,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.42,
+        "silence_seconds": 13.5
+      },
+      {
+        "name": "Fast-dividing cells and side effects",
+        "start_seconds": 461.1,
+        "duration_seconds": 48.1,
+        "word": 132,
+        "sentence": 8,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.74,
+        "silence_seconds": 6.1
+      },
+      {
+        "name": "Why the cancer cell cannot endure",
+        "start_seconds": 509.19,
+        "duration_seconds": 75.7,
+        "word": 190,
+        "sentence": 11,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.51,
+        "silence_seconds": 9.5
+      },
+      {
+        "name": "The narrator’s conclusion and promise to the viewer",
+        "start_seconds": 584.91,
+        "duration_seconds": 47.0,
+        "word": 133,
+        "sentence": 11,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.83,
+        "silence_seconds": 6.5
+      },
+      {
+        "name": "Final thoughts",
+        "start_seconds": 631.87,
+        "duration_seconds": 101.0,
+        "word": 263,
+        "sentence": 25,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.6,
+        "silence_seconds": 18.9
+      },
+      {
+        "name": "Sponsor",
+        "start_seconds": 732.83,
+        "duration_seconds": 95.5,
+        "word": 232,
+        "sentence": 17,
+        "count": 3,
+        "question": 0,
+        "word_seconds": 2.43,
+        "silence_seconds": 15.7
+      },
+      {
+        "name": "Calendar segment",
+        "start_seconds": 828.35,
+        "duration_seconds": 49.6,
+        "word": 123,
+        "sentence": 8,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.48,
+        "silence_seconds": 7.1
+      },
+      {
+        "name": "End card",
+        "start_seconds": 878.0,
+        "duration_seconds": 16.0,
+        "word": 0,
+        "sentence": 0,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 0,
+        "silence_seconds": 0
+      }
+    ],
+    "video": {
+      "intervals": [
+        [
+          0,
+          732.83
+        ]
+      ],
+      "duration_seconds": 732.8,
+      "word": 1855,
+      "word_seconds_overall": 2.53,
+      "word_seconds_while_speaking": 2.99,
+      "sentence": 136,
+      "sentence_average_words": 13.6,
+      "sentence_median_words": 13.0,
+      "sentence_most_long": 35,
+      "short_sentence_percent": 14.7,
+      "long_sentence_percent": 8.8,
+      "long_then_short": 10,
+      "you_percent": 2.0,
+      "i_percent": 2.4,
+      "we_percent": 0.3,
+      "negative_percent": 1.9,
+      "count": 20,
+      "count_per_minute": 1.6,
+      "question": 2,
+      "silence_seconds": 113.4,
+      "silence_percent": 15.5,
+      "but_sentence": 10,
+      "silence_count": 371,
+      "longest_gap_seconds": 3.69,
+      "sentences_starting_with_conjunction_percent": 18.4
+    },
+    "section_titles_seconds": [
+      {
+        "seconds": 117.96,
+        "word": 6
+      },
+      {
+        "seconds": 316.69,
+        "word": 7
+      },
+      {
+        "seconds": 632.02,
+        "word": 2
+      }
+    ],
+    "end_card_word_automatic": 34
+  },
+  "k03": {
+    "video_id": "PXbVn-f_wuM",
+    "title": "You Will Only Like Half of This Video",
+    "video_duration_seconds": 213,
+    "alignment_percent": 98.6,
+    "sections": {
+      "hook": {
+        "start_seconds": 0,
+        "end_seconds": 73.29,
+        "duration_seconds": 73.3,
+        "word": 181,
+        "word_seconds_overall": 2.47,
+        "word_seconds_while_speaking": 2.77,
+        "sentence": 11,
+        "sentence_average_words": 16.5,
+        "sentence_median_words": 17,
+        "sentence_most_long": 25,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 27.3,
+        "long_then_short": 0,
+        "you_percent": 1.1,
+        "i_percent": 0.0,
+        "we_percent": 5.0,
+        "negative_percent": 2.2,
+        "count": 4,
+        "count_per_minute": 3.3,
+        "first_number_seconds": 44.1,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 7.9,
+        "silence_percent": 10.8,
+        "silence_count": 38,
+        "longest_gap_seconds": 1.48,
+        "longest_internal_gap_seconds": 1.48,
+        "sentences_starting_with_conjunction_percent": 18.2,
+        "but_sentence": 1,
+        "first_words": {
+          "hey": 1,
+          "that's": 1,
+          "this": 1,
+          "when": 1,
+          "human": 1,
+          "today": 1,
+          "last": 1,
+          "that": 1
+        }
+      },
+      "introduction": {
+        "start_seconds": 73.29,
+        "end_seconds": 199.0,
+        "duration_seconds": 125.7,
+        "word": 308,
+        "word_seconds_overall": 2.45,
+        "word_seconds_while_speaking": 2.87,
+        "sentence": 17,
+        "sentence_average_words": 18.1,
+        "sentence_median_words": 18,
+        "sentence_most_long": 32,
+        "short_sentence_percent": 5.9,
+        "long_sentence_percent": 23.5,
+        "long_then_short": 1,
+        "you_percent": 1.9,
+        "i_percent": 0.0,
+        "we_percent": 4.5,
+        "negative_percent": 2.3,
+        "count": 4,
+        "count_per_minute": 1.9,
+        "first_number_seconds": 107.7,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 18.4,
+        "silence_percent": 14.6,
+        "silence_count": 51,
+        "longest_gap_seconds": 2.28,
+        "longest_internal_gap_seconds": 1.92,
+        "sentences_starting_with_conjunction_percent": 5.9,
+        "but_sentence": 1,
+        "first_words": {
+          "that's": 2,
+          "the": 2,
+          "our": 1,
+          "we": 1,
+          "for": 1,
+          "it": 1,
+          "in": 1,
+          "but": 1
+        }
+      }
+    },
+    "hook_sentences": [
+      {
+        "seconds": 1.0,
+        "word": 8,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 4.92,
+        "word": 25,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 15.32,
+        "word": 17,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 21.68,
+        "word": 25,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 29.24,
+        "word": 18,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 36.92,
+        "word": 15,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 43.16,
+        "word": 12,
+        "question": false,
+        "count": 3
+      },
+      {
+        "seconds": 48.52,
+        "word": 8,
+        "question": false,
+        "count": 2
+      },
+      {
+        "seconds": 52.04,
+        "word": 22,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 61.2,
+        "word": 25,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 70.8,
+        "word": 6,
+        "question": false,
+        "count": 0
+      }
+    ],
+    "beats": [
+      {
+        "name": "Hook: warning + definition",
+        "start_seconds": 0,
+        "duration_seconds": 15.2,
+        "word": 33,
+        "sentence": 2,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.18,
+        "silence_seconds": 2.1
+      },
+      {
+        "name": "The danger: for society",
+        "start_seconds": 15.17,
+        "duration_seconds": 21.6,
+        "word": 60,
+        "sentence": 3,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.78,
+        "silence_seconds": 1.8
+      },
+      {
+        "name": "Numbers",
+        "start_seconds": 36.77,
+        "duration_seconds": 33.9,
+        "word": 82,
+        "sentence": 5,
+        "count": 4,
+        "question": 0,
+        "word_seconds": 2.42,
+        "silence_seconds": 3.5
+      },
+      {
+        "name": "The turning-point line",
+        "start_seconds": 70.65,
+        "duration_seconds": 2.6,
+        "word": 6,
+        "sentence": 1,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.27,
+        "silence_seconds": 0.0
+      },
+      {
+        "name": "Calendar promotion",
+        "start_seconds": 73.29,
+        "duration_seconds": 139.7,
+        "word": 308,
+        "sentence": 17,
+        "count": 4,
+        "question": 0,
+        "word_seconds": 2.2,
+        "silence_seconds": 32.4
+      }
+    ],
+    "video": {
+      "intervals": [
+        [
+          0,
+          73.29
+        ]
+      ],
+      "duration_seconds": 73.3,
+      "word": 181,
+      "word_seconds_overall": 2.47,
+      "word_seconds_while_speaking": 2.77,
+      "sentence": 11,
+      "sentence_average_words": 16.5,
+      "sentence_median_words": 17,
+      "sentence_most_long": 25,
+      "short_sentence_percent": 0.0,
+      "long_sentence_percent": 27.3,
+      "long_then_short": 0,
+      "you_percent": 1.1,
+      "i_percent": 0.0,
+      "we_percent": 5.0,
+      "negative_percent": 2.2,
+      "count": 4,
+      "count_per_minute": 3.3,
+      "question": 0,
+      "silence_seconds": 7.9,
+      "silence_percent": 10.8,
+      "but_sentence": 1,
+      "silence_count": 38,
+      "longest_gap_seconds": 1.48,
+      "sentences_starting_with_conjunction_percent": 18.2
+    },
+    "section_titles_seconds": [],
+    "end_card_word_automatic": 0
+  },
+  "k04": {
+    "video_id": "_y9JuojAIg0",
+    "title": "We Finally Know More About Humanity's First Civilization",
+    "video_duration_seconds": 1050,
+    "alignment_percent": 97.4,
+    "sections": {
+      "hook": {
+        "start_seconds": 0,
+        "end_seconds": 80.25,
+        "duration_seconds": 80.2,
+        "word": 187,
+        "word_seconds_overall": 2.33,
+        "word_seconds_while_speaking": 2.78,
+        "sentence": 12,
+        "sentence_average_words": 15.6,
+        "sentence_median_words": 11.5,
+        "sentence_most_long": 33,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 25.0,
+        "long_then_short": 0,
+        "you_percent": 1.6,
+        "i_percent": 0.0,
+        "we_percent": 6.4,
+        "negative_percent": 2.7,
+        "count": 0,
+        "count_per_minute": 0.0,
+        "first_number_seconds": null,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 13.1,
+        "silence_percent": 16.3,
+        "silence_count": 42,
+        "longest_gap_seconds": 1.8,
+        "longest_internal_gap_seconds": 1.8,
+        "sentences_starting_with_conjunction_percent": 8.3,
+        "but_sentence": 1,
+        "first_words": {
+          "we": 3,
+          "you": 1,
+          "what": 1,
+          "much": 1,
+          "invisible": 1,
+          "almost": 1,
+          "the": 1,
+          "only": 1
+        }
+      },
+      "premise": {
+        "start_seconds": 80.25,
+        "end_seconds": 175.61,
+        "duration_seconds": 95.4,
+        "word": 246,
+        "word_seconds_overall": 2.58,
+        "word_seconds_while_speaking": 3.12,
+        "sentence": 13,
+        "sentence_average_words": 18.9,
+        "sentence_median_words": 20,
+        "sentence_most_long": 34,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 23.1,
+        "long_then_short": 0,
+        "you_percent": 0.8,
+        "i_percent": 0.0,
+        "we_percent": 6.1,
+        "negative_percent": 0.0,
+        "count": 6,
+        "count_per_minute": 3.8,
+        "first_number_seconds": 86.8,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 16.6,
+        "silence_percent": 17.4,
+        "silence_count": 44,
+        "longest_gap_seconds": 2.64,
+        "longest_internal_gap_seconds": 2.64,
+        "sentences_starting_with_conjunction_percent": 23.1,
+        "but_sentence": 1,
+        "first_words": {
+          "and": 2,
+          "the": 2,
+          "this": 2,
+          "first": 1,
+          "it": 1,
+          "if": 1,
+          "you": 1,
+          "modern": 1
+        }
+      },
+      "body": {
+        "start_seconds": 175.61,
+        "end_seconds": 896.77,
+        "duration_seconds": 721.2,
+        "word": 1822,
+        "word_seconds_overall": 2.53,
+        "word_seconds_while_speaking": 2.95,
+        "sentence": 105,
+        "sentence_average_words": 17.4,
+        "sentence_median_words": 15,
+        "sentence_most_long": 49,
+        "short_sentence_percent": 4.8,
+        "long_sentence_percent": 19.0,
+        "long_then_short": 3,
+        "you_percent": 0.2,
+        "i_percent": 0.0,
+        "we_percent": 1.3,
+        "negative_percent": 0.8,
+        "count": 23,
+        "count_per_minute": 1.9,
+        "first_number_seconds": 193.8,
+        "question": 5,
+        "first_question_seconds": 217.1,
+        "silence_seconds": 102.8,
+        "silence_percent": 14.3,
+        "silence_count": 342,
+        "longest_gap_seconds": 2.0,
+        "longest_internal_gap_seconds": 2.0,
+        "sentences_starting_with_conjunction_percent": 9.5,
+        "but_sentence": 4,
+        "first_words": {
+          "the": 8,
+          "we": 6,
+          "it": 5,
+          "in": 4,
+          "a": 4,
+          "but": 4,
+          "and": 4,
+          "this": 3
+        }
+      },
+      "closing": {
+        "start_seconds": 896.77,
+        "end_seconds": 941.37,
+        "duration_seconds": 44.6,
+        "word": 117,
+        "word_seconds_overall": 2.62,
+        "word_seconds_while_speaking": 3.36,
+        "sentence": 7,
+        "sentence_average_words": 16.7,
+        "sentence_median_words": 14,
+        "sentence_most_long": 33,
+        "short_sentence_percent": 14.3,
+        "long_sentence_percent": 14.3,
+        "long_then_short": 1,
+        "you_percent": 0.0,
+        "i_percent": 0.0,
+        "we_percent": 3.4,
+        "negative_percent": 1.7,
+        "count": 0,
+        "count_per_minute": 0.0,
+        "first_number_seconds": null,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 9.8,
+        "silence_percent": 21.9,
+        "silence_count": 20,
+        "longest_gap_seconds": 4.29,
+        "longest_internal_gap_seconds": 1.76,
+        "sentences_starting_with_conjunction_percent": 0.0,
+        "but_sentence": 0,
+        "first_words": {
+          "it": 2,
+          "kushim": 1,
+          "a": 1,
+          "what": 1,
+          "we": 1,
+          "all": 1
+        }
+      },
+      "store": {
+        "start_seconds": 941.37,
+        "end_seconds": 1035.5,
+        "duration_seconds": 94.1,
+        "word": 232,
+        "word_seconds_overall": 2.46,
+        "word_seconds_while_speaking": 2.87,
+        "sentence": 13,
+        "sentence_average_words": 17.8,
+        "sentence_median_words": 17,
+        "sentence_most_long": 31,
+        "short_sentence_percent": 0.0,
+        "long_sentence_percent": 23.1,
+        "long_then_short": 0,
+        "you_percent": 3.0,
+        "i_percent": 0.0,
+        "we_percent": 5.6,
+        "negative_percent": 0.9,
+        "count": 5,
+        "count_per_minute": 3.2,
+        "first_number_seconds": 947.6,
+        "question": 0,
+        "first_question_seconds": null,
+        "silence_seconds": 13.4,
+        "silence_percent": 14.2,
+        "silence_count": 51,
+        "longest_gap_seconds": 1.68,
+        "longest_internal_gap_seconds": 1.68,
+        "sentences_starting_with_conjunction_percent": 7.7,
+        "but_sentence": 0,
+        "first_words": {
+          "that's": 2,
+          "it": 1,
+          "we": 1,
+          "our": 1,
+          "each": 1,
+          "it's": 1,
+          "pair": 1,
+          "or": 1
+        }
+      },
+      "end_card": {
+        "start_seconds": 1035.5,
+        "end_seconds": 1050,
+        "duration_seconds": 14.5,
+        "word": 0
+      }
+    },
+    "hook_sentences": [
+      {
+        "seconds": 0.48,
+        "word": 10,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 4.92,
+        "word": 10,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 7.92,
+        "word": 11,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 12.08,
+        "word": 10,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 15.72,
+        "word": 9,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 21.16,
+        "word": 27,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 29.88,
+        "word": 18,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 38.8,
+        "word": 12,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 43.8,
+        "word": 12,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 49.4,
+        "word": 8,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 54.28,
+        "word": 33,
+        "question": false,
+        "count": 0
+      },
+      {
+        "seconds": 68.52,
+        "word": 27,
+        "question": false,
+        "count": 0
+      }
+    ],
+    "beats": [
+      {
+        "name": "Hook: you think you know",
+        "start_seconds": 0,
+        "duration_seconds": 54.1,
+        "word": 127,
+        "sentence": 10,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.35,
+        "silence_seconds": 9.3
+      },
+      {
+        "name": "Hook: new methods + invitation",
+        "start_seconds": 54.13,
+        "duration_seconds": 26.1,
+        "word": 60,
+        "sentence": 2,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.3,
+        "silence_seconds": 3.6
+      },
+      {
+        "name": "Premise: shift the timeline by 10,000 years",
+        "start_seconds": 80.25,
+        "duration_seconds": 85.3,
+        "word": 222,
+        "sentence": 12,
+        "count": 6,
+        "question": 0,
+        "word_seconds": 2.6,
+        "silence_seconds": 14.6
+      },
+      {
+        "name": "Bridge: the scene is set",
+        "start_seconds": 165.57,
+        "duration_seconds": 10.0,
+        "word": 24,
+        "sentence": 1,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.39,
+        "silence_seconds": 1.8
+      },
+      {
+        "name": "Chapter 1: Karahan Tepe, the first day of the year",
+        "start_seconds": 175.61,
+        "duration_seconds": 114.4,
+        "word": 292,
+        "sentence": 16,
+        "count": 4,
+        "question": 4,
+        "word_seconds": 2.55,
+        "silence_seconds": 17.3
+      },
+      {
+        "name": "The roots of agriculture",
+        "start_seconds": 290.01,
+        "duration_seconds": 42.6,
+        "word": 113,
+        "sentence": 5,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.66,
+        "silence_seconds": 4.7
+      },
+      {
+        "name": "Tas Tepeler (Stone Hills) spread",
+        "start_seconds": 332.57,
+        "duration_seconds": 35.2,
+        "word": 92,
+        "sentence": 4,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.62,
+        "silence_seconds": 4.7
+      },
+      {
+        "name": "Chapter 2: obsidian networks",
+        "start_seconds": 367.73,
+        "duration_seconds": 60.8,
+        "word": 142,
+        "sentence": 11,
+        "count": 4,
+        "question": 0,
+        "word_seconds": 2.33,
+        "silence_seconds": 10.0
+      },
+      {
+        "name": "Catalhoyuk: homes, food, the dead",
+        "start_seconds": 428.57,
+        "duration_seconds": 96.3,
+        "word": 250,
+        "sentence": 15,
+        "count": 2,
+        "question": 1,
+        "word_seconds": 2.6,
+        "silence_seconds": 11.6
+      },
+      {
+        "name": "Chapter 3: farmers spread",
+        "start_seconds": 524.89,
+        "duration_seconds": 42.9,
+        "word": 104,
+        "sentence": 7,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.42,
+        "silence_seconds": 5.1
+      },
+      {
+        "name": "Stories of violence and loss",
+        "start_seconds": 567.81,
+        "duration_seconds": 85.9,
+        "word": 217,
+        "sentence": 11,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.53,
+        "silence_seconds": 12.5
+      },
+      {
+        "name": "Chapter 4: the ice dam collapses",
+        "start_seconds": 653.73,
+        "duration_seconds": 56.7,
+        "word": 144,
+        "sentence": 9,
+        "count": 2,
+        "question": 0,
+        "word_seconds": 2.54,
+        "silence_seconds": 8.7
+      },
+      {
+        "name": "Drought and adaptation, migration",
+        "start_seconds": 710.41,
+        "duration_seconds": 41.4,
+        "word": 100,
+        "sentence": 7,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.41,
+        "silence_seconds": 5.9
+      },
+      {
+        "name": "The Nile and Mesopotamia",
+        "start_seconds": 751.85,
+        "duration_seconds": 60.0,
+        "word": 159,
+        "sentence": 7,
+        "count": 1,
+        "question": 0,
+        "word_seconds": 2.65,
+        "silence_seconds": 7.5
+      },
+      {
+        "name": "Chapter 5: giant settlements, Uruk",
+        "start_seconds": 811.89,
+        "duration_seconds": 60.4,
+        "word": 153,
+        "sentence": 9,
+        "count": 7,
+        "question": 0,
+        "word_seconds": 2.53,
+        "silence_seconds": 9.2
+      },
+      {
+        "name": "Rulers, counting, writing",
+        "start_seconds": 872.29,
+        "duration_seconds": 24.5,
+        "word": 56,
+        "sentence": 4,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.29,
+        "silence_seconds": 3.8
+      },
+      {
+        "name": "Closing: the first name and those forgotten",
+        "start_seconds": 896.77,
+        "duration_seconds": 44.6,
+        "word": 117,
+        "sentence": 7,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 2.62,
+        "silence_seconds": 9.8
+      },
+      {
+        "name": "Calendar segment",
+        "start_seconds": 941.37,
+        "duration_seconds": 94.1,
+        "word": 232,
+        "sentence": 13,
+        "count": 5,
+        "question": 0,
+        "word_seconds": 2.46,
+        "silence_seconds": 13.4
+      },
+      {
+        "name": "End card",
+        "start_seconds": 1035.5,
+        "duration_seconds": 14.5,
+        "word": 0,
+        "sentence": 0,
+        "count": 0,
+        "question": 0,
+        "word_seconds": 0,
+        "silence_seconds": 0
+      }
+    ],
+    "video": {
+      "intervals": [
+        [
+          0,
+          941.37
+        ]
+      ],
+      "duration_seconds": 941.4,
+      "word": 2372,
+      "word_seconds_overall": 2.52,
+      "word_seconds_while_speaking": 2.97,
+      "sentence": 137,
+      "sentence_average_words": 17.3,
+      "sentence_median_words": 15,
+      "sentence_most_long": 49,
+      "short_sentence_percent": 4.4,
+      "long_sentence_percent": 19.7,
+      "long_then_short": 4,
+      "you_percent": 0.4,
+      "i_percent": 0.0,
+      "we_percent": 2.3,
+      "negative_percent": 0.9,
+      "count": 29,
+      "count_per_minute": 1.8,
+      "question": 5,
+      "silence_seconds": 142.7,
+      "silence_percent": 15.2,
+      "but_sentence": 6,
+      "silence_count": 448,
+      "longest_gap_seconds": 4.29,
+      "sentences_starting_with_conjunction_percent": 10.2
+    },
+    "section_titles_seconds": [
+      {
+        "seconds": 175.76,
+        "word": 6
+      },
+      {
+        "seconds": 367.88,
+        "word": 7
+      },
+      {
+        "seconds": 525.04,
+        "word": 7
+      },
+      {
+        "seconds": 653.88,
+        "word": 4
+      },
+      {
+        "seconds": 812.04,
+        "word": 7
+      }
+    ],
+    "end_card_word_automatic": 37
+  }
+}

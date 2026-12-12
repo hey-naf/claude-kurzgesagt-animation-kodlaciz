@@ -1,0 +1,12 @@
+[
+  {"id": "L01", "speaker": "narrator", "text": "You are sitting completely still right now."},
+  {"id": "L02", "speaker": "narrator", "text": "Or so you think."},
+  {"id": "L03", "speaker": "narrator", "text": "The planet beneath you is turning at 1,300 kilometers per hour."},
+  {"id": "L04", "speaker": "narrator", "text": "That planet is racing around the Sun at 107,000 kilometers per hour."},
+  {"id": "L05", "speaker": "narrator", "text": "The Sun is moving through the galaxy at 230 kilometers per second."},
+  {"id": "L06", "speaker": "narrator", "text": "By the time this sentence ends, you will be 1,000 kilometers from where you started."},
+  {"id": "L07", "speaker": "narrator", "text": "And you will never return to that point."},
+  {"id": "L08", "speaker": "narrator", "text": "There are no stops, no breaks, no fixed points in the universe."},
+  {"id": "L09", "speaker": "narrator", "text": "Come, let's see where we're going together."},
+  {"id": "L10", "speaker": "narrator", "text": "You never stop moving."}
+]

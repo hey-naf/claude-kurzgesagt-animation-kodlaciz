@@ -1,0 +1,148 @@
+<title>Master Download</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Hanken+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+/* Layout: cream sheet, navy rules, mono labels, heavy condensed display type, colour-barred cards. Reads manifest.json. */
+:root {
+  --bg: #f5f2ea; --surface: #fdfcf8; --ink: #17202e; --muted: #5d6675; --line: #d9d4c7;
+  --btn: #17202e; --btn-fg: #f5f2ea;
+  --teal: #0f766e; --blue: #3f56b0; --red: #b8472f; --green: #2f6b4a;
+  --hero: #17202e; --hero-fg: #f5f2ea; --track: #e4dfd2;
+  --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --body: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111826; --surface: #1a2335; --ink: #f1eee6; --muted: #9aa4b6; --line: #2c374c;
+    --btn: #f1eee6; --btn-fg: #111826; --teal: #4cc2b5; --blue: #8a9cf0; --red: #f08a72; --green: #7cc79c;
+    --hero: #f1eee6; --hero-fg: #111826; --track: #26314a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111826; --surface: #1a2335; --ink: #f1eee6; --muted: #9aa4b6; --line: #2c374c;
+  --btn: #f1eee6; --btn-fg: #111826; --teal: #4cc2b5; --blue: #8a9cf0; --red: #f08a72; --green: #7cc79c;
+  --hero: #f1eee6; --hero-fg: #111826; --track: #26314a; color-scheme: dark;
+}
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 36px;
+}
+.sheet { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+.mono { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+.kicker { font-size: .8rem; color: var(--muted); }
+.head { display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: flex-end; justify-content: space-between; padding-bottom: 22px; border-bottom: 2px solid var(--ink); }
+.title { display: flex; align-items: flex-end; gap: 24px; min-width: 0; flex: 1 1 420px; }
+.badge { font-family: var(--display); font-weight: 800; font-size: clamp(5rem, 16vw, 9rem); line-height: .8; }
+.hgroup { min-width: 0; padding-bottom: 4px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.1rem, 7vw, 4rem); line-height: .95; margin: 0; text-transform: uppercase; text-wrap: balance; }
+.sub { font-size: 1.05rem; color: var(--muted); margin-top: 8px; }
+.stamp { background: var(--hero); color: var(--hero-fg); border-radius: 14px; padding: 16px 22px; min-width: 190px; }
+.stamp .mono { font-size: .72rem; opacity: .75; }
+.stamp b { display: block; font-family: var(--display); font-weight: 800; font-size: 2.4rem; line-height: 1.05; text-transform: uppercase; }
+.sec { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 6px; position: relative; }
+.sec h2 { font-family: var(--display); font-weight: 800; font-size: 2.2rem; margin: 0; text-transform: uppercase; line-height: 1; }
+.sec span { font-size: .85rem; color: var(--muted); }
+.sec::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 56px; height: 4px; background: var(--teal); border-radius: 2px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-top: 9px solid var(--c, var(--teal)); border-radius: 8px; padding: 14px 16px 16px; min-width: 0; }
+.card .mono { font-size: .72rem; color: var(--c, var(--teal)); font-weight: 700; }
+.card .v { font-weight: 700; font-size: 1.12rem; margin-top: 6px; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.act { display: flex; flex-direction: column; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-top: 9px solid var(--ink); border-radius: 8px; padding: 18px; }
+.fname { font-family: var(--display); font-weight: 800; font-size: 1.6rem; line-height: 1.05; overflow-wrap: anywhere; }
+button { font: inherit; font-family: var(--display); font-weight: 800; font-size: 1.5rem; letter-spacing: .03em; text-transform: uppercase; cursor: pointer; border: 0; border-radius: 10px; padding: 12px 22px; background: var(--btn); color: var(--btn-fg); align-self: flex-start; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.bar { height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--teal); transition: width .15s linear; }
+#status { min-height: 1.5em; font-size: .95rem; color: var(--muted); }
+#status.ok { color: var(--green); font-weight: 700; } #status.bad { color: var(--red); font-weight: 700; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; border-top: 2px solid var(--ink); padding-top: 14px; font-size: .74rem; color: var(--muted); }
+.hash { overflow-wrap: anywhere; text-transform: none; letter-spacing: 0; }
+@media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
+</style>
+
+<main class="sheet">
+  <div class="kicker mono" id="kicker">Master file</div>
+  <header class="head">
+    <div class="title"><div class="badge" id="badge"></div><div class="hgroup"><h1 id="heading">Master Download</h1><div class="sub" id="sub"></div></div></div>
+    <div class="stamp"><div class="mono">Size</div><b id="stampSize">…</b></div>
+  </header>
+  <div class="sec"><h2>File details</h2><span class="mono" id="count"></span></div>
+  <div class="grid" id="specs"></div>
+  <div class="sec"><h2>Download</h2><span class="mono">Verified</span></div>
+  <section class="act" aria-label="Download">
+    <div class="fname" id="fname"></div>
+    <button id="go" type="button" disabled>Download</button>
+    <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+    <div id="status" role="status" aria-live="polite">Loading file details…</div>
+  </section>
+  <footer class="foot mono"><span class="hash" id="sha"></span><span>Rebuilt from pieces &middot; checked before saving &middot; nothing re-encoded</span></footer>
+</main>
+
+<script>
+(function () {
+  var COLORS = ["var(--teal)", "var(--blue)", "var(--red)", "var(--green)"];
+  var $ = function (id) { return document.getElementById(id); };
+  var btn = $("go"), fill = $("fill"), statusEl = $("status");
+  var M = null, dl = null, busy = false;
+  function say(m, c) { statusEl.textContent = m; statusEl.className = c || ""; }
+  function prog(f) { fill.style.width = Math.max(0, Math.min(1, f)) * 100 + "%"; }
+  function b64(s) { var b = atob(s), o = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) o[i] = b.charCodeAt(i); return o; }
+  function hex(buf) { return Array.prototype.map.call(new Uint8Array(buf), function (x) { return x.toString(16).padStart(2, "0"); }).join(""); }
+  function mib(n) { return (n / 1048576).toFixed(1) + " MiB"; }
+
+  function render() {
+    document.title = M.heading;
+    $("kicker").textContent = M.kicker || "Master file"; $("badge").textContent = M.badge || "";
+    $("heading").textContent = M.heading; $("sub").textContent = M.sub || "";
+    $("stampSize").textContent = mib(M.size); $("fname").textContent = M.filename;
+    $("sha").textContent = "SHA-256 " + M.sha256; $("count").textContent = M.pieces + " pieces";
+    btn.textContent = "Download " + (M.filename.split(".").pop() || "file").toUpperCase();
+    var g = $("specs"); g.textContent = "";
+    M.specs.forEach(function (s, i) {
+      var c = document.createElement("div"); c.className = "card"; c.style.setProperty("--c", COLORS[i % COLORS.length]);
+      var l = document.createElement("div"); l.className = "mono"; l.textContent = s.label;
+      var v = document.createElement("div"); v.className = "v"; v.textContent = s.value;
+      c.appendChild(l); c.appendChild(v); g.appendChild(c);
+    });
+  }
+
+  async function run() {
+    if (busy || !dl || !M) return;
+    busy = true; btn.disabled = true; prog(0);
+    try {
+      var parts = [], got = 0;
+      for (var i = 0; i < M.pieces; i++) {
+        say("Loading piece " + (i + 1) + " of " + M.pieces + "…");
+        var r = await fetch("chunks/p" + i + ".txt");
+        if (!r.ok) throw new Error("Piece " + (i + 1) + " could not be loaded (HTTP " + r.status + ").");
+        var by = b64(await r.text()); parts.push(by); got += by.length; prog(got / M.size * 0.85);
+      }
+      if (got !== M.size) throw new Error("Size mismatch: got " + got + " bytes, expected " + M.size + ".");
+      var blob = new Blob(parts, { type: M.mime || "application/octet-stream" });
+      say("Verifying SHA-256…");
+      var d = hex(await crypto.subtle.digest("SHA-256", await blob.arrayBuffer())); prog(0.95);
+      if (d !== M.sha256) throw new Error("Checksum mismatch, file not saved. Got " + d + ".");
+      say("Checksum matches. Waiting for the save dialog…");
+      await dl.save({ filename: M.filename, data: blob }); prog(1);
+      say("Saved. SHA-256 verified.", "ok");
+    } catch (e) {
+      var code = e && (e.code || e.name);
+      if (code === "declined" || code === "dismissed" || code === "not_granted") say("Save cancelled. Press the button to try again.");
+      else say((e && e.message) || "Download failed.", "bad");
+      prog(0);
+    } finally { busy = false; btn.disabled = false; }
+  }
+  btn.addEventListener("click", run);
+
+  (async function () {
+    try { var r = await fetch("manifest.json"); if (!r.ok) throw 0; M = await r.json(); render(); }
+    catch (e) { say("Could not load manifest.json.", "bad"); return; }
+    try { dl = await window.claude.use("downloads"); } catch (e) { dl = null; }
+    if (dl) { btn.disabled = false; say("Ready. Press the button to save the file."); }
+    else say("Saving files is not available here. Open this page in a desktop browser or the Claude app.", "bad");
+  })();
+})();
+</script>

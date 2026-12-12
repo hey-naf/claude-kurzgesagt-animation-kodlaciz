@@ -1,0 +1,988 @@
+{
+ "version": 1,
+ "count": 120,
+ "source": "ElevenLabs sound-generation, generated 6 Dec 2026",
+ "note": "Preferred effect pool. The bundled mixer loads this manifest first when a cue names a sound with sfx: \"name\". Procedural synthesis is a fallback only for a sound this library does not contain; log each gap and report it to Naf.",
+ "categories": [
+  "ambience",
+  "animation",
+  "body",
+  "data",
+  "electrical",
+  "foley",
+  "impact",
+  "interface",
+  "liquid",
+  "mechanical",
+  "misc",
+  "nature",
+  "riser",
+  "sci_fi",
+  "tonal",
+  "vehicle",
+  "weather",
+  "whoosh"
+ ],
+ "sounds": [
+  {
+   "name": "soft_click",
+   "file": "soft_click.mp3",
+   "category": "interface",
+   "description": "A light single mouse click on a plastic button with a short dry tick.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "icon_pop",
+   "file": "icon_pop.mp3",
+   "category": "interface",
+   "description": "A soft bubbly pop as a small icon appears on screen.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "text_appear",
+   "file": "text_appear.mp3",
+   "category": "interface",
+   "description": "A tiny crisp tick as a line of text pops into view.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "short_whoosh",
+   "file": "short_whoosh.mp3",
+   "category": "whoosh",
+   "description": "A fast narrow air swish passing from left to right.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "soft_whoosh",
+   "file": "soft_whoosh.mp3",
+   "category": "whoosh",
+   "description": "Gentle airy swoosh with a smooth fade.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "soft_thud",
+   "file": "soft_thud.mp3",
+   "category": "impact",
+   "description": "A dull soft impact of a padded object hitting the ground.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "heavy_thud",
+   "file": "heavy_thud.mp3",
+   "category": "impact",
+   "description": "A deep heavy thump of a large object landing on soil.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "notification_blip",
+   "file": "notification_blip.mp3",
+   "category": "interface",
+   "description": "A short clean electronic blip signalling a small alert.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "success_chime",
+   "file": "success_chime.mp3",
+   "category": "interface",
+   "description": "A bright clean single bell-like ding signalling success.",
+   "duration_s": 1.0,
+   "measured_s": 1.0
+  },
+  {
+   "name": "error_buzz",
+   "file": "error_buzz.mp3",
+   "category": "interface",
+   "description": "A low flat electronic buzz signalling an error.",
+   "duration_s": 0.6,
+   "measured_s": 0.6
+  },
+  {
+   "name": "counter_tick",
+   "file": "counter_tick.mp3",
+   "category": "interface",
+   "description": "Dry mechanical tick of a number incrementing.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "bar_grow",
+   "file": "bar_grow.mp3",
+   "category": "interface",
+   "description": "Soft rising whirr as a chart bar extends upward.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "stat_slam",
+   "file": "stat_slam.mp3",
+   "category": "interface",
+   "description": "A tight low thump with a short bright tick as a big number lands on screen.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "long_whoosh",
+   "file": "long_whoosh.mp3",
+   "category": "whoosh",
+   "description": "A broad smooth air sweep rising then fading across the room.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "reverse_whoosh",
+   "file": "reverse_whoosh.mp3",
+   "category": "whoosh",
+   "description": "A reversed swell of air building up toward a sudden stop.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "zoom_in",
+   "file": "zoom_in.mp3",
+   "category": "whoosh",
+   "description": "A rapid rising airy rush as the view zooms forward.",
+   "duration_s": 1.0,
+   "measured_s": 1.0
+  },
+  {
+   "name": "zoom_out",
+   "file": "zoom_out.mp3",
+   "category": "whoosh",
+   "description": "A rapid falling airy rush as the view pulls backward.",
+   "duration_s": 1.0,
+   "measured_s": 1.0
+  },
+  {
+   "name": "glitch_cut",
+   "file": "glitch_cut.mp3",
+   "category": "whoosh",
+   "description": "A brief digital stutter and static burst at a scene cut.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "sub_drop",
+   "file": "sub_drop.mp3",
+   "category": "impact",
+   "description": "A very low bass drop that falls away smoothly.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "deep_boom",
+   "file": "deep_boom.mp3",
+   "category": "impact",
+   "description": "A single huge low boom with a long rumbling tail.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "glass_ping",
+   "file": "glass_ping.mp3",
+   "category": "tonal",
+   "description": "A light fingernail flick on a wine glass ringing out.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "star_twinkle",
+   "file": "star_twinkle.mp3",
+   "category": "animation",
+   "description": "A tiny bright twinkling sparkle as a star shines.",
+   "duration_s": 0.6,
+   "measured_s": 0.6
+  },
+  {
+   "name": "space_drone",
+   "file": "space_drone.mp3",
+   "category": "ambience",
+   "description": "A deep eerie low hum of empty space with slow evolving texture.",
+   "duration_s": 8.0,
+   "measured_s": 8.0
+  },
+  {
+   "name": "cosmic_ping",
+   "file": "cosmic_ping.mp3",
+   "category": "sci_fi",
+   "description": "A distant reverberating metallic ping across empty space.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "air_riser",
+   "file": "air_riser.mp3",
+   "category": "riser",
+   "description": "A rising wash of filtered noise building in intensity.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "downlifter",
+   "file": "downlifter.mp3",
+   "category": "riser",
+   "description": "Falling filtered noise sweep releasing tension.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "soft_reveal",
+   "file": "soft_reveal.mp3",
+   "category": "riser",
+   "description": "A gentle airy bloom with soft low sub like a title fading into view.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "planet_reveal",
+   "file": "planet_reveal.mp3",
+   "category": "sci_fi",
+   "description": "A deep soft sub boom with a slow airy bloom as a huge planet comes into view.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "cosmic_zoom_out",
+   "file": "cosmic_zoom_out.mp3",
+   "category": "whoosh",
+   "description": "A long smooth outward rush with a deep sub rumble as the view pulls back across vast distance.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "warp_jump",
+   "file": "warp_jump.mp3",
+   "category": "sci_fi",
+   "description": "A deep bass swell and sharp snap as a ship jumps to hyperspace.",
+   "duration_s": 2.5,
+   "measured_s": 2.48
+  },
+  {
+   "name": "photon_zip",
+   "file": "photon_zip.mp3",
+   "category": "sci_fi",
+   "description": "A tiny bright high zip with a clean short tail like a fast streak of light.",
+   "duration_s": 0.6,
+   "measured_s": 0.6
+  },
+  {
+   "name": "gravity_wave",
+   "file": "gravity_wave.mp3",
+   "category": "sci_fi",
+   "description": "A slow bending whomp as if space itself were warping.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "pulsar_tick",
+   "file": "pulsar_tick.mp3",
+   "category": "sci_fi",
+   "description": "A fast steady radio tick of a rotating pulsar.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "supernova_blast",
+   "file": "supernova_blast.mp3",
+   "category": "sci_fi",
+   "description": "A massive deep boom and rushing hiss of an exploding star.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "geiger_clicks",
+   "file": "geiger_clicks.mp3",
+   "category": "data",
+   "description": "A series of random clicks from a Geiger counter.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "scan_sweep",
+   "file": "scan_sweep.mp3",
+   "category": "interface",
+   "description": "A smooth electronic sweep as a scanner line passes across the screen.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "data_blip",
+   "file": "data_blip.mp3",
+   "category": "data",
+   "description": "Tiny electronic blip of a data packet.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "keyboard_tap",
+   "file": "keyboard_tap.mp3",
+   "category": "interface",
+   "description": "A single mechanical keyboard key pressed with a clean clack.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "typing_burst",
+   "file": "typing_burst.mp3",
+   "category": "interface",
+   "description": "A quick burst of fast keystrokes on a mechanical keyboard.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "pencil_scratch",
+   "file": "pencil_scratch.mp3",
+   "category": "foley",
+   "description": "A pencil scratching quickly on paper.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "page_turn",
+   "file": "page_turn.mp3",
+   "category": "foley",
+   "description": "A single book page being turned over with a soft flap.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "finger_tap",
+   "file": "finger_tap.mp3",
+   "category": "body",
+   "description": "Fingertip tapping a tabletop.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "light_switch",
+   "file": "light_switch.mp3",
+   "category": "electrical",
+   "description": "A mechanical wall light switch flipped on.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "power_up",
+   "file": "power_up.mp3",
+   "category": "electrical",
+   "description": "Rising electronic whine as a device powers on.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "power_down",
+   "file": "power_down.mp3",
+   "category": "interface",
+   "description": "A descending electronic wind-down as a device switches off.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "electric_zap",
+   "file": "electric_zap.mp3",
+   "category": "electrical",
+   "description": "A short sharp electric zap with crackling sparks.",
+   "duration_s": 0.6,
+   "measured_s": 0.6
+  },
+  {
+   "name": "glitch_stutter",
+   "file": "glitch_stutter.mp3",
+   "category": "data",
+   "description": "A very short harsh digital stutter like a skipping signal.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "hologram_flicker",
+   "file": "hologram_flicker.mp3",
+   "category": "data",
+   "description": "Wavering shimmering buzz of a unstable projection.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "tape_stop",
+   "file": "tape_stop.mp3",
+   "category": "whoosh",
+   "description": "A power-down slowing pitch drop of a spinning mechanism.",
+   "duration_s": 1.2,
+   "measured_s": 1.2
+  },
+  {
+   "name": "machine_halt",
+   "file": "machine_halt.mp3",
+   "category": "mechanical",
+   "description": "A running motor hum cutting off abruptly into a dull clunk.",
+   "duration_s": 1.0,
+   "measured_s": 1.0
+  },
+  {
+   "name": "clock_tick",
+   "file": "clock_tick.mp3",
+   "category": "mechanical",
+   "description": "A single crisp tick of a mechanical wall clock.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "clock_slowdown",
+   "file": "clock_slowdown.mp3",
+   "category": "sci_fi",
+   "description": "A mechanical clock ticking slower and slower then winding down to a stop.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "lever_clunk",
+   "file": "lever_clunk.mp3",
+   "category": "mechanical",
+   "description": "A solid metal lever pulled into position.",
+   "duration_s": 0.6,
+   "measured_s": 0.6
+  },
+  {
+   "name": "metal_clang",
+   "file": "metal_clang.mp3",
+   "category": "impact",
+   "description": "A single sharp clang of a metal bar hitting steel.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "camera_shutter",
+   "file": "camera_shutter.mp3",
+   "category": "interface",
+   "description": "A crisp single mechanical camera shutter click.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "object_throw",
+   "file": "object_throw.mp3",
+   "category": "whoosh",
+   "description": "A heavy object whipping through the air with a low swish.",
+   "duration_s": 0.7,
+   "measured_s": 0.68
+  },
+  {
+   "name": "impact_whoosh",
+   "file": "impact_whoosh.mp3",
+   "category": "whoosh",
+   "description": "A heavy whoosh ending in a low thump.",
+   "duration_s": 1.0,
+   "measured_s": 1.0
+  },
+  {
+   "name": "wrong_tone",
+   "file": "wrong_tone.mp3",
+   "category": "tonal",
+   "description": "Low flat single tone signalling a wrong answer.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "heartbeat_single",
+   "file": "heartbeat_single.mp3",
+   "category": "body",
+   "description": "Single deep muffled lub-dub heartbeat.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "water_drip",
+   "file": "water_drip.mp3",
+   "category": "liquid",
+   "description": "A single water drop falling into a shallow puddle.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "water_splash",
+   "file": "water_splash.mp3",
+   "category": "liquid",
+   "description": "A small object splashing into a pool of water.",
+   "duration_s": 1.0,
+   "measured_s": 1.0
+  },
+  {
+   "name": "coin_clink",
+   "file": "coin_clink.mp3",
+   "category": "foley",
+   "description": "Two metal coins tapping together.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "glass_clink",
+   "file": "glass_clink.mp3",
+   "category": "foley",
+   "description": "Two glass cups touching once with a clear clink.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "paper_slide",
+   "file": "paper_slide.mp3",
+   "category": "foley",
+   "description": "A single sheet of paper sliding across a wooden desk.",
+   "duration_s": 0.8,
+   "measured_s": 0.8
+  },
+  {
+   "name": "footstep_concrete",
+   "file": "footstep_concrete.mp3",
+   "category": "body",
+   "description": "Single firm shoe step on a concrete floor.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "wind_howl",
+   "file": "wind_howl.mp3",
+   "category": "nature",
+   "description": "A steady low howling wind with slight whistling.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "rain_light",
+   "file": "rain_light.mp3",
+   "category": "weather",
+   "description": "Light steady rain falling on leaves and soil.",
+   "duration_s": 8.0,
+   "measured_s": 8.0
+  },
+  {
+   "name": "thunder_rumble",
+   "file": "thunder_rumble.mp3",
+   "category": "weather",
+   "description": "A long distant rolling rumble of thunder.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "rocket_launch",
+   "file": "rocket_launch.mp3",
+   "category": "vehicle",
+   "description": "A deep roaring rocket engine ignition and liftoff rumble.",
+   "duration_s": 8.0,
+   "measured_s": 8.0
+  },
+  {
+   "name": "star_ignite",
+   "file": "star_ignite.mp3",
+   "category": "sci_fi",
+   "description": "A rising crackle and soft boom as a star ignites.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "galaxy_swirl",
+   "file": "galaxy_swirl.mp3",
+   "category": "sci_fi",
+   "description": "A slow wide rotating swell of soft airy noise with faint shimmering grains.",
+   "duration_s": 5.0,
+   "measured_s": 5.0
+  },
+  {
+   "name": "galaxy_collision",
+   "file": "galaxy_collision.mp3",
+   "category": "sci_fi",
+   "description": "Two huge soft rumbling swells meeting in a slow deep rolling boom.",
+   "duration_s": 5.0,
+   "measured_s": 5.0
+  },
+  {
+   "name": "big_bang",
+   "file": "big_bang.mp3",
+   "category": "sci_fi",
+   "description": "A compressed hiss snapping into a massive expanding boom with a long rolling tail.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "expansion_swell",
+   "file": "expansion_swell.mp3",
+   "category": "sci_fi",
+   "description": "A smooth widening airy swell with a soft high shimmer stretching outward.",
+   "duration_s": 5.0,
+   "measured_s": 5.0
+  },
+  {
+   "name": "black_hole_pull",
+   "file": "black_hole_pull.mp3",
+   "category": "sci_fi",
+   "description": "A low swirling suction with a stretched descending whine as something falls inward.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "black_hole_drone",
+   "file": "black_hole_drone.mp3",
+   "category": "sci_fi",
+   "description": "A very low dread-filled drone with slow pulsating pressure.",
+   "duration_s": 8.0,
+   "measured_s": 8.0
+  },
+  {
+   "name": "nebula_drift",
+   "file": "nebula_drift.mp3",
+   "category": "ambience",
+   "description": "A soft breathy shimmering wash with faint distant crackles.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "empty_void",
+   "file": "empty_void.mp3",
+   "category": "ambience",
+   "description": "An almost silent hollow room tone with a faint cold high air hiss.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "asteroid_flyby",
+   "file": "asteroid_flyby.mp3",
+   "category": "sci_fi",
+   "description": "A low rumbling whoosh of a huge rock tumbling past with faint rattling debris.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "comet_streak",
+   "file": "comet_streak.mp3",
+   "category": "sci_fi",
+   "description": "A bright hissing sizzle sweeping past with a long fading airy tail.",
+   "duration_s": 2.5,
+   "measured_s": 2.48
+  },
+  {
+   "name": "meteor_streak",
+   "file": "meteor_streak.mp3",
+   "category": "sci_fi",
+   "description": "A fast falling hiss and crackle of a meteor burning through air.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "star_collapse",
+   "file": "star_collapse.mp3",
+   "category": "sci_fi",
+   "description": "A deep descending groan collapsing into a tight low thump as a star implodes.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "star_merger",
+   "file": "star_merger.mp3",
+   "category": "sci_fi",
+   "description": "A heavy deep double thud and rising metallic crunch of two dense stars merging.",
+   "duration_s": 3.5,
+   "measured_s": 3.48
+  },
+  {
+   "name": "solar_flare",
+   "file": "solar_flare.mp3",
+   "category": "sci_fi",
+   "description": "A sudden crackling hiss surge with a bright electrical tail like a stellar eruption.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "particle_collision",
+   "file": "particle_collision.mp3",
+   "category": "sci_fi",
+   "description": "A sharp electric crack with a small crackling shower of sparks.",
+   "duration_s": 1.0,
+   "measured_s": 1.0
+  },
+  {
+   "name": "accelerator_spin",
+   "file": "accelerator_spin.mp3",
+   "category": "sci_fi",
+   "description": "A tight rising electrical whirl like particles circling a ring faster and faster.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "wave_collapse",
+   "file": "wave_collapse.mp3",
+   "category": "sci_fi",
+   "description": "A shimmering wavering hiss that snaps abruptly into one clean tick.",
+   "duration_s": 1.2,
+   "measured_s": 1.2
+  },
+  {
+   "name": "quantum_blip",
+   "file": "quantum_blip.mp3",
+   "category": "sci_fi",
+   "description": "A tiny bubbly electronic warble that flickers in and out quickly.",
+   "duration_s": 0.6,
+   "measured_s": 0.6
+  },
+  {
+   "name": "electron_whirl",
+   "file": "electron_whirl.mp3",
+   "category": "sci_fi",
+   "description": "A soft fast whirring flutter like something light spinning around a point.",
+   "duration_s": 2.5,
+   "measured_s": 2.48
+  },
+  {
+   "name": "energy_wall",
+   "file": "energy_wall.mp3",
+   "category": "sci_fi",
+   "description": "A strained electrical whine ending in a soft rubbery thud against an invisible barrier.",
+   "duration_s": 1.2,
+   "measured_s": 1.2
+  },
+  {
+   "name": "invisible_pass",
+   "file": "invisible_pass.mp3",
+   "category": "sci_fi",
+   "description": "A faint hollow airy whoosh passing through with no impact like something unseen.",
+   "duration_s": 2.5,
+   "measured_s": 2.48
+  },
+  {
+   "name": "outward_pressure",
+   "file": "outward_pressure.mp3",
+   "category": "sci_fi",
+   "description": "A steady soft pressing hiss with a slowly rising low hum pushing outward.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "fade_to_silence",
+   "file": "fade_to_silence.mp3",
+   "category": "sci_fi",
+   "description": "A long slow dimming hum thinning out into near silence.",
+   "duration_s": 5.0,
+   "measured_s": 5.0
+  },
+  {
+   "name": "lens_warp",
+   "file": "lens_warp.mp3",
+   "category": "sci_fi",
+   "description": "A smooth bending warble sweeping across like slowly flexing thick glass.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "fast_forward",
+   "file": "fast_forward.mp3",
+   "category": "sci_fi",
+   "description": "A rapid fluttering whirr like a tape winding forward at high speed.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "portal_swirl",
+   "file": "portal_swirl.mp3",
+   "category": "sci_fi",
+   "description": "A swirling airy electronic vortex of a portal opening.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "time_freeze",
+   "file": "time_freeze.mp3",
+   "category": "misc",
+   "description": "Sudden dull suck-out of sound followed by a faint ringing.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "time_rewind",
+   "file": "time_rewind.mp3",
+   "category": "sci_fi",
+   "description": "A fast reversed ticking swish like time running backward.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "glass_rain",
+   "file": "glass_rain.mp3",
+   "category": "sci_fi",
+   "description": "Tiny glass shards pelting a surface in a fast hissing tinkling shower.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "magma_churn",
+   "file": "magma_churn.mp3",
+   "category": "sci_fi",
+   "description": "A deep slow rolling churn of thick molten liquid with distant pops.",
+   "duration_s": 5.0,
+   "measured_s": 5.0
+  },
+  {
+   "name": "hot_metal_rain",
+   "file": "hot_metal_rain.mp3",
+   "category": "sci_fi",
+   "description": "Heavy molten droplets sizzling and splashing onto scorching metal.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "alien_wind",
+   "file": "alien_wind.mp3",
+   "category": "ambience",
+   "description": "A thin high eerie wind sweeping barren ground with fine dust hiss.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "radiation_crackle",
+   "file": "radiation_crackle.mp3",
+   "category": "electrical",
+   "description": "A scattered crackle of a Geiger counter.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "observatory_dome",
+   "file": "observatory_dome.mp3",
+   "category": "sci_fi",
+   "description": "A slow heavy motorised rumble and clunk of an observatory shutter opening.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "planet_spin",
+   "file": "planet_spin.mp3",
+   "category": "sci_fi",
+   "description": "A slow low rotating hum with a gentle wobble like a huge globe turning.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "ring_shimmer",
+   "file": "ring_shimmer.mp3",
+   "category": "sci_fi",
+   "description": "A thin glassy hiss of ice grains drifting past in a vast ring.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "moon_dust_step",
+   "file": "moon_dust_step.mp3",
+   "category": "sci_fi",
+   "description": "A muffled crunchy footstep in fine powdery dust with close miking.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  },
+  {
+   "name": "rock_field_rattle",
+   "file": "rock_field_rattle.mp3",
+   "category": "sci_fi",
+   "description": "Many small rocks clicking and knocking softly together in a sparse drifting cloud.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "accretion_swirl",
+   "file": "accretion_swirl.mp3",
+   "category": "sci_fi",
+   "description": "A turbulent hot hiss and crackle of superheated gas spiralling inward.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "stage_separation",
+   "file": "stage_separation.mp3",
+   "category": "sci_fi",
+   "description": "A sharp pneumatic bang and hiss as a rocket stage separates.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "docking_clunk",
+   "file": "docking_clunk.mp3",
+   "category": "sci_fi",
+   "description": "A heavy metallic clunk followed by latch clicks as two spacecraft dock.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "capsule_reentry",
+   "file": "capsule_reentry.mp3",
+   "category": "sci_fi",
+   "description": "A roaring crackling rush of flame and air as a capsule falls through atmosphere.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "parachute_open",
+   "file": "parachute_open.mp3",
+   "category": "sci_fi",
+   "description": "A sudden loud flapping whump of a parachute canopy filling with air.",
+   "duration_s": 1.5,
+   "measured_s": 1.48
+  },
+  {
+   "name": "deep_space_signal",
+   "file": "deep_space_signal.mp3",
+   "category": "sci_fi",
+   "description": "A faint distant electronic chirp fading through soft hiss.",
+   "duration_s": 2.0,
+   "measured_s": 2.0
+  },
+  {
+   "name": "acid_rain_sizzle",
+   "file": "acid_rain_sizzle.mp3",
+   "category": "sci_fi",
+   "description": "Fine rain hissing and fizzing as it dissolves on metal.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "heat_shimmer",
+   "file": "heat_shimmer.mp3",
+   "category": "sci_fi",
+   "description": "A faint hot wavering hiss like air rising over scorching ground.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "pulsar_whirl",
+   "file": "pulsar_whirl.mp3",
+   "category": "sci_fi",
+   "description": "A very fast spinning electronic buzz with a faint high whine like a rotating beacon.",
+   "duration_s": 3.0,
+   "measured_s": 3.0
+  },
+  {
+   "name": "underground_lab",
+   "file": "underground_lab.mp3",
+   "category": "ambience",
+   "description": "A quiet deep underground chamber with faint cryogenic hiss and equipment hum.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "cosmic_zoom_in",
+   "file": "cosmic_zoom_in.mp3",
+   "category": "whoosh",
+   "description": "A long accelerating inward rush ending in a soft low thump as the view dives into a tiny point.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "question_blip",
+   "file": "question_blip.mp3",
+   "category": "interface",
+   "description": "A single soft electronic blip with slightly rising pitch like a question mark appearing.",
+   "duration_s": 0.5,
+   "measured_s": 0.48
+  }
+ ]
+}

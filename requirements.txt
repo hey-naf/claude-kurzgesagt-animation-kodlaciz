@@ -1,0 +1,3 @@
+# Python 3.10+
+# Audio mixing in engine/audio/mix.py: voice placement, project-specific beds, and sound effects
+numpy

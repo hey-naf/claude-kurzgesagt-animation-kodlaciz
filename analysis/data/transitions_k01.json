@@ -1,0 +1,207 @@
+{
+  "name": "k01",
+  "fps": 60.0,
+  "start": 12.06,
+  "end": 762.0,
+  "hook": {
+    "duration": 60.0,
+    "hard_cut": 1,
+    "flow_transition": 2,
+    "short_jump": 2,
+    "hard_cuts_per_10_seconds": 0.17,
+    "flow_transitions_per_10_seconds": 0.33,
+    "hard_cut_share_percent": 33.3,
+    "transition_duration_median_seconds": 0.49,
+    "transition_duration_p10_seconds": 0.33,
+    "transition_duration_p90_seconds": 0.66,
+    "between_changes_median_seconds": 10.72,
+    "between_changes_p10_seconds": 7.82,
+    "between_changes_p90_seconds": 25.6,
+    "large_motion_time_percent": 1.8,
+    "medium_motion_time_percent": 11.0,
+    "static_time_percent": 54.9,
+    "changed_pixel_average_percent": 3.05,
+    "hard_cut_seconds": [
+      33.5
+    ],
+    "transition_seconds": [
+      [
+        21.0,
+        0.7
+      ],
+      [
+        64.72,
+        0.28
+      ]
+    ]
+  },
+  "body": {
+    "duration": 749.9,
+    "hard_cut": 26,
+    "flow_transition": 30,
+    "short_jump": 18,
+    "hard_cuts_per_10_seconds": 0.35,
+    "flow_transitions_per_10_seconds": 0.4,
+    "hard_cut_share_percent": 46.4,
+    "transition_duration_median_seconds": 0.24,
+    "transition_duration_p10_seconds": 0.13,
+    "transition_duration_p90_seconds": 0.56,
+    "between_changes_median_seconds": 8.67,
+    "between_changes_p10_seconds": 0.94,
+    "between_changes_p90_seconds": 34.57,
+    "large_motion_time_percent": 1.3,
+    "medium_motion_time_percent": 8.5,
+    "static_time_percent": 43.7,
+    "changed_pixel_average_percent": 2.67,
+    "hard_cut_seconds": [
+      33.5,
+      126.75,
+      172.48,
+      179.2,
+      186.7,
+      190.95,
+      196.95,
+      207.93,
+      261.45,
+      269.58,
+      273.33,
+      315.18,
+      408.58,
+      415.08,
+      457.95,
+      506.55,
+      530.62,
+      536.58,
+      546.17,
+      586.28,
+      597.25,
+      605.15,
+      621.98,
+      633.92,
+      642.62,
+      712.15
+    ],
+    "transition_seconds": [
+      [
+        21.0,
+        0.7
+      ],
+      [
+        64.72,
+        0.28
+      ],
+      [
+        99.67,
+        0.6
+      ],
+      [
+        106.17,
+        0.2
+      ],
+      [
+        137.88,
+        0.15
+      ],
+      [
+        138.17,
+        0.2
+      ],
+      [
+        247.88,
+        0.23
+      ],
+      [
+        342.87,
+        0.35
+      ],
+      [
+        364.93,
+        0.17
+      ],
+      [
+        365.4,
+        0.27
+      ],
+      [
+        466.95,
+        0.67
+      ],
+      [
+        471.67,
+        0.28
+      ],
+      [
+        478.73,
+        0.13
+      ],
+      [
+        485.9,
+        0.4
+      ],
+      [
+        500.43,
+        0.5
+      ],
+      [
+        513.87,
+        0.25
+      ],
+      [
+        518.1,
+        0.18
+      ],
+      [
+        528.9,
+        0.28
+      ],
+      [
+        560.82,
+        0.13
+      ],
+      [
+        563.12,
+        0.13
+      ],
+      [
+        594.95,
+        0.17
+      ],
+      [
+        595.43,
+        0.1
+      ],
+      [
+        595.57,
+        0.38
+      ],
+      [
+        596.27,
+        0.13
+      ],
+      [
+        614.92,
+        0.23
+      ],
+      [
+        657.85,
+        0.13
+      ],
+      [
+        665.2,
+        0.27
+      ],
+      [
+        666.08,
+        0.22
+      ],
+      [
+        684.07,
+        0.4
+      ],
+      [
+        709.07,
+        0.55
+      ]
+    ]
+  }
+}

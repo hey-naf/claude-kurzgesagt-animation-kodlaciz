@@ -1,0 +1,5 @@
+{
+  "source": "Google AI Studio, Gemini 3.8 Flash TTS",
+  "voices": {"narrator": "Knox"},
+  "production": "Original narration was removed. Narration is supplied per project and is not shipped with this sample."
+}

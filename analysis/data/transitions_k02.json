@@ -1,0 +1,156 @@
+{
+  "name": "k02",
+  "fps": 60.0,
+  "start": 0.0,
+  "end": 725.0,
+  "hook": {
+    "duration": 60.0,
+    "hard_cut": 4,
+    "flow_transition": 1,
+    "short_jump": 1,
+    "hard_cuts_per_10_seconds": 0.67,
+    "flow_transitions_per_10_seconds": 0.17,
+    "hard_cut_share_percent": 80.0,
+    "transition_duration_median_seconds": 0.2,
+    "transition_duration_p10_seconds": 0.2,
+    "transition_duration_p90_seconds": 0.2,
+    "between_changes_median_seconds": 7.37,
+    "between_changes_p10_seconds": 3.93,
+    "between_changes_p90_seconds": 18.7,
+    "large_motion_time_percent": 0.5,
+    "medium_motion_time_percent": 10.0,
+    "static_time_percent": 36.2,
+    "changed_pixel_average_percent": 3.49,
+    "hard_cut_seconds": [
+      20.35,
+      40.45,
+      46.3,
+      55.18
+    ],
+    "transition_seconds": [
+      [
+        23.4,
+        0.2
+      ]
+    ]
+  },
+  "body": {
+    "duration": 725.0,
+    "hard_cut": 56,
+    "flow_transition": 10,
+    "short_jump": 13,
+    "hard_cuts_per_10_seconds": 0.77,
+    "flow_transitions_per_10_seconds": 0.14,
+    "hard_cut_share_percent": 84.8,
+    "transition_duration_median_seconds": 0.23,
+    "transition_duration_p10_seconds": 0.16,
+    "transition_duration_p90_seconds": 1.27,
+    "between_changes_median_seconds": 8.0,
+    "between_changes_p10_seconds": 2.81,
+    "between_changes_p90_seconds": 21.01,
+    "large_motion_time_percent": 1.1,
+    "medium_motion_time_percent": 6.8,
+    "static_time_percent": 36.2,
+    "changed_pixel_average_percent": 2.76,
+    "hard_cut_seconds": [
+      20.35,
+      40.45,
+      46.3,
+      55.18,
+      62.87,
+      72.73,
+      76.98,
+      80.38,
+      93.33,
+      122.3,
+      134.87,
+      152.17,
+      162.52,
+      166.38,
+      175.13,
+      196.97,
+      207.48,
+      210.15,
+      212.68,
+      219.02,
+      230.15,
+      240.63,
+      244.78,
+      262.62,
+      270.62,
+      277.13,
+      286.65,
+      293.85,
+      303.4,
+      316.73,
+      320.53,
+      360.33,
+      373.68,
+      376.77,
+      461.2,
+      478.67,
+      486.0,
+      501.23,
+      514.42,
+      588.18,
+      603.57,
+      614.18,
+      621.02,
+      631.98,
+      633.95,
+      653.42,
+      658.63,
+      668.08,
+      675.77,
+      706.33,
+      709.77,
+      712.85,
+      714.85,
+      716.87,
+      719.42,
+      722.12
+    ],
+    "transition_seconds": [
+      [
+        23.4,
+        0.2
+      ],
+      [
+        147.35,
+        0.18
+      ],
+      [
+        368.73,
+        0.68
+      ],
+      [
+        428.82,
+        0.13
+      ],
+      [
+        455.93,
+        0.22
+      ],
+      [
+        504.6,
+        0.73
+      ],
+      [
+        539.97,
+        1.1
+      ],
+      [
+        607.98,
+        0.25
+      ],
+      [
+        649.67,
+        0.17
+      ],
+      [
+        696.23,
+        2.8
+      ]
+    ]
+  }
+}
