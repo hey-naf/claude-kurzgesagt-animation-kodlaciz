@@ -10,7 +10,8 @@ This is an English-first, production-ready distribution of the **kurzgesagt-stil
 
 kodlaciz designed and built the drawing kit, the scene grammar, the example film, and the measured style analysis. That work is the reason this package exists, and the visual engine here is unchanged. This distribution adds a production layer on top of it:
 
-- **`Instructions-v6.0.docx`** — the full production document: locked delivery profile, per-sentence voiceover handling, sound policy, render and review workflow, and delivery rules.
+- **`Instructions-v6.2.docx`** — the full production document: locked delivery profile, per-sentence voiceover handling, sound policy, render and review workflow, and delivery rules.
+- **Style locks named after the story number** (`18. Part 1.md` → `18. STYLE-LOCK.md`), so a multi-part film cannot drift or be renamed by a later part.
 - **Opt-in resumable rendering** (`--resume`) for long films: atomic frame writes, skipping finished frames, and a source fingerprint that refuses a cache built from different scene files.
 - **Library-first sound effects:** the mixer loads `sfx/` recordings when a cue names one, synthesizes only genuine gaps, enforces a whoosh budget, and reports every generated sound.
 - **English by default** throughout prose, filenames, and examples.
