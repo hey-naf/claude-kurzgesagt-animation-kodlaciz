@@ -23,6 +23,20 @@ An earlier version of this package shipped a compressed sample MP4. It has been 
 
 The project is an independent, Kurzgesagt-inspired implementation. It is not affiliated with Kurzgesagt and contains none of the channel's artwork, characters, footage, or audio. Make original characters and visuals for each project.
 
+## Visual examples
+
+Two v1.5 style sheets, nine rendered frames each (3×3 contact sheet, 1920×1080). They show the palette worlds from `engine/src/world.js` and the v1.5 helpers in `engine/src/extras.js` — a different colour world per scene, from place and mood, instead of one fixed palette.
+
+**17 — Are There More Rogue Planets Than Stars?** (`Examples/v1.5-17-rogue-planets.jpg`)
+
+![17 — Rogue Planets style sheet](Examples/v1.5-17-rogue-planets.jpg)
+
+**19 — Cosmic Web: The Hidden Skeleton of the Universe** (`Examples/v1.5-19-cosmic-web.jpg`)
+
+![19 — Cosmic Web style sheet](Examples/v1.5-19-cosmic-web.jpg)
+
+Both sheets were rendered with `node render.mjs <story> --stills=... --cols=3` from scripts 17 and 19, Parts 1–3. The `Examples/` folder is repository documentation and is not included in the package zip.
+
 ## Quick start
 
 | Requirement | Used for |

@@ -16,4 +16,13 @@ Each sheet holds six frames from consecutive beats. They are the clearest eviden
 
 The film itself is not distributed: no MP4, and no audio. These are stills only.
 
-These images are repository documentation. The downloadable package is the engine, the instructions, the example story, and the sound library; it does not include this folder.
+## v1.5 style sheets
+
+Two nine-frame style sheets from the first films built with v1.5's palette worlds (`engine/src/world.js`) and helpers (`engine/src/extras.js`). Each shows a different colour world per scene, chosen from place and mood.
+
+| Sheet | Film |
+|---|---|
+| [`v1.5-17-rogue-planets.jpg`](v1.5-17-rogue-planets.jpg) | *Are There More Rogue Planets Than Stars?* — Parts 1–3 |
+| [`v1.5-19-cosmic-web.jpg`](v1.5-19-cosmic-web.jpg) | *Cosmic Web: The Hidden Skeleton of the Universe* — Parts 1–3 |
+
+These images are repository documentation.
