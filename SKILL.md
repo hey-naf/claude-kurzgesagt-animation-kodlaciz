@@ -1,6 +1,6 @@
 ---
 name: kurzgesagt-explainer
-description: Creates 16:9 films in a flat-vector explainer style (unoutlined shapes, hand-drawn light on dark backgrounds, flat information cards on light backgrounds; measured from the look of the Kurzgesagt – In a Nutshell channel). Uses Canvas 2D only and captures frames individually. Use when the user asks for a "vector-style video," a "Kurzgesagt-style explainer animation," a "hook in this style," or a new story for the `kurzgesagt-explainer` engine.
+description: Creates 16:9 films in a flat-vector explainer style (unoutlined shapes, hand-drawn light on dark backgrounds, flat information cards on light backgrounds, a colour world chosen per scene from its place and mood; measured from the look of the Kurzgesagt – In a Nutshell channel). Uses Canvas 2D only and captures frames individually. Use when the user asks for a "vector-style video," a "Kurzgesagt-style explainer animation," a "hook in this style," or a new story for the `kurzgesagt-explainer` engine.
 ---
 
 # kurzgesagt-explainer
@@ -14,12 +14,15 @@ Borrow the style, not the characters. Do not draw the channel's birds, ducks, or
 - `engine/src/main.js`: loads `stories/<story>/story.js`, draws the frame at time `t`, then applies the finishing pass (`finish`). Loads all five font weights before the first frame.
 - `engine/src/kit.js`: the visual language. Timing, color, paths, `solid`, light, camera and layers, type and labels, finishing pass. See the API below.
 - `engine/src/figure.js`: human (`person`, `head`), cat (`cat`), and two-bone arm and leg solver (`ik`).
+- `engine/src/world.js`: **colour worlds** (v1.5). Each scene picks the palette that fits its place and mood: starter worlds, `make()` for new ones, `check()` for the guardrails, `use()` and `paint()` to apply one. See "Palette freedom" below.
+- `engine/src/extras.js`: data-stage and diagram helpers (v1.5): `gridStage`, `bokeh`, `say`, `plate`, `dial`, `timeline`, `arrow`, `axes`, `trace`.
 - `engine/render.mjs`: frame-by-frame capture, contact sheets, `cues.json`, audio muxing, and an opt-in resumable frame cache.
 - `engine/serve.mjs`: local server and live preview.
 - **`engine/audio/mix.py`:** per-line voice placement with conservative dead-air trim, library-first SFX, procedural fallback for genuine gaps, an SFX policy report, and loudness normalization. Music and ambience are disabled by default; add only a project-specific, user-approved bed. The repo-root `sfx/` folder is the preferred effect pool (`sfx/manifest.json`); a cue selects a recording with `sfx: "name"`. Procedural synthesis is used only when that sound is absent.
 - `stories/never-still/`: example. `story.js` assembles the film; each scene is a separate file (`room.js`, `earth.js`, `orbit.js`, `galaxy.js`, `counter.js`, `spiral.js`, `title.js`). `SCRIPT.md` is the written version of the film; `voice/` contains the narration text, recording notes, and original timing data.
 - `stories/playground/`: a small workbench for testing the kit (figures, labels, a halo). It is not part of the film.
-- `STYLE-GUIDE.md`: measured rules and checklist. Read it before drawing.
+- `stories/worlds/`: a swatch book (v1.5): every starter world on one hero shot, plus a data stage with two dials and a timeline, a spoken line, and a diagram card. Render its stills to see what a world or a helper looks like before using it. It is not part of any film.
+- `STYLE-GUIDE.md`: measured rules and checklist (section 5b: palette freedom; section 15: a second sample by inspection). Read it before drawing.
 
 ## Rendering a video
 
@@ -31,6 +34,8 @@ python audio/mix.py ../stories/<story>                 # voice + effects -> audi
 node render.mjs <story> --name=<story>_v1             # 1920x1080, FPS from story.js
 node render.mjs <story> --resume --name=<story>_v1     # resumable frame cache, then encode
 ```
+
+On a machine that runs as root (a container, a sandbox) set `NO_SANDBOX=1` so Chrome starts, and point `CHROME_PATH` at the Chrome binary.
 
 Other options: `--scale=0.5` (draft), `--from=10 --to=16` (a segment), `--cols=4`, `--crf=16`, `--resume`, `--cacheonly`, `--frames=DIR`. Live preview: `node serve.mjs`, then `/engine/index.html?story=<story>&t=12`.
 
@@ -67,7 +72,7 @@ export function frame(g, t, ctx) {
 // stories/<story>/<scene>.js
 import * as K from '/engine/src/kit.js';
 export function draw(g, t, u) {
-  K.pal.ink = '#1b0f52'; K.pal.glow = '#fff6c9';                   // each scene sets its own ink and glow colors
+  K.pal.ink = '#1b0f52'; K.pal.glow = '#fff6c9';                   // each scene sets its own ink and glow colors (or pick a world: Wd.use(Wd.get('dusk')))
   const SAY = u.say[0];                                            // line start, in shot time
   const NUM = SAY + 2.75;                                          // time the number is spoken, read from the recording
   const OUT = u.dur - .45, OFF = OUT - .18;                        // exit motion; labels leave before it
@@ -145,6 +150,29 @@ Add `sfx` to a cue to use the library: `{ t, s: 'label', sfx: 'icon_pop', lvl: .
 - **Music is project-specific and off by default.** Do not reuse the `never-still` example score for another story. If the current user explicitly wants music, build an appropriate project-local bed. Otherwise leave the music stem silent.
 - **Do not edit `cues.json` by hand;** each render overwrites it. Cues belong in `story.js`. Mix settings are in `mix.py`; adapt them to the current project rather than treating values inferred from the example as defaults.
 - Line files are `voice/lines/<ID>.wav`. The mixer conservatively trims dead air outside the spoken sentence with a short safety handle; still measure each file before aligning it. It never merges the files.
+
+## Palette freedom (v1.5)
+
+**The palette is not fixed. Each scene gets the palette that fits its place and mood.** The model chooses; only the guardrails are rules.
+
+```js
+import * as Wd from '/engine/src/world.js';
+export function draw(g, t, u) {
+  const w = Wd.use(Wd.get('danger'));          // a starter world; or Wd.make({ hue: 168, mood: 'calm', mode: 'dark' }); sets K.pal.ink and K.pal.glow
+  Wd.paint(g, w);                              // backdrop gradient; w.wall holds the stops
+  // objects: w.tones.deep < base < mid < light, one accent: w.accent; type on a plate: Wd.textOn(bg)
+}
+```
+
+How to choose (details in `STYLE-GUIDE.md` section 5b):
+1. Read the scene's place and mood: space/night, a place on Earth, threat, inside a body, heat, an alien deep, the past, a good place, data, a lab, a flat card. The starter worlds are `space`, `dusk`, `danger`, `body`, `heat`, `deep`, `history`, `daylight`, `stage`, `lilac`, `card`. They are examples: change any hex, or build your own.
+2. Keep one world for a whole location or mood. Change worlds at a cut, or `Wd.blend(a, b, k)` when the mood shifts in one scene. Never change world on every cut.
+3. The **meaning colours** (who is pink, what a yellow plate is, what coral means) belong to the style lock and are **not** part of a world. Keep each meaning colour legible in every world: put it on a plate if the wall swallows it.
+4. Run `Wd.check(w)` on a world you build or change; fix what it reports (grey tones, a wall that is not dark enough for a glowing look, no object tone that separates from the wall, ink lighter than the deep tone).
+5. Look at the world before using it: render `stories/worlds` stills, or copy its `showcase()`.
+6. The purple share of a film is a result, not a target.
+
+`gridStage` pairs with the `stage` world for data, timelines and comparisons. `dial` draws a clock, a watch or a gauge; `timeline`, `plate`, `arrow`, `axes` and `trace` build diagrams; `say` is a spoken line (text plus a curved tick, no bubble); `bokeh` adds out-of-focus light.
 
 ## Kit API
 
@@ -249,6 +277,32 @@ All functions are in `engine/src/kit.js`. Scene files can import them with `impo
 | `cat(g, o)` | Cat. `o`: `x`, `y` (below the body), `s`, `c`, `eye`, `tail`, `look`, `ear`, `blink` |
 | `ik(ax, ay, bx, by, l1, l2, bend = 1)` | Two-bone solver: returns the elbow position from a root, target, and two lengths |
 
+**Colour worlds** (`engine/src/world.js`, v1.5)
+
+| Name | What it does |
+|---|---|
+| `WORLDS`, `get(name)` | The starter worlds. A world is `{ name, mode, wall: [top, mid, bottom], ink, glow, tones: { deep, base, mid, light }, accent, note }`; `mode` is `'dark'`, `'mid'` or `'light'` |
+| `make({ hue, mood, mode, name, accentHue })` | Builds a world. `hue` 0-360; `mood` `'calm'`, `'tense'`, `'wonder'` or `'warm'`; `mode` `'dark'`, `'mid'` or `'light'` |
+| `blend(a, b, k)` | Mixes two worlds (0-1) for a mood that shifts inside a scene |
+| `use(w)`, `paint(g, w)` | Sets `K.pal.ink` and `K.pal.glow`; paints the backdrop gradient |
+| `check(w)` | Returns a list of guardrail problems (empty = fine) |
+| `textOn(bg, dark, light)`, `contrast(a, b)`, `luminance(c)` | Legible type colour for a plate; WCAG contrast; relative luminance |
+| `hsl(h, s, l)`, `toHsl(c)` | Conversions: degrees, 0-1, 0-1, and hex |
+
+**Data stages, diagrams and clocks** (`engine/src/extras.js`, v1.5)
+
+| Name | What it does |
+|---|---|
+| `gridStage(g, t, o)` | Glowing perspective grid floor (and wall grid). `o`: `horizon`, `vx`, `line`, `glowC`, `cols`, `rows`, `speed`, `a`, `w`, `wall`, `cell`. Draw the backdrop first |
+| `bokeh(g, seed, n, t, box, cols, o)` | Drifting out-of-focus discs. `o`: `rmin`, `rmax`, `a`, `drift` |
+| `say(g, s, x, y, o)` | Spoken line: text and a curved tick toward the speaker. `o`: `size`, `weight`, `fill`, `side` `'l'` or `'r'`, `k` |
+| `plate(g, s, x, y, o)` | Label plate with a pointer notch. `o`: `size` 38, `bg`, `fg`, `notch` `'d'`, `'u'` or null, `k`, `rect` |
+| `dial(g, x, y, r, o)` | Round dial. `o`: `bezel`, `face`, `band`, `ticks`, `tickC`, `hands` `[{ a (turns, 0 = up), len, w, c }]`, `pivot`, `bw`, `k` |
+| `timeline(g, o)` | Line with end dots and notched plates. `o`: `x0`, `x1`, `y`, `stops` `[{ k, label, c, fg }]`, `prog` 0-1, `w`, `dot`, `size`, `labelDy` |
+| `arrow(g, x0, y0, x1, y1, c, w, o)` | Drawn arrow. `o`: `head`, `k` (0-1 growth) |
+| `axes(g, x, y, w, h, o)` | Two axes with arrowheads. `o`: `c`, `lw`, `xl`, `yl`, `size`, `k` |
+| `trace(g, pts, c, w, k)` | Draws a polyline up to fraction `k` of its length |
+
 ## Style in numbers
 
 From the four reference hooks (first 60 s). See `STYLE-GUIDE.md` for all measurements and full-film values.
@@ -268,8 +322,8 @@ From the four reference hooks (first 60 s). See `STYLE-GUIDE.md` for all measure
 ## Lessons learned the hard way
 
 **Color and tone**
-- **Navy counts as purple.** The first room scene measured 93% in the purple family (reference: 40–64%). Saturated navy falls into the purple family in Lab; blue-family colors need green in the hue (for example, `#0f3f7a`). Correction: shift sky and plants toward blue-turquoise, and the rug toward orange.
-- **Dark mode must be genuinely dark.** Only 14% of pixels were below 0.08 brightness (reference: 32–36%). Correction: use one flat, dark wall color (`#100d47`).
+- **Navy counts as purple.** This matters only when you measure against the purple reference: with colour worlds (palette freedom, above) the purple share is an outcome, not a target. The first room scene measured 93% in the purple family (reference: 40–64%). Saturated navy falls into the purple family in Lab; blue-family colors need green in the hue (for example, `#0f3f7a`). Correction: shift sky and plants toward blue-turquoise, and the rug toward orange.
+- **Dark worlds must be genuinely dark.** In a dark (glowing) world only 14% of pixels were below 0.08 brightness (reference: 32–36%). Correction: use one flat, dark wall colour (the `space` world uses `#100d47`). This applies to dark worlds only; mid and light worlds are a different look (`Wd.check` tells which is which).
 - **Vignette layers and broad halos create intermediate tones.** 86 color bins were needed for 90% of the frame (reference: 14–38). The reference's dark corners come from composition: a flat dark background and a bright subject in the middle. Correction: set room `vig` to 0.14 and keep halos small.
 - **Do not vignette over a bright subject.** The final vignette grayed the sun. Its `vig` was kept at 0.15; darkness was drawn on the background before the sun (`K.vignette(g, .32)`).
 - **Leave quiet areas.** Decoration across the entire wall raised the share of tiles crossed by an edge to 62% (reference: 26–41%).
@@ -286,6 +340,7 @@ From the four reference hooks (first 60 s). See `STYLE-GUIDE.md` for all measure
 - **Dots alone read as confetti.** The galaxy arms became legible when flat bands were drawn beneath the dots.
 - **Two round marks side by side read as eyes.** Surface marks on the sun are deliberately irregular for this reason.
 - **Hide a label when it passes over a bright object.** In `spiral.js`, the location label closes and reopens as it passes in front of the sun.
+- **Palette per scene, meaning per film.** The backdrop changes with the scene's place and mood; a meaning colour never changes (see "Palette freedom").
 - **Give each color one meaning throughout the film.** In the example, pink marks the viewer (pins, the viewer label, and the location marker); a yellow plate with dark type marks a speed or distance; purple marks the starting point; dark purple marks a comparison.
 - **Do not fly title letters in from far away.** Letters starting more than 110 pixels away pass over letters that have already settled (`title.js`: `FROM`).
 - **Do not cut from a blue scene to a purple scene in one frame.** `galaxy.js` fades the previous scene's sky over the first 0.34 s; otherwise, the background color changes in one frame.

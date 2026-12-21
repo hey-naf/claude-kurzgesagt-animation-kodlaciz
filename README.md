@@ -4,50 +4,12 @@ A reusable toolkit for making 16:9, Kurzgesagt-inspired explainer films with Can
 
 This repository is a skill and toolkit, not a preselected video project. Treat each requested video as new: use the user's topic, script, voice files, and requirements. The included stories are examples, not assumed inputs or defaults.
 
-## About this repository
-
-This is an English-first, production-ready distribution of the **kurzgesagt-stili** engine created by **[kodlaciz](https://github.com/kodlaciz)** — original repository: [kodlaciz/kurzgesagt-stili](https://github.com/kodlaciz/kurzgesagt-stili), MIT licensed.
-
-kodlaciz designed and built the drawing kit, the scene grammar, the example film, and the measured style analysis. That work is the reason this package exists, and the visual engine here is unchanged. This distribution adds a production layer on top of it:
-
-- **`Instructions-v6.2.docx`** — the full production document: locked delivery profile, per-sentence voiceover handling, sound policy, render and review workflow, and delivery rules.
-- **Style locks named after the story number** (`18. Part 1.md` → `18. STYLE-LOCK.md`), so a multi-part film cannot drift or be renamed by a later part.
-- **Opt-in resumable rendering** (`--resume`) for long films: atomic frame writes, skipping finished frames, and a source fingerprint that refuses a cache built from different scene files.
-- **Library-first sound effects:** the mixer loads `sfx/` recordings when a cue names one, synthesizes only genuine gaps, enforces a whoosh budget, and reports every generated sound.
-- **English by default** throughout prose, filenames, and examples.
-
-If you want the original engine without the production packaging, start at the upstream repository.
-
-## Examples
-
-These contact sheets come from a **126-second explainer about the exoplanet HD 189733 b**, produced end to end with this engine: Canvas 2D scenes, deterministic frame capture, narration placed one sentence at a time, and a sound mix built from the bundled effect library. Each sheet holds six frames from consecutive beats. Descriptions of every sheet are in [`Examples/`](Examples/README.md).
-
-![Contact sheet: habitable-zone worlds, the solar system, and 6,400+ confirmed planets](Examples/skill-1-t2.jpg)
-*Breathable sky, twin suns, warm oceans; the solar system; 6,400+ confirmed planets.*
-
-![Contact sheet: the planet line-up, measured and unknown orbits, 64 light-years](Examples/skill-1-t3.jpg)
-*The planet line-up, measured versus unknown orbits, and 64 light-years to HD 189733 b.*
-
-![Contact sheet: warm oceans, the star, and the cobalt-blue planet](Examples/skill-1-t4.jpg)
-*The star at 64 light-years, and the cobalt-blue planet beside it.*
-
-![Contact sheet: Hubble transit measurement, water, no solid ground](Examples/skill-1-t5.jpg)
-*Hubble measuring an atmosphere during transit; liquid water; "no solid ground".*
-
-![Contact sheet: silicate haze, glass, a 2.2-day orbit, 1,800 °F](Examples/skill-1-t6.jpg)
-*Silicate haze, the raw material of glass; a 2.2-day orbit; 1,800+ °F; one side always facing the glare.*
-
-![Contact sheet: James Webb spectrum, quartz, 5,000 mph winds](Examples/skill-1-t7.jpg)
-*James Webb's measured spectrum; quartz is silica; 5,000 mph winds.*
-
-![Contact sheet: the expected storm, no drop seen, hydrogen sulfide](Examples/skill-1-t8.jpg)
-*The expected storm, "no drop seen", hydrogen sulfide, toxic air.*
-
 ## Which guidance is authoritative?
 
 - **[Universal video production defaults](UNIVERSAL-VIDEO-DEFAULTS.md)** defines the default workflow and final delivery profile. Follow it unless the user supplies a different standard.
 - **[Style guide](STYLE-GUIDE.md)** and **[`analysis/`](analysis/)** contain measured observations from reference videos. They are reference material, not production defaults; use them to understand the style, not to override the universal video profile or the current project's brief.
 - **[SKILL.md](SKILL.md)** explains how to use the engine and its drawing API.
+- **Palette freedom (v1.5).** The palette is not fixed per film: each scene picks a colour world from its place and mood (`engine/src/world.js`, style guide section 5b). Only the guardrails and the lock's meaning colours are rules.
 
 An earlier version of this package shipped a compressed sample MP4. It has been removed: this repository ships no video sample, which keeps the download small. Render the example locally if you want to see it; rendered videos belong in each story's ignored `out/` directory.
 
@@ -55,8 +17,9 @@ An earlier version of this package shipped a compressed sample MP4. It has been 
 
 - `stories/never-still/` is a worked example: `story.js` assembles its scenes, `SCRIPT.md` documents the example, and `voice/` contains narration text and notes. The narration audio files are not included; supply project-specific recordings before expecting a voiced mix.
 - `stories/playground/` is a small workbench for testing the kit and its drawing elements. It is not part of the example film.
+- `stories/worlds/` is a swatch book (v1.5): every starter colour world on one hero shot, plus a data stage with two dials and a timeline, a spoken line, and a diagram card. Render its stills to see a palette or a helper before using it. It is not part of any film.
 - `sfx/` contains the preferred reusable sound-effects library and its manifest. The bundled mixer loads a library file when a cue names it with `sfx`, and falls back to procedural synthesis only for a sound the library does not contain.
-- `analysis/` contains reports and raw measurements of reference videos. These describe what was measured; they are not preset settings for new projects.
+- `analysis/` contains reports and raw measurements of reference videos, and `analysis/reference-notes-2.md`, a second sample studied by inspection. These describe what was measured or observed; they are not preset settings for new projects.
 
 The project is an independent, Kurzgesagt-inspired implementation. It is not affiliated with Kurzgesagt and contains none of the channel's artwork, characters, footage, or audio. Make original characters and visuals for each project.
 
@@ -65,7 +28,7 @@ The project is an independent, Kurzgesagt-inspired implementation. It is not aff
 | Requirement | Used for |
 |---|---|
 | Node.js 18 or newer | `render.mjs` and `serve.mjs` |
-| Google Chrome | Drawing the frames |
+| Google Chrome | Drawing the frames (set `CHROME_PATH`; set `NO_SANDBOX=1` when running as root, as in a container) |
 | ffmpeg | Turning frames into video; also used by the audio mix. It must be callable from the command line. |
 | Python 3 and NumPy | Audio mix (`pip install -r requirements.txt`) |
 
@@ -141,7 +104,6 @@ The toolkit was developed and tested on Windows.
 | `engine/fonts/` | Poppins font files and their license |
 | `stories/never-still/` | Example story: `story.js` (the edit), one file per scene, `SCRIPT.md`, and `voice/` |
 | `stories/playground/` | A small workbench for trying the kit: figures, labels, and a halo |
-| `Examples/` | Contact sheets from a 126-second test film: repository documentation, not part of the downloadable package |
 | `STYLE-GUIDE.md` | The style rules, each with its measured value |
 | `SKILL.md` | Usage guide for the agent: work order, kit functions, and lessons learned |
 | `AGENTS.md` | First steps for an AI opening the repository |
@@ -179,13 +141,7 @@ The work order, scene-file rules, and kit functions are in [SKILL.md](SKILL.md).
 
 ## License and sources
 
-- **Code:** MIT (`LICENSE`), © 2026 Kodla Çiz (kodlaciz). This repository is a modified copy of [kodlaciz/kurzgesagt-stili](https://github.com/kodlaciz/kurzgesagt-stili), released under the same MIT license; the original copyright notice is preserved unchanged.
+- **Code:** MIT (`LICENSE`).
 - **Font:** Poppins, SIL Open Font License 1.1 (`engine/fonts/OFL.txt`).
 - **Visual source:** Kurzgesagt – In a Nutshell (@kurzgesagt). This package is an independent work that measures and takes inspiration from the channel's visual language; it is not affiliated with the channel and contains none of its artwork, characters, or videos.
 - **Example narration:** Not shipped. Supply your own voice recordings for a new project.
-
-## Credits
-
-- **Original engine, visual style system, and example film:** [kodlaciz](https://github.com/kodlaciz) — [github.com/kodlaciz/kurzgesagt-stili](https://github.com/kodlaciz/kurzgesagt-stili). The design and animation work is theirs; credit for the look belongs there.
-- **English documentation, packaging, resumable render path, and sound-policy changes:** [Naf (@hey-naf)](https://github.com/hey-naf).
-- **Visual inspiration:** Kurzgesagt – In a Nutshell. Not affiliated; no channel artwork, characters, or footage is included.

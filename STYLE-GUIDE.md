@@ -109,8 +109,44 @@ Across the full films, the two modes are mixed: dark-background frames are 42.5�
 | Almost no gray or black areas | Colored pixels: hook 88.2–98.9%, film 91.6–99.2% (`analysis/data/visuals_k0?.json`, `colored_pixel_pct`) |
 
 - **Shadows are not black.** Each scene's shadows lean toward its ink color (dark purple or navy), and its lights toward its glow color (by inspection). In the kit, use `K.pal.ink` and `K.pal.glow`; `dark(color, k)` and `lite(color, k)` blend toward them.
-- **Navy counts as purple.** The measurement groups saturated navy with the purple family. A blue-family color needs green in its hue: `#0f3f7a` is blue, while `#100d47` falls in the purple family.
+- **Navy counts as purple.** The measurement groups saturated navy with the purple family. A blue-family color needs green in its hue: `#0f3f7a` is blue, while `#100d47` falls in the purple family. This is a note about how the measurement classifies colors, not a reason to prefer navy: see section 5b.
 - **Use 3–5 tones in a scene:** background family, main object color, an accent, and a light color. Background details can use the background's hue in tones one or two steps lighter or darker ("tone on tone").
+
+## 5b. Palette freedom: colour worlds
+
+The numbers in section 5 describe four videos (k01-k04). They are an outcome of those videos' subjects, not a rule that every scene must be purple or navy. A second sample (section 15: virus, Neptune, leaving the solar system, a planet called Hestia) shows the same channel changing the colour of the whole backdrop with the place and the mood of the scene: red for threat, teal inside a body, yellow-orange for heat and pressure, green for an alien deep, burgundy for the past, bright cyan and yellow for a good place, and a blue-to-indigo stage with a glowing grid for data. Navy is the colour of *space*, not of the style.
+
+**Rule: pick the palette of each scene from its place and mood.** The model is free to choose any hue family, in any starter world of `engine/src/world.js` or in a new one built with `make()`. Only the guardrails below are fixed.
+
+| Mood or place | Starter world | Why |
+|---|---|---|
+| Space, night, cosmic scale | `space` | Dark, glowing, deep violet-navy |
+| Beginnings, endings, places on Earth | `dusk` | Violet to amber, calm with a little ache |
+| Threat, disease, war | `danger` | Dark wine to hot red-orange |
+| Inside a body, wet, microscopic | `body` | Teal-black to teal |
+| Heat, pressure, desert | `heat` | Warm and almost flat, no glow |
+| Alien ocean, jungle, the unknown | `deep` | Green to turquoise with lime light |
+| The past, offices, archives | `history` | Burgundy with old amber light |
+| A good place, daytime nature | `daylight` | Flat bright cyan to yellow, no vignette |
+| Data, timelines, comparisons | `stage` | Blue to indigo; add `gridStage()` |
+| Friendly machines, aliens, labs | `lilac` | Light violet |
+| Flat information cards | `card` | Cream, no glow, no gradient |
+
+**Guardrails (what `check(world)` tests):**
+- **Tint, never grey or black.** Every tone and the accent keeps a clear hue (saturation at least 0.22). Shadows lean to the world's ink and lights to its glow (`K.pal`, section 5).
+- **3-5 tones per scene.** Deep, base, mid and light, plus one accent; no more than about six hue families.
+- **Dark worlds are genuinely dark and glow; light worlds are flat.** Dark: the wall stays under about 2% relative luminance at the top. Light: no glow, no vignette. Mid worlds are a saturated mid-dark gradient.
+- **Objects are told apart by colour alone** (there are no outlines): at least one tone must separate from the wall by a contrast of 2.2.
+- **Ink is darker than the deep tone,** or shadows do not show.
+- **Legible type.** Use `textOn(bg)` for type on a plate; keep 30 px or more.
+
+**Process for a film:**
+1. Read the script scene by scene and note place and mood in the lock. The lock fixes *meaning colours* (who is pink, what a yellow plate is) and lists the worlds the film uses; it does not fix one palette.
+2. At the start of each scene: `const w = Wd.use(Wd.get('dusk'))` (or `Wd.make({...})`), then `Wd.paint(g, w)`. Draw objects from `w.tones`, the accent from `w.accent`.
+3. Run `Wd.check(w)` for any world you build or change and fix what it reports.
+4. Keep one world for a whole location or mood. Change worlds at a cut, or use `Wd.blend(a, b, k)` when the mood shifts inside one scene. Do not change world on every cut.
+5. A meaning colour must stay legible in every world it appears in. If pink disappears on a red wall, put it on a plate (a plate carries its own background) or change the world.
+6. The purple share of a film is a result, not a target. A film built from several worlds will land outside the 40-64% range, and that is fine.
 
 ## 6. Surface
 
@@ -268,7 +304,7 @@ Measurements are from subtitles for four videos (`analysis/script.md`). Word cou
 
 ## 12. Example film palette
 
-Colors from the example film, taken from the `C` objects at the start of scene files.
+Colors from the example film, taken from the `C` objects at the start of scene files. This is **one** palette, the one of a space film: it is the starter world `space`. Other worlds are in `engine/src/world.js` (section 5b).
 
 | Role | Color | Where |
 |---|---|---|
@@ -352,3 +388,26 @@ Colors from the example film, taken from the `C` objects at the start of scene f
 | Color bin | Each color channel is rounded to 16 levels, producing 4,096 bins. Count the smallest number of most common bins needed to cover 90% of the frame. Few bins mean a few flat colors; many bins mean many intermediate tones |
 | Share of the four most common colors | Area covered by the four most common color bins |
 | LUFS, LU, dBTP | Perceived loudness, loudness range, and true peak |
+
+## 15. Second reference sample (by inspection)
+
+Twenty frames from four more videos of the reference channel, supplied by hand as screenshots: *The Most Terrifying Virus on Earth* (4 frames), *Something Is Very Wrong Inside Neptune* (4), *Why Humanity Will Never Leave The Solar System* (8) and *Why Earth Sucks Compared to the Planet Hestia* (4). None of them is among k01-k04. The sample is small and was picked by hand, with an effort to avoid blue frames; the screenshots include the player's controls. **These are observations, not measurements:** the rough colour shares below use a simple hue binning on a fixed crop, not the definitions of section 14, and cannot be compared with the numbers in section 5. Full notes: `analysis/reference-notes-2.md`.
+
+| Video | Dominant hue families (rough share of the picture) |
+|---|---|
+| Virus | teal 37%, red/pink 29%, purple 20% |
+| Neptune | green 48%, yellow/orange 28%, black 12% |
+| Solar System | navy 51%, purple 15%, red/pink 14% |
+| Hestia | navy 33%, teal 26%, green 16% |
+
+What the frames show that sections 1-14 do not say:
+- **One colour world per scene.** The backdrop changes hue with place and mood (section 5b). Even in a space video, a scene set in an office in 1903 is burgundy and orange.
+- **Vertical mood gradients in dark scenes** (dark teal to a lit teal floor; maroon to orange) are common, and often the only light source.
+- **A data stage:** blue to indigo gradient, a glowing perspective grid on the floor and a faint grid on the wall, for timelines and comparisons (`gridStage()`).
+- **Timeline tags:** a line with end dots, its colour running from tag to tag (orange to pink to violet), with a notched plate above each stop (`timeline()`, `plate()`).
+- **Plates for time and place:** square-cornered pink plates (one of them flush with the top-left of the frame) carry a date or a place; rounded pink pills carry a running timer or a counter with rolling digits. In the solar-system video, pink is the colour of time and place.
+- **Speech without a bubble:** short white text with a small curved tick pointing at the speaker (`say()`). In this sample a bubble appears only to hold a picture.
+- **Two type voices:** a rounded geometric sans for titles and labels, and a squared technical face in orange or cyan for readouts and layers in data scenes. The kit loads only Poppins (section 9); adding a second face is an engine change.
+- **Out-of-focus discs and sparkles** (`bokeh()`, `sparkle()`), with dust-like particles, fill wonder and magic scenes. They are denser than section 6's "quiet areas" suggest.
+- **Light patterns on walls:** soft horizontal stripes of light (they look like window blinds) cross a room scene.
+- **Skin tones follow the character and the scene:** from dark brown to peach and orange. They are not locked to one palette.

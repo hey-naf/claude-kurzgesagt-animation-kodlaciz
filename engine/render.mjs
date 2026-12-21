@@ -21,7 +21,7 @@ const CHROME = process.env.CHROME_PATH || ['C:/Program Files/Google/Chrome/Appli
 
 const { server, port } = await startServer();
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: 'new', protocolTimeout: 0,
-  args: ['--ignore-gpu-blocklist', '--use-angle=d3d11', '--enable-gpu-rasterization', '--hide-scrollbars', '--force-device-scale-factor=1'] });
+  args: ['--ignore-gpu-blocklist', '--use-angle=d3d11', '--enable-gpu-rasterization', '--hide-scrollbars', '--force-device-scale-factor=1', ...(process.env.NO_SANDBOX ? ['--no-sandbox'] : [])] });   // NO_SANDBOX=1 for containers that run as root
 const page = await browser.newPage();
 page.on('pageerror', e => console.log('PAGEERROR', e.message));
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('CONSOLE', m.text()); });
