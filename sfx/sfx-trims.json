@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "source_dir": "kodlaciz-kurzgesagt-Skill - v1.5\\sfx",
+    "created": "2026-12-24T07:52:57.814Z",
+    "sounds": 146
+  },
+  "trims": {
+    "sub_drop": {
+      "in": 0,
+      "out": 2,
+      "offset_s": 0,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "error_buzz": {
+      "in": 0,
+      "out": 0.6,
+      "offset_s": 0,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "glitch_cut": {
+      "in": 0,
+      "out": 0.5,
+      "offset_s": 0,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "reverse_whoosh": {
+      "in": 0.519,
+      "out": 1.5,
+      "offset_s": -0.649,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "air_riser": {
+      "in": 1.091,
+      "out": 4,
+      "offset_s": -0.098,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "space_drone": {
+      "in": 0.805,
+      "out": 8,
+      "offset_s": -1.2,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "downlifter": {
+      "in": 0,
+      "out": 2.237,
+      "offset_s": -0.487,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "supernova_blast": {
+      "in": 0,
+      "out": 6,
+      "offset_s": -0.051,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "geiger_clicks": {
+      "in": 0,
+      "out": 3,
+      "offset_s": -0.089,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "asteroid_flyby": {
+      "in": 0.642,
+      "out": 3,
+      "offset_s": -0.074,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "star_collapse": {
+      "in": 0,
+      "out": 3,
+      "offset_s": -0.042,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "build_up_4": {
+      "in": 0.996,
+      "out": 2.307,
+      "offset_s": -1.2,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "motion_1": {
+      "in": 0,
+      "out": 3.7,
+      "offset_s": -1.2,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "reveal_01": {
+      "in": 1.25,
+      "out": 8.1,
+      "offset_s": -1.2,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    },
+    "whoosh_b": {
+      "in": 0,
+      "out": 0.8,
+      "offset_s": -0.071,
+      "fade_in": 0.005,
+      "fade_out": 0.005
+    }
+  }
+}

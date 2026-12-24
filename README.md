@@ -18,7 +18,7 @@ An earlier version of this package shipped a compressed sample MP4. It has been 
 - `stories/never-still/` is a worked example: `story.js` assembles its scenes, `SCRIPT.md` documents the example, and `voice/` contains narration text and notes. The narration audio files are not included; supply project-specific recordings before expecting a voiced mix.
 - `stories/playground/` is a small workbench for testing the kit and its drawing elements. It is not part of the example film.
 - `stories/worlds/` is a swatch book (v1.5): every starter colour world on one hero shot, plus a data stage with two dials and a timeline, a spoken line, and a diagram card. Render its stills to see a palette or a helper before using it. It is not part of any film.
-- `sfx/` contains the preferred reusable sound-effects library and its manifest. The bundled mixer loads a library file when a cue names it with `sfx`, and falls back to procedural synthesis only for a sound the library does not contain.
+- `sfx/` contains the curated sound-effects library (103 sounds kept after a listening vote), its manifest and the votes (`sfx-decisions.json`). The bundled mixer loads a library file when a cue names it with `sfx`, and falls back to procedural synthesis only for a sound the library does not contain.
 - `analysis/` contains reports and raw measurements of reference videos, and `analysis/reference-notes-2.md`, a second sample studied by inspection. These describe what was measured or observed; they are not preset settings for new projects.
 
 The project is an independent, Kurzgesagt-inspired implementation. It is not affiliated with Kurzgesagt and contains none of the channel's artwork, characters, footage, or audio. Make original characters and visuals for each project.

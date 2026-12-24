@@ -1,12 +1,13 @@
 {
- "version": 1,
- "count": 120,
- "source": "ElevenLabs sound-generation, generated 6 Dec 2026",
- "note": "Preferred effect pool. The bundled mixer loads this manifest first when a cue names a sound with sfx: \"name\". Procedural synthesis is a fallback only for a sound this library does not contain; log each gap and report it to Naf.",
+ "version": "curated-1",
+ "count": 103,
+ "source": "SFX Listening Room votes (sfx-votes.json)",
+ "note": "Only sounds kept after voting. Never-use sounds were removed on purpose; see ../sfx-decisions.json and removed-never-use.txt.",
  "categories": [
   "ambience",
   "animation",
   "body",
+  "clock",
   "data",
   "electrical",
   "foley",
@@ -15,7 +16,7 @@
   "liquid",
   "mechanical",
   "misc",
-  "nature",
+  "motion",
   "riser",
   "sci_fi",
   "tonal",
@@ -137,14 +138,6 @@
    "measured_s": 1.48
   },
   {
-   "name": "reverse_whoosh",
-   "file": "reverse_whoosh.mp3",
-   "category": "whoosh",
-   "description": "A reversed swell of air building up toward a sudden stop.",
-   "duration_s": 1.5,
-   "measured_s": 1.48
-  },
-  {
    "name": "zoom_in",
    "file": "zoom_in.mp3",
    "category": "whoosh",
@@ -159,14 +152,6 @@
    "description": "A rapid falling airy rush as the view pulls backward.",
    "duration_s": 1.0,
    "measured_s": 1.0
-  },
-  {
-   "name": "glitch_cut",
-   "file": "glitch_cut.mp3",
-   "category": "whoosh",
-   "description": "A brief digital stutter and static burst at a scene cut.",
-   "duration_s": 0.5,
-   "measured_s": 0.48
   },
   {
    "name": "sub_drop",
@@ -209,30 +194,6 @@
    "measured_s": 8.0
   },
   {
-   "name": "cosmic_ping",
-   "file": "cosmic_ping.mp3",
-   "category": "sci_fi",
-   "description": "A distant reverberating metallic ping across empty space.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
-  },
-  {
-   "name": "air_riser",
-   "file": "air_riser.mp3",
-   "category": "riser",
-   "description": "A rising wash of filtered noise building in intensity.",
-   "duration_s": 4.0,
-   "measured_s": 4.0
-  },
-  {
-   "name": "downlifter",
-   "file": "downlifter.mp3",
-   "category": "riser",
-   "description": "Falling filtered noise sweep releasing tension.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
-  },
-  {
    "name": "soft_reveal",
    "file": "soft_reveal.mp3",
    "category": "riser",
@@ -265,44 +226,12 @@
    "measured_s": 2.48
   },
   {
-   "name": "photon_zip",
-   "file": "photon_zip.mp3",
-   "category": "sci_fi",
-   "description": "A tiny bright high zip with a clean short tail like a fast streak of light.",
-   "duration_s": 0.6,
-   "measured_s": 0.6
-  },
-  {
-   "name": "gravity_wave",
-   "file": "gravity_wave.mp3",
-   "category": "sci_fi",
-   "description": "A slow bending whomp as if space itself were warping.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
-  },
-  {
-   "name": "pulsar_tick",
-   "file": "pulsar_tick.mp3",
-   "category": "sci_fi",
-   "description": "A fast steady radio tick of a rotating pulsar.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
-  },
-  {
    "name": "supernova_blast",
    "file": "supernova_blast.mp3",
    "category": "sci_fi",
    "description": "A massive deep boom and rushing hiss of an exploding star.",
    "duration_s": 6.0,
    "measured_s": 6.0
-  },
-  {
-   "name": "geiger_clicks",
-   "file": "geiger_clicks.mp3",
-   "category": "data",
-   "description": "A series of random clicks from a Geiger counter.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
   },
   {
    "name": "scan_sweep",
@@ -313,44 +242,12 @@
    "measured_s": 1.48
   },
   {
-   "name": "data_blip",
-   "file": "data_blip.mp3",
-   "category": "data",
-   "description": "Tiny electronic blip of a data packet.",
-   "duration_s": 0.5,
-   "measured_s": 0.48
-  },
-  {
    "name": "keyboard_tap",
    "file": "keyboard_tap.mp3",
    "category": "interface",
    "description": "A single mechanical keyboard key pressed with a clean clack.",
    "duration_s": 0.5,
    "measured_s": 0.48
-  },
-  {
-   "name": "typing_burst",
-   "file": "typing_burst.mp3",
-   "category": "interface",
-   "description": "A quick burst of fast keystrokes on a mechanical keyboard.",
-   "duration_s": 2.0,
-   "measured_s": 2.0
-  },
-  {
-   "name": "pencil_scratch",
-   "file": "pencil_scratch.mp3",
-   "category": "foley",
-   "description": "A pencil scratching quickly on paper.",
-   "duration_s": 1.5,
-   "measured_s": 1.48
-  },
-  {
-   "name": "page_turn",
-   "file": "page_turn.mp3",
-   "category": "foley",
-   "description": "A single book page being turned over with a soft flap.",
-   "duration_s": 0.8,
-   "measured_s": 0.8
   },
   {
    "name": "finger_tap",
@@ -369,52 +266,12 @@
    "measured_s": 0.48
   },
   {
-   "name": "power_up",
-   "file": "power_up.mp3",
-   "category": "electrical",
-   "description": "Rising electronic whine as a device powers on.",
-   "duration_s": 1.5,
-   "measured_s": 1.48
-  },
-  {
-   "name": "power_down",
-   "file": "power_down.mp3",
-   "category": "interface",
-   "description": "A descending electronic wind-down as a device switches off.",
-   "duration_s": 1.5,
-   "measured_s": 1.48
-  },
-  {
    "name": "electric_zap",
    "file": "electric_zap.mp3",
    "category": "electrical",
    "description": "A short sharp electric zap with crackling sparks.",
    "duration_s": 0.6,
    "measured_s": 0.6
-  },
-  {
-   "name": "glitch_stutter",
-   "file": "glitch_stutter.mp3",
-   "category": "data",
-   "description": "A very short harsh digital stutter like a skipping signal.",
-   "duration_s": 0.5,
-   "measured_s": 0.48
-  },
-  {
-   "name": "hologram_flicker",
-   "file": "hologram_flicker.mp3",
-   "category": "data",
-   "description": "Wavering shimmering buzz of a unstable projection.",
-   "duration_s": 1.5,
-   "measured_s": 1.48
-  },
-  {
-   "name": "tape_stop",
-   "file": "tape_stop.mp3",
-   "category": "whoosh",
-   "description": "A power-down slowing pitch drop of a spinning mechanism.",
-   "duration_s": 1.2,
-   "measured_s": 1.2
   },
   {
    "name": "machine_halt",
@@ -433,38 +290,6 @@
    "measured_s": 0.48
   },
   {
-   "name": "clock_slowdown",
-   "file": "clock_slowdown.mp3",
-   "category": "sci_fi",
-   "description": "A mechanical clock ticking slower and slower then winding down to a stop.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
-  },
-  {
-   "name": "lever_clunk",
-   "file": "lever_clunk.mp3",
-   "category": "mechanical",
-   "description": "A solid metal lever pulled into position.",
-   "duration_s": 0.6,
-   "measured_s": 0.6
-  },
-  {
-   "name": "metal_clang",
-   "file": "metal_clang.mp3",
-   "category": "impact",
-   "description": "A single sharp clang of a metal bar hitting steel.",
-   "duration_s": 1.5,
-   "measured_s": 1.48
-  },
-  {
-   "name": "camera_shutter",
-   "file": "camera_shutter.mp3",
-   "category": "interface",
-   "description": "A crisp single mechanical camera shutter click.",
-   "duration_s": 0.5,
-   "measured_s": 0.48
-  },
-  {
    "name": "object_throw",
    "file": "object_throw.mp3",
    "category": "whoosh",
@@ -479,14 +304,6 @@
    "description": "A heavy whoosh ending in a low thump.",
    "duration_s": 1.0,
    "measured_s": 1.0
-  },
-  {
-   "name": "wrong_tone",
-   "file": "wrong_tone.mp3",
-   "category": "tonal",
-   "description": "Low flat single tone signalling a wrong answer.",
-   "duration_s": 0.8,
-   "measured_s": 0.8
   },
   {
    "name": "heartbeat_single",
@@ -521,44 +338,12 @@
    "measured_s": 0.48
   },
   {
-   "name": "glass_clink",
-   "file": "glass_clink.mp3",
-   "category": "foley",
-   "description": "Two glass cups touching once with a clear clink.",
-   "duration_s": 0.5,
-   "measured_s": 0.48
-  },
-  {
-   "name": "paper_slide",
-   "file": "paper_slide.mp3",
-   "category": "foley",
-   "description": "A single sheet of paper sliding across a wooden desk.",
-   "duration_s": 0.8,
-   "measured_s": 0.8
-  },
-  {
    "name": "footstep_concrete",
    "file": "footstep_concrete.mp3",
    "category": "body",
    "description": "Single firm shoe step on a concrete floor.",
    "duration_s": 0.5,
    "measured_s": 0.48
-  },
-  {
-   "name": "wind_howl",
-   "file": "wind_howl.mp3",
-   "category": "nature",
-   "description": "A steady low howling wind with slight whistling.",
-   "duration_s": 6.0,
-   "measured_s": 6.0
-  },
-  {
-   "name": "rain_light",
-   "file": "rain_light.mp3",
-   "category": "weather",
-   "description": "Light steady rain falling on leaves and soil.",
-   "duration_s": 8.0,
-   "measured_s": 8.0
   },
   {
    "name": "thunder_rumble",
@@ -589,14 +374,6 @@
    "file": "galaxy_swirl.mp3",
    "category": "sci_fi",
    "description": "A slow wide rotating swell of soft airy noise with faint shimmering grains.",
-   "duration_s": 5.0,
-   "measured_s": 5.0
-  },
-  {
-   "name": "galaxy_collision",
-   "file": "galaxy_collision.mp3",
-   "category": "sci_fi",
-   "description": "Two huge soft rumbling swells meeting in a slow deep rolling boom.",
    "duration_s": 5.0,
    "measured_s": 5.0
   },
@@ -633,44 +410,12 @@
    "measured_s": 8.0
   },
   {
-   "name": "nebula_drift",
-   "file": "nebula_drift.mp3",
-   "category": "ambience",
-   "description": "A soft breathy shimmering wash with faint distant crackles.",
-   "duration_s": 6.0,
-   "measured_s": 6.0
-  },
-  {
-   "name": "empty_void",
-   "file": "empty_void.mp3",
-   "category": "ambience",
-   "description": "An almost silent hollow room tone with a faint cold high air hiss.",
-   "duration_s": 6.0,
-   "measured_s": 6.0
-  },
-  {
    "name": "asteroid_flyby",
    "file": "asteroid_flyby.mp3",
    "category": "sci_fi",
    "description": "A low rumbling whoosh of a huge rock tumbling past with faint rattling debris.",
    "duration_s": 3.0,
    "measured_s": 3.0
-  },
-  {
-   "name": "comet_streak",
-   "file": "comet_streak.mp3",
-   "category": "sci_fi",
-   "description": "A bright hissing sizzle sweeping past with a long fading airy tail.",
-   "duration_s": 2.5,
-   "measured_s": 2.48
-  },
-  {
-   "name": "meteor_streak",
-   "file": "meteor_streak.mp3",
-   "category": "sci_fi",
-   "description": "A fast falling hiss and crackle of a meteor burning through air.",
-   "duration_s": 2.0,
-   "measured_s": 2.0
   },
   {
    "name": "star_collapse",
@@ -689,14 +434,6 @@
    "measured_s": 3.48
   },
   {
-   "name": "solar_flare",
-   "file": "solar_flare.mp3",
-   "category": "sci_fi",
-   "description": "A sudden crackling hiss surge with a bright electrical tail like a stellar eruption.",
-   "duration_s": 2.0,
-   "measured_s": 2.0
-  },
-  {
    "name": "particle_collision",
    "file": "particle_collision.mp3",
    "category": "sci_fi",
@@ -705,36 +442,12 @@
    "measured_s": 1.0
   },
   {
-   "name": "accelerator_spin",
-   "file": "accelerator_spin.mp3",
-   "category": "sci_fi",
-   "description": "A tight rising electrical whirl like particles circling a ring faster and faster.",
-   "duration_s": 4.0,
-   "measured_s": 4.0
-  },
-  {
    "name": "wave_collapse",
    "file": "wave_collapse.mp3",
    "category": "sci_fi",
    "description": "A shimmering wavering hiss that snaps abruptly into one clean tick.",
    "duration_s": 1.2,
    "measured_s": 1.2
-  },
-  {
-   "name": "quantum_blip",
-   "file": "quantum_blip.mp3",
-   "category": "sci_fi",
-   "description": "A tiny bubbly electronic warble that flickers in and out quickly.",
-   "duration_s": 0.6,
-   "measured_s": 0.6
-  },
-  {
-   "name": "electron_whirl",
-   "file": "electron_whirl.mp3",
-   "category": "sci_fi",
-   "description": "A soft fast whirring flutter like something light spinning around a point.",
-   "duration_s": 2.5,
-   "measured_s": 2.48
   },
   {
    "name": "energy_wall",
@@ -751,14 +464,6 @@
    "description": "A faint hollow airy whoosh passing through with no impact like something unseen.",
    "duration_s": 2.5,
    "measured_s": 2.48
-  },
-  {
-   "name": "outward_pressure",
-   "file": "outward_pressure.mp3",
-   "category": "sci_fi",
-   "description": "A steady soft pressing hiss with a slowly rising low hum pushing outward.",
-   "duration_s": 4.0,
-   "measured_s": 4.0
   },
   {
    "name": "fade_to_silence",
@@ -797,14 +502,6 @@
    "file": "time_freeze.mp3",
    "category": "misc",
    "description": "Sudden dull suck-out of sound followed by a faint ringing.",
-   "duration_s": 2.0,
-   "measured_s": 2.0
-  },
-  {
-   "name": "time_rewind",
-   "file": "time_rewind.mp3",
-   "category": "sci_fi",
-   "description": "A fast reversed ticking swish like time running backward.",
    "duration_s": 2.0,
    "measured_s": 2.0
   },
@@ -889,14 +586,6 @@
    "measured_s": 3.0
   },
   {
-   "name": "accretion_swirl",
-   "file": "accretion_swirl.mp3",
-   "category": "sci_fi",
-   "description": "A turbulent hot hiss and crackle of superheated gas spiralling inward.",
-   "duration_s": 4.0,
-   "measured_s": 4.0
-  },
-  {
    "name": "stage_separation",
    "file": "stage_separation.mp3",
    "category": "sci_fi",
@@ -929,30 +618,6 @@
    "measured_s": 1.48
   },
   {
-   "name": "deep_space_signal",
-   "file": "deep_space_signal.mp3",
-   "category": "sci_fi",
-   "description": "A faint distant electronic chirp fading through soft hiss.",
-   "duration_s": 2.0,
-   "measured_s": 2.0
-  },
-  {
-   "name": "acid_rain_sizzle",
-   "file": "acid_rain_sizzle.mp3",
-   "category": "sci_fi",
-   "description": "Fine rain hissing and fizzing as it dissolves on metal.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
-  },
-  {
-   "name": "heat_shimmer",
-   "file": "heat_shimmer.mp3",
-   "category": "sci_fi",
-   "description": "A faint hot wavering hiss like air rising over scorching ground.",
-   "duration_s": 3.0,
-   "measured_s": 3.0
-  },
-  {
    "name": "pulsar_whirl",
    "file": "pulsar_whirl.mp3",
    "category": "sci_fi",
@@ -983,6 +648,206 @@
    "description": "A single soft electronic blip with slightly rising pitch like a question mark appearing.",
    "duration_s": 0.5,
    "measured_s": 0.48
+  },
+  {
+   "name": "build_up_1",
+   "file": "build_up_1.mp3",
+   "category": "riser",
+   "description": "Build-up riser, take 1.",
+   "duration_s": 3.7,
+   "measured_s": 3.7
+  },
+  {
+   "name": "build_up_2",
+   "file": "build_up_2.mp3",
+   "category": "riser",
+   "description": "Build-up riser, take 2.",
+   "duration_s": 2.3,
+   "measured_s": 2.3
+  },
+  {
+   "name": "build_up_3",
+   "file": "build_up_3.mp3",
+   "category": "riser",
+   "description": "Build-up riser, take 3.",
+   "duration_s": 3.7,
+   "measured_s": 3.7
+  },
+  {
+   "name": "build_up_4",
+   "file": "build_up_4.mp3",
+   "category": "riser",
+   "description": "Build-up riser, take 4.",
+   "duration_s": 2.6,
+   "measured_s": 2.6
+  },
+  {
+   "name": "clock_sweep_1",
+   "file": "clock_sweep_1.mp3",
+   "category": "clock",
+   "description": "Clock sweep, take 1.",
+   "duration_s": 9.0,
+   "measured_s": 9.0
+  },
+  {
+   "name": "clock_sweep_2",
+   "file": "clock_sweep_2.mp3",
+   "category": "clock",
+   "description": "Clock sweep, take 2.",
+   "duration_s": 9.4,
+   "measured_s": 9.4
+  },
+  {
+   "name": "clock_sweep_3",
+   "file": "clock_sweep_3.mp3",
+   "category": "clock",
+   "description": "Clock sweep, take 3.",
+   "duration_s": 5.0,
+   "measured_s": 5.0
+  },
+  {
+   "name": "glitch_1",
+   "file": "glitch_1.mp3",
+   "category": "data",
+   "description": "Glitch, take 1.",
+   "duration_s": 3.1,
+   "measured_s": 3.1
+  },
+  {
+   "name": "glitch_2",
+   "file": "glitch_2.mp3",
+   "category": "data",
+   "description": "Glitch, take 2.",
+   "duration_s": 4.0,
+   "measured_s": 4.0
+  },
+  {
+   "name": "glitch_3",
+   "file": "glitch_3.mp3",
+   "category": "data",
+   "description": "Glitch, take 3.",
+   "duration_s": 1.1,
+   "measured_s": 1.1
+  },
+  {
+   "name": "glitch_4",
+   "file": "glitch_4.mp3",
+   "category": "data",
+   "description": "Glitch, take 4.",
+   "duration_s": 3.1,
+   "measured_s": 3.1
+  },
+  {
+   "name": "letter_typewriter",
+   "file": "letter_typewriter.mp3",
+   "category": "interface",
+   "description": "Typewriter tick for letters arriving.",
+   "duration_s": 5.1,
+   "measured_s": 5.1
+  },
+  {
+   "name": "motion_1",
+   "file": "motion_1.mp3",
+   "category": "motion",
+   "description": "Looping motion bed, take 1.",
+   "duration_s": 3.7,
+   "measured_s": 3.7
+  },
+  {
+   "name": "pass_by_1",
+   "file": "pass_by_1.mp3",
+   "category": "whoosh",
+   "description": "Pass-by whoosh, take 1.",
+   "duration_s": 14.8,
+   "measured_s": 14.8
+  },
+  {
+   "name": "pass_by_2",
+   "file": "pass_by_2.mp3",
+   "category": "whoosh",
+   "description": "Pass-by whoosh, take 2.",
+   "duration_s": 3.6,
+   "measured_s": 3.6
+  },
+  {
+   "name": "pass_by_3",
+   "file": "pass_by_3.mp3",
+   "category": "whoosh",
+   "description": "Pass-by whoosh, take 3.",
+   "duration_s": 2.5,
+   "measured_s": 2.5
+  },
+  {
+   "name": "reveal_01",
+   "file": "reveal_01.mp3",
+   "category": "riser",
+   "description": "Reveal swell, take 1.",
+   "duration_s": 8.1,
+   "measured_s": 8.1
+  },
+  {
+   "name": "reveal_02",
+   "file": "reveal_02.mp3",
+   "category": "riser",
+   "description": "Reveal swell, take 2.",
+   "duration_s": 3.7,
+   "measured_s": 3.7
+  },
+  {
+   "name": "reveal_03",
+   "file": "reveal_03.mp3",
+   "category": "riser",
+   "description": "Reveal swell, take 3.",
+   "duration_s": 3.1,
+   "measured_s": 3.1
+  },
+  {
+   "name": "shine_1",
+   "file": "shine_1.mp3",
+   "category": "tonal",
+   "description": "Shine sparkle, take 1.",
+   "duration_s": 4.7,
+   "measured_s": 4.7
+  },
+  {
+   "name": "shine_2",
+   "file": "shine_2.mp3",
+   "category": "tonal",
+   "description": "Shine sparkle, take 2.",
+   "duration_s": 6.7,
+   "measured_s": 6.7
+  },
+  {
+   "name": "shine_3",
+   "file": "shine_3.mp3",
+   "category": "tonal",
+   "description": "Shine sparkle, take 3.",
+   "duration_s": 6.0,
+   "measured_s": 6.0
+  },
+  {
+   "name": "shine_4",
+   "file": "shine_4.mp3",
+   "category": "tonal",
+   "description": "Shine sparkle, take 4.",
+   "duration_s": 4.1,
+   "measured_s": 4.1
+  },
+  {
+   "name": "shine_5",
+   "file": "shine_5.mp3",
+   "category": "tonal",
+   "description": "Shine sparkle, take 5.",
+   "duration_s": 5.6,
+   "measured_s": 5.6
+  },
+  {
+   "name": "whoosh_blow_flutter",
+   "file": "whoosh_blow_flutter.mp3",
+   "category": "whoosh",
+   "description": "Blown-flutter short whoosh.",
+   "duration_s": 0.9,
+   "measured_s": 0.9
   }
  ]
 }

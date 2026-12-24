@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.6.2 (24 December 2026)
+
+- Library levels now use the listening page's gain formula (effects sit lower under the narration; spiky sounds drop least). Ceiling and whoosh rule unchanged.
+- `glitch_1` and `glitch_3`: dropped their trim entries (accidental drags); they use default placement.
+- Added `sfx/sfx-trims.json`: Naf's hand-set cuts and placement, applied by `mix.py` at mix time (mp3 files unchanged).
+- Default alignment now matches the listening page: first audible sample for `label pop` and `number lands`, loudest point for other events.
+
+## v1.6 (23 December 2026)
+
+**Curated sound library.** `sfx/` now holds 103 voted sounds (43 rejected ones removed), with `sfx-decisions.json`, `removed-never-use.txt` and `README.md`.
+
+**`engine/audio/mix.py`:**
+- Cues can give `ev` (19 events); the mixer picks `super` first, rotates `fits`, matches whoosh level to the move length and respects the whoosh limit.
+- Sounds are aligned on their loudest point or first audible sample, by event.
+- Library files are matched by loudness instead of peak (see v1.6.1 for the final balance).
+- Tails fade out at the next shot cut.
+- A loud overlap no longer turns down the whole effects stem.
+- The report lists each placement, its vote and the reviewer's notes.
+
+Docs and `Instructions-v6.4.docx` (was v6.3) updated to match. No music: unchanged.
+
 ## v1.5 (21 December 2026)
 
 **Palette freedom.** The palette is no longer fixed per film: each scene picks a colour world from its place and mood.

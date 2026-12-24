@@ -140,12 +140,32 @@ Write a join as a **state**: the outgoing scene's final frame and the incoming s
 | `letter` | Each title letter | `n` is the letter index |
 | `flyby` | A large object passing: long whoosh | `d` is the duration |
 
-Add `sfx` to a cue to use the library: `{ t, s: 'label', sfx: 'icon_pop', lvl: .6, pan: -.2 }`. `sfx` is a name from `sfx/manifest.json`; `lvl` is a 0–1 level trim (default 1); `off` shifts the file in seconds. A cue without `sfx` uses the procedural fallback. If a sound is genuinely absent from the library, add a `gap: "what was on screen"` note and report it to Naf; do not invent a replacement for a sound the library already has.
+### The curated library: ask for an event, not a file (v1.6)
+
+`sfx/` holds 103 sounds that Naf kept after listening to them. `sfx/sfx-decisions.json` records the votes. Read it and `sfx/README.md` before writing cues. **Trust the votes over the sound names; you cannot hear the files.**
+
+Give each cue an `ev` and leave `sfx` out. The mixer picks a `super` sound first, then rotates through `fits`:
+
+```js
+cue(at('L04') + 2.75, 'number', { ev: 'number lands' });
+cue(at('L06'), 'zoom', { ev: 'zoom', d: 1.3 });        // d = length of the move: whooshes are chosen by level
+cue(at('L09'), 'motion', { ev: 'motion', d: 6 });      // d = how long it keeps moving
+```
+
+The 19 events: `label pop`, `number lands`, `pass-by`, `zoom`, `impact`, `ambience`, `transition`, `hard cut`, `title hit`, `counter tick`, `flag reached`, `clock sweep`, `reveal`, `glitch`, `shine`, `letter` (one cue per letter), `motion`, `build-up`, `action`. Set the cue time to **the moment the thing happens on screen**; do not subtract a lead-in yourself.
+
+- **Alignment is automatic** and matches how the sounds were auditioned: `label pop` and `number lands` start on the first audible sample; `ambience` and `motion` start at the cue; every other event lands the loudest point on the cue. A sound listed in `sfx/sfx-trims.json` is cut and placed exactly as Naf set it by hand (except under `ambience` and `motion`). Override with `align: 'peak' | 'onset' | 'start'`; a cue with `off` is placed by hand.
+- **Tails end at the next shot cut** (except `transition`, `zoom`, `pass-by`). `carry: true` lets a sound ring over the cut; `end` sets an absolute fade-out time.
+- **To name a sound yourself,** add `sfx: 'icon_pop'` (any name in `sfx/manifest.json`, including the unvoted "skipped" ones). Never ask for a name in `sfx/removed-never-use.txt`.
+- **Read the report.** `audio/sfx-report.txt` lists every placement with its vote and anything to check, including the reviewer's notes. If a voted sound does not fit the picture, keep the vote and tell Naf where it did not fit.
+- A cue with neither `ev` nor `sfx` uses the procedural fallback named by `s`, as before. `zoom`, `impact`, `ambience`, `reveal`, `glitch`, `shine`, `motion`, `build-up` and `action` have no fallback.
+
+`lvl` is a 0–1 level trim (default 1). If a sound is genuinely absent, add a `gap: "what was on screen"` note and report it.
 
 `g` is gain for every sound (default 1). `pan` ranges from −1 (left) to 1 (right); only `label`, `number`, `tick`, and `letter` use it.
 
-- **Library first.** The mixer peak-normalizes library files and applies `g * lvl`. The SFX stem has a −14 dBFS peak ceiling. Keep effects under the voice; lower `lvl` rather than raising the voice.
-- **Whoosh rule.** No more than two whoosh-category cues in any rolling 30 seconds. Count manifest category `whoosh` plus procedural `transition`, `cut`, `title`, and `flyby`. Do not put a whoosh on every cut.
+- **Library first.** The mixer gives library files the same relative balance as the listening page and applies `g * lvl`. The SFX stem has a −14 dBFS peak ceiling; only the moments that exceed it are turned down. Keep effects under the voice; lower `lvl` rather than raising the voice.
+- **Whoosh rule.** No more than two whoosh-category cues in any rolling 30 seconds (automatic picks respect it). Count manifest category `whoosh` plus procedural `transition`, `cut`, `title`, and `flyby`. Do not put a whoosh on every cut.
 - **An unrecognized sound name is silent and does not raise an error.** To add a procedural sound, add a branch in `mix.py`. `--strict` fails on whoosh violations, missing library names, or an unmarked procedural fallback.
 - **Music is project-specific and off by default.** Do not reuse the `never-still` example score for another story. If the current user explicitly wants music, build an appropriate project-local bed. Otherwise leave the music stem silent.
 - **Do not edit `cues.json` by hand;** each render overwrites it. Cues belong in `story.js`. Mix settings are in `mix.py`; adapt them to the current project rather than treating values inferred from the example as defaults.

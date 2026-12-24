@@ -1,0 +1,804 @@
+{
+  "soft_click": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "letter",
+      "action"
+    ],
+    "notes": {
+      "letter": "but 1 letter per 1 sfx"
+    }
+  },
+  "text_appear": {
+    "super": [
+      "label pop",
+      "hard cut",
+      "flag reached"
+    ],
+    "fits": [
+      "number lands",
+      "build-up",
+      "letter"
+    ],
+    "notes": {
+      "letter": "one sfx per alphabet"
+    }
+  },
+  "short_whoosh": {
+    "super": [
+      "impact",
+      "label pop",
+      "number lands",
+      "action",
+      "build-up"
+    ],
+    "fits": [
+      "flag reached",
+      "hard cut"
+    ],
+    "level": 1,
+    "notes": {
+      "hard cut": "but the sound is not hitting at the exact modement of the cut. audio trimming is needed"
+    }
+  },
+  "soft_whoosh": {
+    "super": [],
+    "fits": [
+      "pass-by",
+      "impact",
+      "hard cut",
+      "flag reached"
+    ],
+    "levelSelection": true,
+    "level": 1,
+    "notes": {
+      "impact": "but the volume should be lower in impact.",
+      "zoom": "this could be used in zoom. but the zoom should be similar lenght as the audio lenght of the zoom,."
+    }
+  },
+  "icon_pop": {
+    "super": [
+      "label pop"
+    ],
+    "fits": [
+      "impact",
+      "number lands",
+      "hard cut",
+      "flag reached",
+      "action",
+      "build-up"
+    ]
+  },
+  "soft_thud": {
+    "super": [
+      "number lands",
+      "impact",
+      "flag reached",
+      "action"
+    ],
+    "fits": [
+      "label pop",
+      "hard cut",
+      "letter"
+    ],
+    "notes": {
+      "hard cut": "timing sync needed"
+    }
+  },
+  "heavy_thud": {
+    "super": [
+      "number lands",
+      "impact",
+      "flag reached",
+      "action"
+    ],
+    "fits": [
+      "label pop"
+    ]
+  },
+  "counter_tick": {
+    "super": [
+      "number lands",
+      "label pop",
+      "impact",
+      "hard cut",
+      "flag reached"
+    ],
+    "fits": [],
+    "notes": {
+      "hard cut": "timing sync needed. should i trim the other audios first dead audios? whichones i said that \"timing sync needed\"?"
+    }
+  },
+  "bar_grow": {
+    "super": [
+      "zoom"
+    ],
+    "fits": [
+      "impact"
+    ],
+    "notes": {
+      "title hit": "timing sync needed"
+    }
+  },
+  "stat_slam": {
+    "super": [
+      "impact",
+      "label pop",
+      "number lands",
+      "hard cut"
+    ],
+    "fits": [
+      "flag reached"
+    ]
+  },
+  "long_whoosh": {
+    "super": [
+      "pass-by",
+      "zoom"
+    ],
+    "fits": [
+      "transition",
+      "title hit"
+    ],
+    "levelSelection": true,
+    "level": 3,
+    "notes": {
+      "title hit": "timing sync needed"
+    }
+  },
+  "reverse_whoosh": {
+    "never": true
+  },
+  "notification_blip": {
+    "super": [
+      "flag reached"
+    ],
+    "fits": [
+      "label pop",
+      "number lands",
+      "impact"
+    ],
+    "notes": {
+      "hard cut": "timing sync needed"
+    }
+  },
+  "success_chime": {
+    "super": [
+      "number lands",
+      "flag reached"
+    ],
+    "fits": []
+  },
+  "error_buzz": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "glitch"
+    ]
+  },
+  "zoom_in": {
+    "super": [
+      "zoom"
+    ],
+    "fits": [],
+    "levelSelection": true,
+    "level": 3
+  },
+  "zoom_out": {
+    "super": [],
+    "fits": [
+      "zoom",
+      "transition"
+    ],
+    "levelSelection": true,
+    "level": 3
+  },
+  "glitch_cut": {
+    "never": true
+  },
+  "sub_drop": {
+    "super": [
+      "label pop",
+      "number lands"
+    ],
+    "fits": [],
+    "levelSelection": true,
+    "level": 4
+  },
+  "deep_boom": {
+    "super": [],
+    "fits": [
+      "impact",
+      "title hit",
+      "flag reached"
+    ],
+    "levelSelection": true,
+    "level": 3
+  },
+  "glass_ping": {
+    "super": [
+      "flag reached"
+    ],
+    "fits": [
+      "label pop",
+      "number lands"
+    ]
+  },
+  "star_twinkle": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands"
+    ]
+  },
+  "space_drone": {
+    "super": [],
+    "fits": [
+      "ambience"
+    ]
+  },
+  "cosmic_ping": {
+    "never": true
+  },
+  "air_riser": {
+    "never": true
+  },
+  "downlifter": {
+    "never": true
+  },
+  "soft_reveal": {
+    "super": [
+      "pass-by"
+    ],
+    "fits": [
+      "ambience",
+      "title hit"
+    ]
+  },
+  "planet_reveal": {
+    "super": [
+      "impact"
+    ],
+    "fits": [
+      "label pop",
+      "number lands",
+      "zoom"
+    ]
+  },
+  "cosmic_zoom_out": {
+    "super": [
+      "pass-by",
+      "zoom",
+      "transition"
+    ],
+    "fits": [],
+    "level": 5
+  },
+  "warp_jump": {
+    "super": [
+      "impact"
+    ],
+    "fits": []
+  },
+  "photon_zip": {
+    "never": true
+  },
+  "gravity_wave": {
+    "never": true
+  },
+  "pulsar_tick": {
+    "never": true
+  },
+  "supernova_blast": {
+    "super": [
+      "impact"
+    ],
+    "fits": []
+  },
+  "geiger_clicks": {
+    "never": true
+  },
+  "scan_sweep": {
+    "super": [],
+    "fits": [
+      "number lands"
+    ]
+  },
+  "data_blip": {
+    "never": true
+  },
+  "keyboard_tap": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands"
+    ]
+  },
+  "typing_burst": {
+    "never": true
+  },
+  "pencil_scratch": {
+    "never": true
+  },
+  "page_turn": {
+    "never": true
+  },
+  "finger_tap": {
+    "super": [],
+    "fits": [
+      "impact",
+      "hard cut"
+    ]
+  },
+  "light_switch": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "flag reached"
+    ]
+  },
+  "power_up": {
+    "never": true
+  },
+  "power_down": {
+    "never": true
+  },
+  "electric_zap": {
+    "super": [],
+    "fits": [
+      "impact"
+    ]
+  },
+  "glitch_stutter": {
+    "never": true
+  },
+  "hologram_flicker": {
+    "never": true
+  },
+  "tape_stop": {
+    "never": true
+  },
+  "machine_halt": {
+    "super": [],
+    "fits": [
+      "impact"
+    ]
+  },
+  "clock_tick": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "impact"
+    ]
+  },
+  "clock_slowdown": {
+    "never": true
+  },
+  "lever_clunk": {
+    "never": true
+  },
+  "metal_clang": {
+    "never": true
+  },
+  "camera_shutter": {
+    "never": true
+  },
+  "object_throw": {
+    "super": [
+      "label pop",
+      "number lands",
+      "impact"
+    ],
+    "fits": [],
+    "level": 1
+  },
+  "impact_whoosh": {
+    "super": [
+      "impact",
+      "hard cut"
+    ],
+    "fits": [
+      "label pop"
+    ],
+    "level": 1
+  },
+  "wrong_tone": {
+    "never": true
+  },
+  "heartbeat_single": {
+    "super": [
+      "impact"
+    ],
+    "fits": [
+      "number lands"
+    ]
+  },
+  "water_drip": {
+    "super": [
+      "hard cut"
+    ],
+    "fits": [
+      "label pop",
+      "number lands"
+    ]
+  },
+  "glass_clink": {
+    "never": true
+  },
+  "paper_slide": {
+    "never": true
+  },
+  "footstep_concrete": {
+    "super": [
+      "hard cut"
+    ],
+    "fits": [
+      "label pop",
+      "number lands"
+    ]
+  },
+  "wind_howl": {
+    "never": true
+  },
+  "rain_light": {
+    "never": true
+  },
+  "star_ignite": {
+    "super": [],
+    "fits": [
+      "zoom",
+      "impact"
+    ]
+  },
+  "galaxy_swirl": {
+    "super": [],
+    "fits": [
+      "shine"
+    ]
+  },
+  "galaxy_collision": {
+    "never": true
+  },
+  "big_bang": {
+    "super": [],
+    "fits": [
+      "impact"
+    ]
+  },
+  "expansion_swell": {
+    "super": [],
+    "fits": [
+      "build-up"
+    ]
+  },
+  "black_hole_pull": {
+    "super": [
+      "pass-by",
+      "zoom"
+    ],
+    "fits": [
+      "build-up"
+    ],
+    "levelSelection": true,
+    "level": 1
+  },
+  "nebula_drift": {
+    "never": true
+  },
+  "empty_void": {
+    "never": true
+  },
+  "asteroid_flyby": {
+    "super": [],
+    "fits": [
+      "build-up",
+      "action",
+      "shine"
+    ]
+  },
+  "comet_streak": {
+    "never": true
+  },
+  "meteor_streak": {
+    "never": true
+  },
+  "star_collapse": {
+    "super": [],
+    "fits": [
+      "impact"
+    ]
+  },
+  "star_merger": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "impact",
+      "flag reached",
+      "build-up",
+      "action"
+    ]
+  },
+  "solar_flare": {
+    "never": true
+  },
+  "particle_collision": {
+    "super": [],
+    "fits": [
+      "build-up",
+      "action"
+    ]
+  },
+  "accelerator_spin": {
+    "never": true
+  },
+  "quantum_blip": {
+    "never": true
+  },
+  "electron_whirl": {
+    "never": true
+  },
+  "invisible_pass": {
+    "super": [
+      "impact"
+    ],
+    "fits": [
+      "flag reached",
+      "action"
+    ]
+  },
+  "outward_pressure": {
+    "never": true
+  },
+  "portal_swirl": {
+    "super": [],
+    "fits": [
+      "pass-by"
+    ]
+  },
+  "time_freeze": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "action",
+      "build-up"
+    ]
+  },
+  "time_rewind": {
+    "never": true
+  },
+  "moon_dust_step": {
+    "super": [
+      "hard cut"
+    ],
+    "fits": [
+      "action",
+      "build-up"
+    ]
+  },
+  "rock_field_rattle": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "counter tick",
+      "letter"
+    ]
+  },
+  "accretion_swirl": {
+    "never": true
+  },
+  "stage_separation": {
+    "super": [],
+    "fits": [
+      "impact"
+    ]
+  },
+  "docking_clunk": {
+    "super": [],
+    "fits": [
+      "build-up",
+      "action",
+      "impact"
+    ]
+  },
+  "parachute_open": {
+    "super": [],
+    "fits": [
+      "label pop",
+      "number lands",
+      "impact",
+      "action"
+    ]
+  },
+  "deep_space_signal": {
+    "never": true
+  },
+  "acid_rain_sizzle": {
+    "never": true
+  },
+  "heat_shimmer": {
+    "never": true
+  },
+  "question_blip": {
+    "super": [],
+    "fits": [
+      "action",
+      "flag reached"
+    ]
+  },
+  "build_up_1": {
+    "super": [
+      "build-up"
+    ],
+    "fits": []
+  },
+  "build_up_2": {
+    "super": [
+      "build-up"
+    ],
+    "fits": []
+  },
+  "build_up_3": {
+    "super": [
+      "build-up"
+    ],
+    "fits": []
+  },
+  "build_up_4": {
+    "super": [],
+    "fits": [
+      "build-up"
+    ]
+  },
+  "clock_sweep_1": {
+    "super": [
+      "clock sweep"
+    ],
+    "fits": []
+  },
+  "clock_sweep_2": {
+    "super": [
+      "clock sweep"
+    ],
+    "fits": []
+  },
+  "clock_sweep_3": {
+    "super": [
+      "clock sweep"
+    ],
+    "fits": []
+  },
+  "glitch_1": {
+    "super": [
+      "glitch"
+    ],
+    "fits": []
+  },
+  "glitch_2": {
+    "super": [
+      "glitch"
+    ],
+    "fits": []
+  },
+  "glitch_3": {
+    "super": [
+      "glitch"
+    ],
+    "fits": []
+  },
+  "glitch_4": {
+    "super": [
+      "glitch"
+    ],
+    "fits": []
+  },
+  "letter_typewriter": {
+    "super": [
+      "letter"
+    ],
+    "fits": []
+  },
+  "motion_1": {
+    "super": [
+      "motion"
+    ],
+    "fits": []
+  },
+  "pass_by_1": {
+    "super": [
+      "pass-by"
+    ],
+    "fits": [],
+    "level": 3
+  },
+  "pass_by_2": {
+    "super": [
+      "pass-by"
+    ],
+    "fits": [],
+    "level": 3
+  },
+  "pass_by_3": {
+    "super": [
+      "pass-by"
+    ],
+    "fits": [],
+    "level": 2
+  },
+  "reveal_01": {
+    "super": [
+      "impact",
+      "build-up",
+      "reveal"
+    ],
+    "fits": [
+      "label pop",
+      "number lands",
+      "zoom",
+      "flag reached"
+    ]
+  },
+  "reveal_02": {
+    "super": [],
+    "fits": [
+      "reveal"
+    ]
+  },
+  "reveal_03": {
+    "super": [
+      "reveal"
+    ],
+    "fits": []
+  },
+  "shine_1": {
+    "super": [
+      "shine"
+    ],
+    "fits": []
+  },
+  "shine_2": {
+    "super": [
+      "shine"
+    ],
+    "fits": []
+  },
+  "shine_3": {
+    "super": [],
+    "fits": [
+      "shine"
+    ]
+  },
+  "shine_4": {
+    "super": [
+      "shine"
+    ],
+    "fits": []
+  },
+  "shine_5": {
+    "super": [
+      "shine"
+    ],
+    "fits": []
+  },
+  "whoosh_b": {
+    "never": true
+  },
+  "whoosh_blow_flutter": {
+    "super": [],
+    "fits": [],
+    "levelSelection": true,
+    "level": 1
+  },
+  "cosmic_zoom_in": {
+    "super": [],
+    "fits": [],
+    "level": 4
+  }
+}

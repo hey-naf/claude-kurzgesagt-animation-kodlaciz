@@ -139,17 +139,95 @@ WHOOSH_PROC = {'transition', 'cut', 'title', 'flyby'}
 _lib = {}; used_lib = []; procedural = []; unmarked = []; missing_lib = []; whoosh_events = []
 sfx = np.zeros((N, 2))
 
-for c in cfg['cues']:
-    t0, s, g, pan = c['t'], c['s'], c.get('g', 1.0), c.get('pan', 0.0)
+# ------------------------------------------------------------------ the curated library: the votes choose, the mixer places
+DEC = {}
+try: DEC = json.load(open(SFXDIR / 'sfx-decisions.json', encoding='utf-8'))['sounds']
+except Exception as e: print('warning: sfx decisions not loaded:', e)
+EV_TYPE = {'label pop': 'label', 'number lands': 'number', 'pass-by': 'flyby', 'transition': 'transition', 'hard cut': 'cut',
+           'title hit': 'title', 'counter tick': 'tick', 'clock sweep': 'clock', 'flag reached': 'flag', 'letter': 'letter'}
+EVENTS = set(EV_TYPE) | {'zoom', 'impact', 'ambience', 'reveal', 'glitch', 'shine', 'motion', 'build-up', 'action'}
+TYPE_EV = {v: k for k, v in EV_TYPE.items()}
+ONSET_ON = {'label pop', 'number lands'}                                 # as auditioned: these start on the first audible sample, others on the loudest point
+TRIMS = {}
+try: TRIMS = json.load(open(SFXDIR / 'sfx-trims.json', encoding='utf-8'))['trims']
+except Exception as e: print('warning: sfx trims not loaded:', e)
+START_ON = {'ambience', 'motion'}
+CROSSES_CUTS = {'transition', 'zoom', 'pass-by'}
+LEVEL_S = {1: .5, 2: .7, 3: 1.0, 4: 1.3, 5: 4.0}                        # whoosh level -> the move length it fits
+EVENT_GAIN = {('soft_whoosh', 'impact'): .55}                            # reviewer note: lower when used as an impact
+ceiling = 10 ** (float(cfg.get('sfx_ceiling_db', -14)) / 20)
+BOUNDS = sorted(x['t0'] for x in cfg.get('shots', []) if 't0' in x)
+
+def event_of(c): return c.get('ev') or TYPE_EV.get(c.get('s'))
+def is_whoosh(name): return MAN.get(name, {}).get('category') == 'whoosh'
+def library(key):                                                        # -> (samples level-matched, onset s, peak s)
+    if key not in _lib:
+        x = load(SFXDIR / MAN[key]['file']); hop = SR // 100
+        def env10(y): n = max(1, len(y) // hop); return np.sqrt((np.resize(y, n * hop).reshape(n, hop) ** 2).mean(1))
+        # the listening page's balance: gain = min(0.1 / loudest 400 ms, 0.7 / peak), measured on the untrimmed file,
+        # then scaled so that the page's 0.7 peak cap sits on the SFX ceiling
+        r = env10(x); w = min(40, len(r)); loud = max(np.sqrt(np.mean(r[i:i + w] ** 2)) for i in range(len(r) - w + 1))
+        g = min(.1 / max(loud, 1e-9), .7 / max(float(np.abs(x).max()), 1e-9)) * ceiling / .7
+        tr = TRIMS.get(key)
+        if tr:                                                           # hand-set in the listening page; the file itself is never changed
+            x = x[int(tr['in'] * SR):int(tr['out'] * SR)].copy(); fi, fo = (min(len(x), max(1, int(tr.get(k, .005) * SR))) for k in ('fade_in', 'fade_out'))
+            x[:fi] *= np.linspace(0, 1, fi); x[-fo:] *= np.linspace(1, 0, fo)
+        e = env10(x)
+        _lib[key] = (x * g, int(np.argmax(e > e.max() * .1)) / 100, int(e.argmax()) / 100)
+    return _lib[key]
+
+whoosh_cap, whoosh_win = int(cfg.get('whoosh_limit', 2)), float(cfg.get('whoosh_window', 30))
+def room_for_whoosh(t):
+    times = sorted([w[0] for w in whoosh_events] + reserved + [t])
+    return all(sum(1 for u in times if a <= u < a + whoosh_win) <= whoosh_cap for a in times)
+
+uses = {}
+def pick(c, ev):                                                         # super first, then fits, least used first
+    cand = [(n, 0 if ev in v.get('super', []) else 1) for n, v in DEC.items() if n in MAN and ev in v.get('super', []) + v.get('fits', [])]
+    if not room_for_whoosh(c['t']): cand = [x for x in cand if not is_whoosh(x[0])]
+    if cand and c.get('d') and ev in CROSSES_CUTS:                       # match the whoosh level to the length of the move
+        dist = lambda n: abs(LEVEL_S.get(DEC[n].get('level'), c['d'] + .5) - c['d'])
+        best = min(dist(x[0]) for x in cand); cand = [x for x in cand if dist(x[0]) <= best + .35]
+    return min(cand, key=lambda x: (uses.get(x[0], 0), x[1], x[0]))[0] if cand else None
+
+cues = sorted(cfg['cues'], key=lambda c: c['t'])
+reserved = [c['t'] for c in cues if is_whoosh(c.get('sfx')) or (not c.get('sfx') and not c.get('ev') and c.get('s') in WHOOSH_PROC)]
+placed = []; notes = []
+
+for c in cues:
+    ev = event_of(c); t0, g, pan = c['t'], c.get('g', 1.0), c.get('pan', 0.0)
+    s = c.get('s') or EV_TYPE.get(ev, ev)
     key = c.get('sfx')
     off = c.get('off', 0.0)
+    if t0 in reserved: reserved.remove(t0)
+    if c.get('ev') and ev not in EVENTS: notes.append(f'{t0:.2f}s: unknown event "{ev}"')
+    if not key and c.get('ev'):
+        key = pick(c, ev)
+        if not key: notes.append(f'{t0:.2f}s: no voted sound available for "{ev}" (left to the fallback)')
     if key:
         entry = MAN.get(key)
         if entry and entry.get('file') and (SFXDIR / entry['file']).exists():
-            if key not in _lib: _lib[key] = norm_peak(load(SFXDIR / entry['file']), -12)
-            put(sfx, t0 + off, _lib[key], g * c.get('lvl', 1.0), pan)
-            used_lib.append(key)
-            if entry.get('category') == 'whoosh': whoosh_events.append((t0 + off, key))
+            x, onset, peak = library(key); v = DEC.get(key, {})
+            anchor = c.get('align') or ('start' if 'off' in c or ev in START_ON else 'trim' if key in TRIMS else 'onset' if ev in ONSET_ON or not ev else 'peak')
+            start = t0 + off - {'start': 0, 'onset': onset, 'peak': peak, 'trim': -TRIMS.get(key, {}).get('offset_s', 0)}[anchor]
+            if start < 0: x = x[int(-start * SR):]; start = 0.0
+            end = c.get('end')
+            if end is None and c.get('d') and ev in START_ON: end = t0 + c['d']
+            if ev not in CROSSES_CUTS and not c.get('carry'):              # tails are gone before the next cut
+                nxt = next((u for u in BOUNDS if u > t0 + .05), None)
+                if nxt is not None: end = min(end or 1e9, max(nxt, t0 + .25))
+            if end is not None and start + len(x) / SR > end:
+                x = x[:max(0, int((end - start) * SR))].copy(); f = min(len(x), int(.12 * SR))
+                if f: x[-f:] *= np.linspace(1, 0, f)
+            gain = g * c.get('lvl', 1.0) * EVENT_GAIN.get((key, ev), 1.0)
+            put(sfx, start, x, gain, pan)
+            used_lib.append(key); uses[key] = uses.get(key, 0) + 1
+            vote = 'super' if ev in v.get('super', []) else 'fits' if ev in v.get('fits', []) else 'not voted for this'
+            placed.append((t0, ev or s, key, vote, anchor))
+            if ev and v and vote == 'not voted for this' and (v.get('super') or v.get('fits')):
+                notes.append(f'{t0:.2f}s: {key} was not voted for "{ev}"')
+            if ev in v.get('notes', {}): notes.append(f'{t0:.2f}s: {key} / {ev}: {v["notes"][ev]}')
+            if is_whoosh(key): whoosh_events.append((t0, key))
             continue
         missing_lib.append(key)
         print(f'warning: cue "{s}" at {t0}s names library sound "{key}", which is missing; trying procedural fallback')
@@ -218,6 +296,9 @@ if viol:
 else:
     lines.append('  no whoosh violation')
 lines.append(f'Voice lines: {report["voice_lines"]} ({missing} missing, {trimmed} trimmed)')
+if placed: lines += ['', 'Library placement (time, event, sound, vote, aligned on):'] + [f'  {t:8.2f}s  {e:<13} {k:<22} {v:<18} {an}' for t, e, k, v, an in placed]
+if notes: lines += ['', 'Check these:'] + ['  ' + n for n in notes]
+report['placed'] = [dict(zip(('t', 'event', 'sfx', 'vote', 'align'), p)) for p in placed]; report['notes'] = notes
 (AUD / 'sfx-report.json').write_text(json.dumps(report, indent=1), encoding='utf-8')
 (AUD / 'sfx-report.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 print('\n'.join(lines))
@@ -235,9 +316,12 @@ if m.any(): v_db = rms_db(voice[m].mean(1))                           # no lines
 # bed is supplied later, it can be mixed at the project level by explicit choice.
 music = (mus + amb).astype(np.float32)
 effects = sfx.astype(np.float32) * float(cfg.get('sfx_gain', 1.0))
-ceiling = 10 ** (float(cfg.get('sfx_ceiling_db', -14)) / 20)
-if effects.size and float(np.max(np.abs(effects))) > ceiling:
-    effects *= ceiling / float(np.max(np.abs(effects)))
+def limit(st, block=.005):                        # turn down only the moments that exceed the ceiling, not the whole stem
+    n = int(block * SR); m = len(st) // n + 1; a = np.zeros(m * n); a[:len(st)] = np.abs(st).max(1)
+    need = np.minimum(1, ceiling / np.maximum(a.reshape(m, n).max(1), 1e-9)); low = need.copy()
+    low[1:] = np.minimum(low[1:], need[:-1]); low[:-1] = np.minimum(low[:-1], need[1:])
+    return (st * np.interp(np.arange(len(st)), (np.arange(m) + .5) * n, low)[:, None]).astype(np.float32)
+if effects.size: effects = limit(effects)
 pre = voice + music + effects
 save(AUD / 'voice.wav', voice); save(AUD / 'music.wav', music); save(AUD / 'sfx.wav', effects); save(AUD / 'premix.wav', pre)
 I, TP = cfg.get('lufs', -14), cfg.get('tp', -1.5)

@@ -11,5 +11,6 @@ Before producing a video, read `SKILL.md` and `UNIVERSAL-VIDEO-DEFAULTS.md` and 
 - For any render that may outlast a turn, use `node render.mjs <story> --resume` and follow the resumable protocol in `SKILL.md`; the default renderer still streams frames without a cache.
 - Setup: run `npm install` from `engine/`, install Python packages with `pip install -r requirements.txt`, and provide ffmpeg and Google Chrome (or set `CHROME_PATH`; set `NO_SANDBOX=1` when running as root).
 - **Choose the palette of each scene from its place and mood** (`engine/src/world.js`, `STYLE-GUIDE.md` section 5b). Starter worlds are examples, not a menu; run `check()` on a world you build. Meaning colours belong to the style lock and are never part of a world. Do not default to navy or purple unless the scene is space, night or the cosmic scale.
+- **Sound effects:** give cues an `ev` (one of 19 events) and let `mix.py` pick from Naf's votes in `sfx/sfx-decisions.json`. Trust the votes over file names, never request a removed sound, and read `audio/sfx-report.txt`. Silence is fine: add a sound only for a visible event.
 - Do not draw Kurzgesagt's birds, ducks, or logo. Make original figures with `engine/src/figure.js`.
 - Reply to the user in English.

@@ -1,0 +1,935 @@
+{
+ "meta": {
+  "generated": "2026-12-24T13:18:29",
+  "events": [
+   "label pop",
+   "number lands",
+   "pass-by",
+   "zoom",
+   "impact",
+   "ambience",
+   "transition",
+   "hard cut",
+   "title hit",
+   "counter tick",
+   "flag reached",
+   "clock sweep",
+   "reveal",
+   "glitch",
+   "shine",
+   "letter",
+   "motion",
+   "build-up",
+   "action"
+  ],
+  "total_sounds_before_curation": 146,
+  "kept": 103,
+  "removed_never_use": 43,
+  "voted": 82,
+  "skipped_unvoted_but_kept": 22,
+  "level_selection_needed": 8,
+  "leveled": 16,
+  "whooshes": 13,
+  "level_bands_s": {
+   "1": 0.5,
+   "2": 0.7,
+   "3": 1.0,
+   "4": 1.3,
+   "5": 4.0
+  },
+  "needs_replacement": 0
+ },
+ "how_to_read": {
+  "super": "Main choice for that event — use this sound there.",
+  "fits": "Usable alternative — rotate with the super choice to avoid repetition.",
+  "notes": "Plain-text instructions from the reviewer for that event; follow them.",
+  "levelSelection": "Whoosh whose length is undecided; choose by length or wait for level pass.",
+  "needsReplacement": "Usable but a better sound may exist — low priority.",
+  "skipped": "Kept with no votes: the AI is free to place by name/description if it fits.",
+  "removed": "Voted never-use and deleted from sfx/. Not available; do not request them.",
+  "event_to_mixpy_cue": "Listening-room event names are NOT mix.py cue types. Map them: label pop->label, number lands->number, pass-by->flyby, transition->transition, hard cut->cut, title hit->title, counter tick->tick, clock sweep->clock, flag reached->flag, letter->letter. Events zoom, impact, ambience, reveal, glitch, shine, motion, build-up and action have no procedural fallback: on those cues always pass sfx (and s from the PROC list), otherwise mix.py is silent.",
+  "timing_notes": "Notes saying 'timing sync needed' mean the sound's hit does not land on the visual yet; the fix is trimming/offset, not a different sound."
+ },
+ "kept": [
+  "soft_click",
+  "icon_pop",
+  "text_appear",
+  "short_whoosh",
+  "soft_whoosh",
+  "soft_thud",
+  "heavy_thud",
+  "notification_blip",
+  "success_chime",
+  "error_buzz",
+  "counter_tick",
+  "bar_grow",
+  "stat_slam",
+  "long_whoosh",
+  "zoom_in",
+  "zoom_out",
+  "sub_drop",
+  "deep_boom",
+  "glass_ping",
+  "star_twinkle",
+  "space_drone",
+  "soft_reveal",
+  "planet_reveal",
+  "cosmic_zoom_out",
+  "warp_jump",
+  "supernova_blast",
+  "scan_sweep",
+  "keyboard_tap",
+  "finger_tap",
+  "light_switch",
+  "electric_zap",
+  "machine_halt",
+  "clock_tick",
+  "object_throw",
+  "impact_whoosh",
+  "heartbeat_single",
+  "water_drip",
+  "water_splash",
+  "coin_clink",
+  "footstep_concrete",
+  "thunder_rumble",
+  "rocket_launch",
+  "star_ignite",
+  "galaxy_swirl",
+  "big_bang",
+  "expansion_swell",
+  "black_hole_pull",
+  "black_hole_drone",
+  "asteroid_flyby",
+  "star_collapse",
+  "star_merger",
+  "particle_collision",
+  "wave_collapse",
+  "energy_wall",
+  "invisible_pass",
+  "fade_to_silence",
+  "lens_warp",
+  "fast_forward",
+  "portal_swirl",
+  "time_freeze",
+  "glass_rain",
+  "magma_churn",
+  "hot_metal_rain",
+  "alien_wind",
+  "radiation_crackle",
+  "observatory_dome",
+  "planet_spin",
+  "ring_shimmer",
+  "moon_dust_step",
+  "rock_field_rattle",
+  "stage_separation",
+  "docking_clunk",
+  "capsule_reentry",
+  "parachute_open",
+  "pulsar_whirl",
+  "underground_lab",
+  "cosmic_zoom_in",
+  "question_blip",
+  "build_up_1",
+  "build_up_2",
+  "build_up_3",
+  "build_up_4",
+  "clock_sweep_1",
+  "clock_sweep_2",
+  "clock_sweep_3",
+  "glitch_1",
+  "glitch_2",
+  "glitch_3",
+  "glitch_4",
+  "letter_typewriter",
+  "motion_1",
+  "pass_by_1",
+  "pass_by_2",
+  "pass_by_3",
+  "reveal_01",
+  "reveal_02",
+  "reveal_03",
+  "shine_1",
+  "shine_2",
+  "shine_3",
+  "shine_4",
+  "shine_5",
+  "whoosh_blow_flutter"
+ ],
+ "skipped": [
+  "water_splash",
+  "coin_clink",
+  "thunder_rumble",
+  "rocket_launch",
+  "black_hole_drone",
+  "wave_collapse",
+  "energy_wall",
+  "fade_to_silence",
+  "lens_warp",
+  "fast_forward",
+  "glass_rain",
+  "magma_churn",
+  "hot_metal_rain",
+  "alien_wind",
+  "radiation_crackle",
+  "observatory_dome",
+  "planet_spin",
+  "ring_shimmer",
+  "capsule_reentry",
+  "pulsar_whirl",
+  "underground_lab",
+  "cosmic_zoom_in"
+ ],
+ "levelSelection": [
+  "soft_whoosh",
+  "long_whoosh",
+  "zoom_in",
+  "zoom_out",
+  "sub_drop",
+  "deep_boom",
+  "black_hole_pull",
+  "whoosh_blow_flutter"
+ ],
+ "needsReplacement": [],
+ "removed": {
+  "reverse_whoosh": {
+   "reason": "never use"
+  },
+  "glitch_cut": {
+   "reason": "never use"
+  },
+  "cosmic_ping": {
+   "reason": "never use"
+  },
+  "air_riser": {
+   "reason": "never use"
+  },
+  "downlifter": {
+   "reason": "never use"
+  },
+  "photon_zip": {
+   "reason": "never use"
+  },
+  "gravity_wave": {
+   "reason": "never use"
+  },
+  "pulsar_tick": {
+   "reason": "never use"
+  },
+  "geiger_clicks": {
+   "reason": "never use"
+  },
+  "data_blip": {
+   "reason": "never use"
+  },
+  "typing_burst": {
+   "reason": "never use"
+  },
+  "pencil_scratch": {
+   "reason": "never use"
+  },
+  "page_turn": {
+   "reason": "never use"
+  },
+  "power_up": {
+   "reason": "never use"
+  },
+  "power_down": {
+   "reason": "never use"
+  },
+  "glitch_stutter": {
+   "reason": "never use"
+  },
+  "hologram_flicker": {
+   "reason": "never use"
+  },
+  "tape_stop": {
+   "reason": "never use"
+  },
+  "clock_slowdown": {
+   "reason": "never use"
+  },
+  "lever_clunk": {
+   "reason": "never use"
+  },
+  "metal_clang": {
+   "reason": "never use"
+  },
+  "camera_shutter": {
+   "reason": "never use"
+  },
+  "wrong_tone": {
+   "reason": "never use"
+  },
+  "glass_clink": {
+   "reason": "never use"
+  },
+  "paper_slide": {
+   "reason": "never use"
+  },
+  "wind_howl": {
+   "reason": "never use"
+  },
+  "rain_light": {
+   "reason": "never use"
+  },
+  "galaxy_collision": {
+   "reason": "never use"
+  },
+  "nebula_drift": {
+   "reason": "never use"
+  },
+  "empty_void": {
+   "reason": "never use"
+  },
+  "comet_streak": {
+   "reason": "never use"
+  },
+  "meteor_streak": {
+   "reason": "never use"
+  },
+  "solar_flare": {
+   "reason": "never use"
+  },
+  "accelerator_spin": {
+   "reason": "never use"
+  },
+  "quantum_blip": {
+   "reason": "never use"
+  },
+  "electron_whirl": {
+   "reason": "never use"
+  },
+  "outward_pressure": {
+   "reason": "never use"
+  },
+  "time_rewind": {
+   "reason": "never use"
+  },
+  "accretion_swirl": {
+   "reason": "never use"
+  },
+  "deep_space_signal": {
+   "reason": "never use"
+  },
+  "acid_rain_sizzle": {
+   "reason": "never use"
+  },
+  "heat_shimmer": {
+   "reason": "never use"
+  },
+  "whoosh_b": {
+   "reason": "never use"
+  }
+ },
+ "sounds": {
+  "soft_click": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "letter",
+    "action"
+   ],
+   "notes": {
+    "letter": "but 1 letter per 1 sfx"
+   }
+  },
+  "icon_pop": {
+   "super": [
+    "label pop"
+   ],
+   "fits": [
+    "impact",
+    "number lands",
+    "hard cut",
+    "flag reached",
+    "action",
+    "build-up"
+   ]
+  },
+  "text_appear": {
+   "super": [
+    "label pop",
+    "hard cut",
+    "flag reached"
+   ],
+   "fits": [
+    "number lands",
+    "build-up",
+    "letter"
+   ],
+   "notes": {
+    "letter": "one sfx per alphabet"
+   }
+  },
+  "short_whoosh": {
+   "super": [
+    "impact",
+    "label pop",
+    "number lands",
+    "action",
+    "build-up"
+   ],
+   "fits": [
+    "flag reached",
+    "hard cut"
+   ],
+   "notes": {
+    "hard cut": "but the sound is not hitting at the exact modement of the cut. audio trimming is needed"
+   },
+   "level": 1
+  },
+  "soft_whoosh": {
+   "fits": [
+    "pass-by",
+    "impact",
+    "hard cut",
+    "flag reached"
+   ],
+   "notes": {
+    "impact": "but the volume should be lower in impact.",
+    "zoom": "this could be used in zoom. but the zoom should be similar lenght as the audio lenght of the zoom,."
+   },
+   "levelSelection": true,
+   "level": 1
+  },
+  "soft_thud": {
+   "super": [
+    "number lands",
+    "impact",
+    "flag reached",
+    "action"
+   ],
+   "fits": [
+    "label pop",
+    "hard cut",
+    "letter"
+   ],
+   "notes": {
+    "hard cut": "timing sync needed"
+   }
+  },
+  "heavy_thud": {
+   "super": [
+    "number lands",
+    "impact",
+    "flag reached",
+    "action"
+   ],
+   "fits": [
+    "label pop"
+   ]
+  },
+  "notification_blip": {
+   "super": [
+    "flag reached"
+   ],
+   "fits": [
+    "label pop",
+    "number lands",
+    "impact"
+   ],
+   "notes": {
+    "hard cut": "timing sync needed"
+   }
+  },
+  "success_chime": {
+   "super": [
+    "number lands",
+    "flag reached"
+   ]
+  },
+  "error_buzz": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "glitch"
+   ]
+  },
+  "counter_tick": {
+   "super": [
+    "number lands",
+    "label pop",
+    "impact",
+    "hard cut",
+    "flag reached"
+   ],
+   "notes": {
+    "hard cut": "timing sync needed. should i trim the other audios first dead audios? whichones i said that \"timing sync needed\"?"
+   }
+  },
+  "bar_grow": {
+   "super": [
+    "zoom"
+   ],
+   "fits": [
+    "impact"
+   ],
+   "notes": {
+    "title hit": "timing sync needed"
+   }
+  },
+  "stat_slam": {
+   "super": [
+    "impact",
+    "label pop",
+    "number lands",
+    "hard cut"
+   ],
+   "fits": [
+    "flag reached"
+   ]
+  },
+  "long_whoosh": {
+   "super": [
+    "pass-by",
+    "zoom"
+   ],
+   "fits": [
+    "transition",
+    "title hit"
+   ],
+   "notes": {
+    "title hit": "timing sync needed"
+   },
+   "levelSelection": true,
+   "level": 3
+  },
+  "zoom_in": {
+   "super": [
+    "zoom"
+   ],
+   "levelSelection": true,
+   "level": 3
+  },
+  "zoom_out": {
+   "fits": [
+    "zoom",
+    "transition"
+   ],
+   "levelSelection": true,
+   "level": 3
+  },
+  "sub_drop": {
+   "super": [
+    "label pop",
+    "number lands"
+   ],
+   "levelSelection": true,
+   "level": 4
+  },
+  "deep_boom": {
+   "fits": [
+    "impact",
+    "title hit",
+    "flag reached"
+   ],
+   "levelSelection": true,
+   "level": 3
+  },
+  "glass_ping": {
+   "super": [
+    "flag reached"
+   ],
+   "fits": [
+    "label pop",
+    "number lands"
+   ]
+  },
+  "star_twinkle": {
+   "fits": [
+    "label pop",
+    "number lands"
+   ]
+  },
+  "space_drone": {
+   "fits": [
+    "ambience"
+   ]
+  },
+  "soft_reveal": {
+   "super": [
+    "pass-by"
+   ],
+   "fits": [
+    "ambience",
+    "title hit"
+   ]
+  },
+  "planet_reveal": {
+   "super": [
+    "impact"
+   ],
+   "fits": [
+    "label pop",
+    "number lands",
+    "zoom"
+   ]
+  },
+  "cosmic_zoom_out": {
+   "super": [
+    "pass-by",
+    "zoom",
+    "transition"
+   ],
+   "level": 5
+  },
+  "warp_jump": {
+   "super": [
+    "impact"
+   ]
+  },
+  "supernova_blast": {
+   "super": [
+    "impact"
+   ]
+  },
+  "scan_sweep": {
+   "fits": [
+    "number lands"
+   ]
+  },
+  "keyboard_tap": {
+   "fits": [
+    "label pop",
+    "number lands"
+   ]
+  },
+  "finger_tap": {
+   "fits": [
+    "impact",
+    "hard cut"
+   ]
+  },
+  "light_switch": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "flag reached"
+   ]
+  },
+  "electric_zap": {
+   "fits": [
+    "impact"
+   ]
+  },
+  "machine_halt": {
+   "fits": [
+    "impact"
+   ]
+  },
+  "clock_tick": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "impact"
+   ]
+  },
+  "object_throw": {
+   "super": [
+    "label pop",
+    "number lands",
+    "impact"
+   ],
+   "level": 1
+  },
+  "impact_whoosh": {
+   "super": [
+    "impact",
+    "hard cut"
+   ],
+   "fits": [
+    "label pop"
+   ],
+   "level": 1
+  },
+  "heartbeat_single": {
+   "super": [
+    "impact"
+   ],
+   "fits": [
+    "number lands"
+   ]
+  },
+  "water_drip": {
+   "super": [
+    "hard cut"
+   ],
+   "fits": [
+    "label pop",
+    "number lands"
+   ]
+  },
+  "footstep_concrete": {
+   "super": [
+    "hard cut"
+   ],
+   "fits": [
+    "label pop",
+    "number lands"
+   ]
+  },
+  "star_ignite": {
+   "fits": [
+    "zoom",
+    "impact"
+   ]
+  },
+  "galaxy_swirl": {
+   "fits": [
+    "shine"
+   ]
+  },
+  "big_bang": {
+   "fits": [
+    "impact"
+   ]
+  },
+  "expansion_swell": {
+   "fits": [
+    "build-up"
+   ]
+  },
+  "black_hole_pull": {
+   "super": [
+    "pass-by",
+    "zoom"
+   ],
+   "fits": [
+    "build-up"
+   ],
+   "levelSelection": true,
+   "level": 1
+  },
+  "asteroid_flyby": {
+   "fits": [
+    "build-up",
+    "action",
+    "shine"
+   ]
+  },
+  "star_collapse": {
+   "fits": [
+    "impact"
+   ]
+  },
+  "star_merger": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "impact",
+    "flag reached",
+    "build-up",
+    "action"
+   ]
+  },
+  "particle_collision": {
+   "fits": [
+    "build-up",
+    "action"
+   ]
+  },
+  "invisible_pass": {
+   "super": [
+    "impact"
+   ],
+   "fits": [
+    "flag reached",
+    "action"
+   ]
+  },
+  "portal_swirl": {
+   "fits": [
+    "pass-by"
+   ]
+  },
+  "time_freeze": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "action",
+    "build-up"
+   ]
+  },
+  "moon_dust_step": {
+   "super": [
+    "hard cut"
+   ],
+   "fits": [
+    "action",
+    "build-up"
+   ]
+  },
+  "rock_field_rattle": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "counter tick",
+    "letter"
+   ]
+  },
+  "stage_separation": {
+   "fits": [
+    "impact"
+   ]
+  },
+  "docking_clunk": {
+   "fits": [
+    "build-up",
+    "action",
+    "impact"
+   ]
+  },
+  "parachute_open": {
+   "fits": [
+    "label pop",
+    "number lands",
+    "impact",
+    "action"
+   ]
+  },
+  "cosmic_zoom_in": {
+   "level": 4
+  },
+  "question_blip": {
+   "fits": [
+    "action",
+    "flag reached"
+   ]
+  },
+  "build_up_1": {
+   "super": [
+    "build-up"
+   ]
+  },
+  "build_up_2": {
+   "super": [
+    "build-up"
+   ]
+  },
+  "build_up_3": {
+   "super": [
+    "build-up"
+   ]
+  },
+  "build_up_4": {
+   "fits": [
+    "build-up"
+   ]
+  },
+  "clock_sweep_1": {
+   "super": [
+    "clock sweep"
+   ]
+  },
+  "clock_sweep_2": {
+   "super": [
+    "clock sweep"
+   ]
+  },
+  "clock_sweep_3": {
+   "super": [
+    "clock sweep"
+   ]
+  },
+  "glitch_1": {
+   "super": [
+    "glitch"
+   ]
+  },
+  "glitch_2": {
+   "super": [
+    "glitch"
+   ]
+  },
+  "glitch_3": {
+   "super": [
+    "glitch"
+   ]
+  },
+  "glitch_4": {
+   "super": [
+    "glitch"
+   ]
+  },
+  "letter_typewriter": {
+   "super": [
+    "letter"
+   ]
+  },
+  "motion_1": {
+   "super": [
+    "motion"
+   ]
+  },
+  "pass_by_1": {
+   "super": [
+    "pass-by"
+   ],
+   "level": 3
+  },
+  "pass_by_2": {
+   "super": [
+    "pass-by"
+   ],
+   "level": 3
+  },
+  "pass_by_3": {
+   "super": [
+    "pass-by"
+   ],
+   "level": 2
+  },
+  "reveal_01": {
+   "super": [
+    "impact",
+    "build-up",
+    "reveal"
+   ],
+   "fits": [
+    "label pop",
+    "number lands",
+    "zoom",
+    "flag reached"
+   ]
+  },
+  "reveal_02": {
+   "fits": [
+    "reveal"
+   ]
+  },
+  "reveal_03": {
+   "super": [
+    "reveal"
+   ]
+  },
+  "shine_1": {
+   "super": [
+    "shine"
+   ]
+  },
+  "shine_2": {
+   "super": [
+    "shine"
+   ]
+  },
+  "shine_3": {
+   "fits": [
+    "shine"
+   ]
+  },
+  "shine_4": {
+   "super": [
+    "shine"
+   ]
+  },
+  "shine_5": {
+   "super": [
+    "shine"
+   ]
+  },
+  "whoosh_blow_flutter": {
+   "levelSelection": true,
+   "level": 1
+  }
+ }
+}
