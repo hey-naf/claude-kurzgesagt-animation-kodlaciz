@@ -1,3 +1,5 @@
+> **Discontinued.** This repository (v1.6.2, MIT) is no longer maintained. The current version is TVT v2.0, kept in a private repository.
+
 # Kurzgesagt Explainer
 
 A reusable toolkit for making 16:9, Kurzgesagt-inspired explainer films with Canvas 2D and deterministic, frame-by-frame Puppeteer capture. It includes a drawing engine, a worked example story, a small kit-testing scene, reusable sound effects, and measured visual and audio references.
